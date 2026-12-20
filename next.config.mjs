@@ -29,6 +29,7 @@ const nextConfig = {
       { source: '/about-1', destination: '/about', permanent: true },
       { source: '/about-2', destination: '/about', permanent: true },
       { source: '/about-3', destination: '/about', permanent: true },
+      { source: '/about-5', destination: '/about', permanent: true },
       // Old-site nested service URLs (CONTENT-AUDIT.md Search Console pages).
       // Services now live at flat routes, and the category hubs are gone, so
       // hubs go to All Services.

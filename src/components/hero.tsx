@@ -27,7 +27,10 @@ const Hero: React.FC<HeroProps> = ({ bgVariant = 'light' }) => {
                   High-Quality Esthetic Services in West Kelowna
                 </div>
               </div>
-              <h1 className="sr-only">Brows on Point</h1>
+              <h1 className="sr-only">
+                Brows on Point: Lash, Brow &amp; Permanent Makeup Studio in West
+                Kelowna
+              </h1>
               {isDark ? (
                 <Image
                   src="/brand/brand-logo-white-transparent-01.png"

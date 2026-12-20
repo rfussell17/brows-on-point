@@ -48,7 +48,7 @@ const ServicePage: React.FC<ServicePageProps> = ({ data }) => {
         ]}
       />
       <ServiceHeader
-        title={data.title}
+        title={data.h1 ?? data.title}
         eyebrow={data.category}
         descriptionText={data.about}
         duration={data.hideStats ? undefined : data.duration}

@@ -13,13 +13,14 @@ import {
   toothGemsServiceData,
   type ServiceData,
 } from '@/components/services/service-data'
-import { parsePrice } from '@/lib/schema'
 import {
-  BUSINESS_EMAIL,
-  BUSINESS_ID,
-  BUSINESS_PHONE,
-  SITE_URL,
-} from '@/lib/site'
+  AREA_SERVED_SCHEMA,
+  BUSINESS,
+  PERSON_ID,
+  WEBSITE_ID,
+} from '@/lib/business'
+import { parsePrice } from '@/lib/schema'
+import { BUSINESS_ID, SITE_URL } from '@/lib/site'
 
 // Q40 — Monday–Saturday 9am–9pm, closed Sunday.
 const OPENING_HOURS = [
@@ -50,8 +51,6 @@ const GEO = {
   latitude: 49.8493236,
   longitude: -119.6071829,
 }
-
-const SAME_AS = ['https://www.facebook.com/Browsonpointkelowna']
 
 /**
  * Every bookable service, for the sitewide OfferCatalog — built from the
@@ -114,36 +113,61 @@ const OFFER_CATALOG = {
  * by it either. See BUSINESS_PHONE/BUSINESS_EMAIL in src/lib/site.ts.
  */
 export function LocalBusinessJsonLd() {
-  const data: Record<string, unknown> = {
-    '@context': 'https://schema.org',
+  const business: Record<string, unknown> = {
     '@type': ['BeautySalon', 'HealthAndBeautyBusiness'],
     '@id': BUSINESS_ID,
-    name: 'Brows on Point',
+    name: BUSINESS.name,
+    description: BUSINESS.entitySentence,
     url: SITE_URL,
     logo: `${SITE_URL}/brand/brand-logo-black-transparent-01.png`,
     image: `${SITE_URL}/about/about-jamie-working-03.png`,
     address: {
       '@type': 'PostalAddress',
-      streetAddress: '3344 Sundance Drive',
-      addressLocality: 'West Kelowna',
-      addressRegion: 'BC',
-      addressCountry: 'CA',
+      streetAddress: BUSINESS.address.street,
+      addressLocality: BUSINESS.address.locality,
+      addressRegion: BUSINESS.address.region,
+      addressCountry: BUSINESS.address.country,
     },
     geo: GEO,
-    telephone: BUSINESS_PHONE,
-    email: BUSINESS_EMAIL,
-    areaServed: 'West Kelowna, BC',
+    telephone: BUSINESS.phone,
+    email: BUSINESS.email,
+    foundingDate: BUSINESS.foundingYear,
+    founder: { '@id': PERSON_ID },
+    areaServed: AREA_SERVED_SCHEMA,
     priceRange: '$$',
-    paymentAccepted: ['Cash', 'Debit Card', 'Credit Card', 'E-transfer'],
+    paymentAccepted: [...BUSINESS.paymentAccepted],
     openingHoursSpecification: OPENING_HOURS,
-    sameAs: SAME_AS,
+    sameAs: [...BUSINESS.sameAs],
     hasOfferCatalog: OFFER_CATALOG,
+  }
+
+  const website = {
+    '@type': 'WebSite',
+    '@id': WEBSITE_ID,
+    url: SITE_URL,
+    name: BUSINESS.name,
+    publisher: { '@id': BUSINESS_ID },
+    inLanguage: 'en-CA',
+  }
+
+  const person = {
+    '@type': 'Person',
+    '@id': PERSON_ID,
+    name: BUSINESS.owner,
+    jobTitle: 'Owner, Lash & Brow Artist',
+    worksFor: { '@id': BUSINESS_ID },
+    url: `${SITE_URL}/about`,
+  }
+
+  const graph = {
+    '@context': 'https://schema.org',
+    '@graph': [business, website, person],
   }
 
   return (
     <script
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }}
     />
   )
 }
