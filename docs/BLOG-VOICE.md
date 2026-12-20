@@ -31,16 +31,17 @@ Every Brows on Point post is written as Jamie, in the first person, the way she'
 - Slang, emoji, misspellings, or "hun"/"babe" style address.
 - Mention services she doesn't offer as if she does (threading, waxing, lamination, nano brows, ombre, lips, laser removal, PMU training). She shapes brows with a fine blade.
 
-## Format (on par with the Stillwood and Lindsey's blogs)
+## Format (Robin, 2026-12-19)
 
-Aim for 1,100 to 1,600 words. Use the branded pieces in `src/components/blog/article.tsx`:
+Text first. Write as long as the topic needs and no longer: no filler to justify visuals. Most posts use one or two visuals; use more only when they really help (a real side-by-side comparison, a healing timeline that is the point of the post).
 
-- `StatRow`: 3 or 4 key numbers near the top (price, time, how long it lasts).
-- `Photo` / `PhotoPair`: real studio photos from `public/services/...`, with a short caption. Alt text comes from `src/lib/image-alt.ts`.
-- `CompareTable`: any "X vs Y" or option choice.
-- `Timeline`: healing, growth or appointment steps over time.
-- `Callout`: a checklist ("Before you book", "My aftercare rules"). `tone="dark"` for the one key warning.
-- `PullQuote`: one strong line from the post.
-- Ordinary lists and bold lead-ins for scannable sections.
+Pieces in `src/components/blog/article.tsx`:
+
+- `Photo` / `PhotoPair`: real studio photos from `public/services/...` with a short caption. The default visual. Alt text comes from `src/lib/image-alt.ts`.
+- `CompareTable`: only for a genuine comparison (X vs Y, or choosing between options).
+- `Timeline`: only when the timeline is the subject (healing posts).
+- `StatRow`, `Callout`, `PullQuote`: avoid. They repeat the TL;DR. Use plain lists, bold lead-ins and h3s instead.
+
+Layout: text, lists and headings sit in a ~42rem reading column (about 70 characters a line); photos and tables run wider. Plain lists carry extra indent.
 
 Keep the rest of the post standard in `docs/CONTENT-PIPELINE.md` (direct answer up top, question H2s, 2+ inline sources, one exact-anchor CTA, FAQ).

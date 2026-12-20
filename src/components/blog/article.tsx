@@ -14,7 +14,7 @@ export function StatRow({
 }) {
   return (
     <div
-      className="not-prose my-10 grid grid-cols-2 gap-6 rounded-2xl bg-primary px-6 py-8 text-light sm:grid-cols-4"
+      className="wide not-prose my-12 grid grid-cols-2 gap-6 rounded-2xl bg-primary px-6 py-8 text-light sm:grid-cols-4"
       aria-label={label}
     >
       {stats.map((stat) => (
@@ -92,7 +92,7 @@ export function CompareTable({
   rows: ReactNode[][]
 }) {
   return (
-    <div className="not-prose my-10 overflow-x-auto rounded-2xl ring-1 ring-primary-100">
+    <div className="wide not-prose my-12 overflow-x-auto rounded-2xl ring-1 ring-primary-100">
       <table className="w-full border-collapse text-left text-[0.95rem]">
         {caption && <caption className="sr-only">{caption}</caption>}
         <thead>
@@ -181,7 +181,7 @@ export function Photo({
   square?: boolean
 }) {
   return (
-    <figure className="not-prose mx-auto my-10 max-w-4xl">
+    <figure className="wide not-prose mx-auto my-12 max-w-4xl">
       <div
         className={`relative w-full overflow-hidden rounded-2xl bg-primary-50 ${square ? 'aspect-square' : 'aspect-[4/3]'}`}
       >
@@ -209,7 +209,7 @@ export function PhotoPair({
   photos: [{ src: string; caption?: string }, { src: string; caption?: string }]
 }) {
   return (
-    <div className="not-prose mx-auto my-10 grid max-w-4xl gap-4 sm:grid-cols-2">
+    <div className="wide not-prose mx-auto my-12 grid max-w-4xl gap-4 sm:grid-cols-2">
       {photos.map((p) => (
         <figure key={p.src}>
           <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-primary-50">

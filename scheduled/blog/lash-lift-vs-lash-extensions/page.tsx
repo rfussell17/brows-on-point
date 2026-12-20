@@ -1,12 +1,6 @@
 // Written 2026-12-19, restyled 2026-12-20 in Jamie's first-person voice
 // (docs/BLOG-VOICE.md). Facts from the Facts Master and the live service pages.
-import {
-  Callout,
-  CompareTable,
-  PhotoPair,
-  PullQuote,
-  StatRow,
-} from '@/components/blog/article'
+import { CompareTable, PhotoPair } from '@/components/blog/article'
 import { BlogPostLayout } from '@/components/blog/blog-post-layout'
 import { Link } from '@/components/link'
 import { createPostMetadata } from '@/lib/blog-metadata'
@@ -73,16 +67,6 @@ export default function LashLiftVsLashExtensionsPage() {
         about why, but extensions are the right call for some people. Here’s how
         to choose.
       </p>
-
-      <StatRow
-        label="Lash lift compared with extensions"
-        stats={[
-          { value: '6–12 wks', label: 'A lash lift lasts' },
-          { value: '0', label: 'Fills needed for a lift' },
-          { value: '2–3 wks', label: 'Typical extension fills' },
-          { value: '$70', label: 'Lifts start at' },
-        ]}
-      />
 
       <h2 id="difference">
         What is the difference between a lash lift and extensions?
@@ -173,11 +157,6 @@ export default function LashLiftVsLashExtensionsPage() {
         ).
       </p>
 
-      <PullQuote>
-        A lash lift looks like your own lashes on a very good day, because
-        that’s exactly what it is.
-      </PullQuote>
-
       <h2 id="safety">What about eye safety?</h2>
       <p>
         Any treatment near the eye deserves care. For extensions, the American
@@ -199,17 +178,15 @@ export default function LashLiftVsLashExtensionsPage() {
         ). That’s why I leave at least 4 weeks between lifts.
       </p>
 
-      <Callout label="Before any lash appointment">
-        <ul>
-          <li>
-            Tell your artist about any eye conditions, allergies or
-            sensitivities
-          </li>
-          <li>Take your contact lenses out</li>
-          <li>Arrive with clean lashes and no makeup</li>
-          <li>If you have extensions, have them fully removed before a lift</li>
-        </ul>
-      </Callout>
+      <h3>Before any lash appointment</h3>
+      <ul>
+        <li>
+          Tell your artist about any eye conditions, allergies or sensitivities
+        </li>
+        <li>Take your contact lenses out</li>
+        <li>Arrive with clean lashes and no makeup</li>
+        <li>If you have extensions, have them fully removed before a lift</li>
+      </ul>
 
       <h2 id="cost">Which costs less over time?</h2>
       <p>

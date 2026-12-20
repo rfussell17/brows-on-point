@@ -57,14 +57,16 @@ export function BlogPostLayout({
       <article className="blog-article bg-light py-20 sm:py-28">
         <Container>
           <div className="mx-auto max-w-5xl">
-            <Link
-              href="/blog"
-              className="inline-flex items-center gap-2 text-small font-semibold text-secondary-600 hover:text-secondary-700"
-            >
-              <span aria-hidden="true">←</span> Back to blog
-            </Link>
+            <div className="mx-auto max-w-[42rem]">
+              <Link
+                href="/blog"
+                className="inline-flex items-center gap-2 text-small font-semibold text-secondary-600 hover:text-secondary-700"
+              >
+                <span aria-hidden="true">←</span> Back to blog
+              </Link>
+            </div>
 
-            <header className="mt-8">
+            <header className="mx-auto mt-8 max-w-[42rem]">
               <span className="inline-block rounded bg-secondary-100 px-3 py-1.5 text-small font-semibold uppercase tracking-wide text-secondary-700">
                 {category}
               </span>
@@ -82,7 +84,7 @@ export function BlogPostLayout({
             </header>
 
             {tldr && (
-              <aside className="mt-10 rounded-2xl bg-primary-50 p-6 ring-1 ring-primary-100">
+              <aside className="mx-auto mt-10 max-w-[42rem] rounded-2xl bg-primary-50 p-6 ring-1 ring-primary-100">
                 <div className="text-small font-semibold uppercase tracking-wide text-secondary-600">
                   TL;DR
                 </div>
@@ -95,12 +97,12 @@ export function BlogPostLayout({
               </aside>
             )}
 
-            <div className="prose prose-blog mt-12 max-w-none prose-headings:text-primary prose-p:my-4 prose-a:font-semibold prose-a:text-secondary-600 prose-a:no-underline hover:prose-a:underline prose-strong:text-primary prose-ol:my-4 prose-ul:my-4 prose-li:my-1">
+            <div className="prose prose-blog mt-12 max-w-none prose-headings:text-primary prose-p:my-4 prose-a:font-semibold prose-a:text-secondary-600 prose-a:no-underline hover:prose-a:underline prose-strong:text-primary prose-ol:my-4 prose-ol:pl-8 prose-ul:my-4 prose-ul:pl-8 prose-li:my-1 [&>*:not(.wide)]:mx-auto [&>*:not(.wide)]:max-w-[42rem]">
               {children}
             </div>
 
             {relatedPosts && relatedPosts.length > 0 && (
-              <section className="mt-16 rounded-2xl bg-primary-50 p-6 ring-1 ring-primary-100">
+              <section className="mx-auto mt-16 max-w-[42rem] rounded-2xl bg-primary-50 p-6 ring-1 ring-primary-100">
                 <div className="text-small font-semibold uppercase tracking-wide text-secondary-600">
                   Keep reading
                 </div>
@@ -119,7 +121,7 @@ export function BlogPostLayout({
               </section>
             )}
 
-            <p className="mt-16 text-center text-small text-gray-400">
+            <p className="mx-auto mt-16 max-w-[42rem] text-center text-small text-gray-400">
               This post is for general information and isn&apos;t a substitute
               for an in-person consultation.
             </p>
