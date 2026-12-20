@@ -522,7 +522,7 @@ export const browTintWaxShapeData: ServiceData = {
   title: 'Brow Tinting & Shaping',
   h1: 'Eyebrow Tinting and Shaping in West Kelowna',
   description:
-    'An eyebrow tint darkens and defines your natural brow hair with a semi-permanent dye, and shaping cleans up the line at the same time, so your brows look fuller and more defined in one $25 appointment.',
+    'An eyebrow tint darkens and defines your natural brow hair with a semi-permanent dye, and shaping with a fine blade cleans up the line at the same time, so your brows look fuller and more defined in one $25 appointment.',
   price: '$25',
   hideStats: true,
   about: (
@@ -545,7 +545,7 @@ export const browTintWaxShapeData: ServiceData = {
       <ul className="list-disc space-y-2 pl-6">
         <li>Quick consultation on shape and tint colour</li>
         <li>Application of the tint</li>
-        <li>Shaping of the Brows</li>
+        <li>Shaping of the brows with a fine blade</li>
       </ul>
     </div>
   ),
@@ -821,7 +821,8 @@ export const permanentEyelinerServiceData: ServiceData = {
     '/services/permanent-makeup/permanent-makeup-eyeliner-closeup-01.jpg',
   duration: '1.5-2 hours',
   results: '2-3 years',
-  price: '$230',
+  // Jamie, 2026-12-19: currently $199 (may rise to $230 in spring). C002.
+  price: '$199',
   serviceOptionsHeading: 'Choose Your Eyeliner',
   about: (
     <>
@@ -835,7 +836,7 @@ export const permanentEyelinerServiceData: ServiceData = {
   serviceOptions: [
     {
       name: 'Upper Lash Line Enhancement',
-      price: '$230',
+      price: '$199',
       description: <>Subtle tattooed along the upper lash line</>,
     },
     {
@@ -1127,9 +1128,8 @@ export const sensitiveTeethWhiteningServiceData: ServiceData = {
   thumbnail: '/services/smile/smile-teeth-whitening-before-after-01.jpg',
   duration: '40-60 minutes',
   results: 'Up to 6 months',
-  // VERIFY: Jamie says $99 is not the 24K price (Questionnaire Q17, Facts
-  // Master C006). Price hidden until she confirms the amount.
-  price: undefined,
+  // Jamie, 2026-12-19: 24K gold whitening is $99 (resolves C006).
+  price: '$99',
   about: (
     <>
       {/* OWNER: "sensitive teeth" wording is a therapeutic-style claim that

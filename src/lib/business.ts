@@ -15,21 +15,21 @@ import {
 
 export const BUSINESS = {
   name: 'Brows on Point', // F001
-  owner: 'Jamie Fussell', // F002
+  owner: 'Jamie Dulyk', // F002
   foundingYear: '2016', // F011
   url: SITE_URL, // F003
   /** Entity sentence, reused word for word in listings and llms.txt (High-impact facts row 2). */
   entitySentence:
-    'Brows on Point is a lash, brow, permanent makeup and teeth whitening studio run by Jamie Fussell in West Kelowna, BC, serving Kelowna and the Okanagan.',
+    'Brows on Point is a lash, brow, permanent makeup and teeth whitening studio run by Jamie Dulyk in West Kelowna, BC, serving Kelowna and the Okanagan.',
   address: {
     street: '3344 Sundance Drive', // F004
     locality: 'West Kelowna',
     region: 'BC',
     country: 'CA',
-    // VERIFY: postal code differs between listings (V4T 1S5 vs V4T 1S8, C007).
+    postalCode: 'V4T 1S5', // Jamie, 2026-12-19 (resolves C007)
     full: BUSINESS_ADDRESS,
   },
-  phone: BUSINESS_PHONE, // F006 (VERIFY with Jamie)
+  phone: BUSINESS_PHONE, // F006, confirmed by Jamie 2026-12-19
   email: BUSINESS_EMAIL, // F007
   /** Wikidata IDs for the towns served (F005, intake). */
   areaServed: [

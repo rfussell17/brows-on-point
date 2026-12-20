@@ -6,7 +6,7 @@ export function PersonJsonLd({ credentials }: { credentials: string[] }) {
     '@context': 'https://schema.org',
     '@type': 'Person',
     '@id': PERSON_ID,
-    name: 'Jamie Fussell',
+    name: 'Jamie Dulyk',
     jobTitle: 'Owner, Lash & Brow Artist',
     worksFor: { '@id': BUSINESS_ID },
     hasCredential: credentials.map((name) => ({
