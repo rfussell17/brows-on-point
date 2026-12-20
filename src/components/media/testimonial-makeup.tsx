@@ -40,7 +40,7 @@ const TestimonialMakeup: React.FC<TestimonialProps> = ({
           {/* Profile Image */}
           <div className="col-end-1 w-16 lg:row-span-4 lg:w-72">
             <Image
-              alt="Carly M."
+              alt="Carly M., Brows on Point client"
               src="/testimonials/testimonials-carly-portrait-01.png"
               width={1000}
               height={1000}

@@ -81,7 +81,7 @@ export default function LashLiftHome({
           </div>
           <Image
             src="/services/lashes/lashes-lift-keratin-before-after-01.jpg"
-            alt="Lash lift and tint results"
+            alt="Keratin lash lift before and after on a brown eye"
             className="rounded-xl"
             width={800}
             height={1000}

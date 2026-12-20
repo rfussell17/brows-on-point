@@ -1,4 +1,5 @@
 import { Link } from '@/components/link'
+import { altFor } from '@/lib/image-alt'
 import Image from 'next/image'
 
 export interface ServiceCardItem {
@@ -28,7 +29,7 @@ export function ServiceCard({
           <Image
             fill
             src={image}
-            alt={title}
+            alt={altFor(image, title)}
             className="object-cover transition duration-300 group-hover:scale-[1.02]"
           />
         </div>

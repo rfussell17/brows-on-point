@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   title: 'Client Testimonials in Kelowna',
   description:
     'Read what Brows on Point clients in Kelowna and West Kelowna say about their lash lifts, brows, permanent makeup, teeth whitening and tooth gems.',
+  alternates: { canonical: '/testimonials' },
   openGraph: ogMeta(
     '/og/brows-on-point-og.jpg',
     'Brows on Point Testimonials',

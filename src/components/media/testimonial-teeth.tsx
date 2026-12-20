@@ -38,7 +38,7 @@ const TestimonialTeeth: React.FC<TestimonialProps> = ({
           {/* Profile Image */}
           <div className="col-end-1 w-16 lg:row-span-4 lg:w-72">
             <Image
-              alt="Rain"
+              alt="Rain, Brows on Point client"
               src="/testimonials/testimonials-rain-portrait-01.png"
               width={576}
               height={576}
