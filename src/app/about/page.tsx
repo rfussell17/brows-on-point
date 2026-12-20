@@ -96,9 +96,10 @@ export default function AboutPage() {
               </div>
               <Image
                 alt="Jamie at Brows on Point"
-                src="/about/about-jamie-working-02.jpg"
-                width={1000}
-                height={1000}
+                src="/about/about-jamie-working-04.jpg"
+                width={1500}
+                height={2000}
+                quality={85}
                 className="aspect-square w-full rounded-2xl object-cover shadow-xl"
                 sizes="(min-width: 1024px) 50vw, 100vw"
               />
@@ -127,9 +128,10 @@ export default function AboutPage() {
             <div className="mx-auto flex max-w-2xl flex-col gap-14 lg:mx-0 lg:max-w-none lg:flex-row lg:items-center lg:gap-24">
               <Image
                 alt="Jamie, Brows on Point"
-                width={500}
-                height={500}
-                src="/about/about-jamie-working-01.png"
+                width={1620}
+                height={2160}
+                src="/about/about-jamie-working-05.jpg"
+                quality={85}
                 className="h-96 w-full flex-none rounded-2xl object-cover shadow-xl lg:aspect-square lg:h-auto lg:max-w-sm"
                 sizes="(min-width: 1024px) 384px, 100vw"
               />

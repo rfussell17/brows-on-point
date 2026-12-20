@@ -51,6 +51,7 @@ export default function GalleryGrid({ groups }: { groups: GalleryGroup[] }) {
                     src={src}
                     alt={group.title}
                     sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
+                    quality={85}
                     className="object-cover transition duration-300 hover:scale-[1.03]"
                   />
                 </button>
@@ -73,6 +74,8 @@ export default function GalleryGrid({ groups }: { groups: GalleryGroup[] }) {
               alt={open.title}
               width={1600}
               height={1600}
+              sizes="(min-width: 1024px) 56rem, 90vw"
+              quality={90}
               className="h-auto max-h-[90vh] w-full object-contain"
             />
             <button
