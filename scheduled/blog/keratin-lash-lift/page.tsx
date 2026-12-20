@@ -1,12 +1,6 @@
 // Written 2026-12-19, restyled 2026-12-20 in Jamie's first-person voice
 // (docs/BLOG-VOICE.md). Facts from the Facts Master and the live service pages.
-import {
-  Callout,
-  CompareTable,
-  Photo,
-  PullQuote,
-  StatRow,
-} from '@/components/blog/article'
+import { CompareTable, Photo } from '@/components/blog/article'
 import { BlogPostLayout } from '@/components/blog/blog-post-layout'
 import { Link } from '@/components/link'
 import { createPostMetadata } from '@/lib/blog-metadata'
@@ -77,16 +71,6 @@ export default function KeratinLashLiftPage() {
         lash appointment. Here’s how to pick.
       </p>
 
-      <StatRow
-        label="The three lash lifts by price"
-        stats={[
-          { value: '$80', label: 'Keratin' },
-          { value: '$70', label: 'BOMB, my signature' },
-          { value: '$75', label: 'Korean' },
-          { value: '45–60', label: 'Minutes, any option' },
-        ]}
-      />
-
       <h2 id="compare">How do Keratin, BOMB and Korean lifts compare?</h2>
       <CompareTable
         caption="Keratin, BOMB and Korean lash lifts compared"
@@ -154,11 +138,6 @@ export default function KeratinLashLiftPage() {
         square
       />
 
-      <PullQuote>
-        Want those eyes to pop? Go BOMB. Want the softest, most natural lift?
-        Korean is your lift.
-      </PullQuote>
-
       <h2 id="korean">What is a Korean lash lift?</h2>
       <p>
         The <strong>Korean Lash Lift and Tint</strong> uses a Korean lash lift
@@ -169,22 +148,21 @@ export default function KeratinLashLiftPage() {
         little above the BOMB.
       </p>
 
-      <Callout label="My quick pick guide">
-        <ul>
-          <li>
-            <strong>First lift, not sure?</strong> Keratin
-          </li>
-          <li>
-            <strong>Straight or downward lashes?</strong> BOMB
-          </li>
-          <li>
-            <strong>Want soft and natural?</strong> Korean
-          </li>
-          <li>
-            <strong>Want the longest stretch between visits?</strong> Keratin
-          </li>
-        </ul>
-      </Callout>
+      <h3>My quick pick guide</h3>
+      <ul>
+        <li>
+          <strong>First lift, not sure?</strong> Keratin
+        </li>
+        <li>
+          <strong>Straight or downward lashes?</strong> BOMB
+        </li>
+        <li>
+          <strong>Want soft and natural?</strong> Korean
+        </li>
+        <li>
+          <strong>Want the longest stretch between visits?</strong> Keratin
+        </li>
+      </ul>
 
       <h2 id="how-long">How long does each lift last?</h2>
       <p>
@@ -214,16 +192,15 @@ export default function KeratinLashLiftPage() {
         </a>
         ).
       </p>
-      <Callout label="Before your lift" tone="dark">
-        <ul>
-          <li>
-            Let me know about any eye conditions, allergies or sensitivities
-          </li>
-          <li>Take your contact lenses out</li>
-          <li>Stop lash serums 48 hours before</li>
-          <li>Leave at least 4 weeks between lifts</li>
-        </ul>
-      </Callout>
+      <h3>Before your lift</h3>
+      <ul>
+        <li>
+          Let me know about any eye conditions, allergies or sensitivities
+        </li>
+        <li>Take your contact lenses out</li>
+        <li>Stop lash serums 48 hours before</li>
+        <li>Leave at least 4 weeks between lifts</li>
+      </ul>
 
       <h2 id="book">Not sure which to pick?</h2>
       <p>

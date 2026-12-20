@@ -1,12 +1,6 @@
 // Written 2026-12-19, restyled 2026-12-20 in Jamie's first-person voice
 // (docs/BLOG-VOICE.md). Facts from the Facts Master and the live service pages.
-import {
-  Callout,
-  CompareTable,
-  PhotoPair,
-  PullQuote,
-  StatRow,
-} from '@/components/blog/article'
+import { CompareTable, PhotoPair } from '@/components/blog/article'
 import { BlogPostLayout } from '@/components/blog/blog-post-layout'
 import { Link } from '@/components/link'
 import { createPostMetadata } from '@/lib/blog-metadata'
@@ -72,16 +66,6 @@ export default function HowLongDoesTeethWhiteningLastPage() {
         your teeth and your habits.
       </p>
 
-      <StatRow
-        label="In-studio teeth whitening at a glance"
-        stats={[
-          { value: '6 mos', label: 'Results up to' },
-          { value: '40–60', label: 'Minutes in my chair' },
-          { value: '48 hrs', label: 'Avoid staining foods' },
-          { value: '$99', label: 'Basic session' },
-        ]}
-      />
-
       <h2 id="how-long">How long does teeth whitening last?</h2>
       <p>
         Health Canada notes that whitening results may last up to six months (
@@ -122,11 +106,6 @@ export default function HowLongDoesTeethWhiteningLastPage() {
         shade, but it doesn’t stop new stains from forming. That’s why your
         habits after the appointment matter so much.
       </p>
-
-      <PullQuote>
-        Whitening lightens the shade you have today. Your habits decide how long
-        it stays.
-      </PullQuote>
 
       <h2 id="options">Which whitening option should I choose?</h2>
       <CompareTable
@@ -174,15 +153,14 @@ export default function HowLongDoesTeethWhiteningLastPage() {
         </li>
       </ul>
 
-      <Callout label="My tips for making it last">
-        <ul>
-          <li>Avoid dark, staining foods and drinks for 48 hours afterwards</li>
-          <li>Use a straw for dark drinks when you can</li>
-          <li>Rinse with water after coffee, tea or wine</li>
-          <li>Keep up your regular brushing, flossing and dental cleanings</li>
-          <li>Use a whitening-safe toothpaste</li>
-        </ul>
-      </Callout>
+      <h3>My tips for making it last</h3>
+      <ul>
+        <li>Avoid dark, staining foods and drinks for 48 hours afterwards</li>
+        <li>Use a straw for dark drinks when you can</li>
+        <li>Rinse with water after coffee, tea or wine</li>
+        <li>Keep up your regular brushing, flossing and dental cleanings</li>
+        <li>Use a whitening-safe toothpaste</li>
+      </ul>
 
       <h2 id="wont-whiten">When won’t teeth whitening work?</h2>
       <p>
@@ -208,22 +186,21 @@ export default function HowLongDoesTeethWhiteningLastPage() {
         ).
       </p>
 
-      <Callout label="Who should skip whitening for now" tone="dark">
-        <p>
-          Hold off if you have active cavities, gum disease or gum recession,
-          exposed dentin, cracked teeth, a known peroxide allergy, or if you’re
-          pregnant, breastfeeding or under 18. Health Canada also notes that
-          temporary tooth sensitivity and gum irritation can occur with
-          whitening (
-          <a
-            href="https://www.canada.ca/en/health-canada/services/healthy-living/your-health/lifestyles/safe-use-home-tooth-whitening-kits.html"
-            {...ext}
-          >
-            Health Canada
-          </a>
-          ), so let me know about any sensitivity before your appointment.
-        </p>
-      </Callout>
+      <h3>Who should skip whitening for now</h3>
+      <p>
+        Hold off if you have active cavities, gum disease or gum recession,
+        exposed dentin, cracked teeth, a known peroxide allergy, or if you’re
+        pregnant, breastfeeding or under 18. Health Canada also notes that
+        temporary tooth sensitivity and gum irritation can occur with whitening
+        (
+        <a
+          href="https://www.canada.ca/en/health-canada/services/healthy-living/your-health/lifestyles/safe-use-home-tooth-whitening-kits.html"
+          {...ext}
+        >
+          Health Canada
+        </a>
+        ), so let me know about any sensitivity before your appointment.
+      </p>
 
       <h2 id="book">Ready for a brighter smile?</h2>
       <p>

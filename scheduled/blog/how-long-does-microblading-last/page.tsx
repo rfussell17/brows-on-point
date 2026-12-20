@@ -1,13 +1,6 @@
 // Written 2026-12-19, restyled 2026-12-20 in Jamie's first-person voice
 // (docs/BLOG-VOICE.md). Facts from the Facts Master and the live service pages.
-import {
-  Callout,
-  CompareTable,
-  PhotoPair,
-  PullQuote,
-  StatRow,
-  Timeline,
-} from '@/components/blog/article'
+import { CompareTable, PhotoPair } from '@/components/blog/article'
 import { BlogPostLayout } from '@/components/blog/blog-post-layout'
 import { Link } from '@/components/link'
 import { createPostMetadata } from '@/lib/blog-metadata'
@@ -79,16 +72,6 @@ export default function HowLongDoesMicrobladingLastPage() {
         change with your face and your taste over time.
       </p>
 
-      <StatRow
-        label="Microblading at a glance"
-        stats={[
-          { value: '1–2 yrs', label: 'Typically lasts' },
-          { value: '7–10', label: 'Days until normal fading' },
-          { value: '2 mos', label: 'Book your touch-up within' },
-          { value: '$275', label: 'First session' },
-        ]}
-      />
-
       <h2 id="how-long">How long does microblading last?</h2>
       <p>
         Most of my clients get 1 to 2 years before their brows need a colour
@@ -125,10 +108,6 @@ export default function HowLongDoesMicrobladingLastPage() {
         staying forever, and why the strokes soften over time.
       </p>
 
-      <PullQuote>
-        Semi-permanent is a feature, not a flaw. Your brows can grow with you.
-      </PullQuote>
-
       <h2 id="first-weeks">
         Why does it look lighter after the first week or two?
       </h2>
@@ -147,30 +126,24 @@ export default function HowLongDoesMicrobladingLastPage() {
         appointment.
       </p>
 
-      <Timeline
-        steps={[
-          {
-            when: 'Day 0',
-            title: 'Fresh brows',
-            body: 'Strokes look crisp and a little darker than your final result.',
-          },
-          {
-            when: 'Days 3–10',
-            title: 'Light flaking and fading',
-            body: 'The brows can look patchy or lighter as the skin heals. This is absolutely normal.',
-          },
-          {
-            when: 'Within 2 months',
-            title: 'Your touch-up',
-            body: 'We fill any strokes that didn’t hold evenly and fine-tune the shape.',
-          },
-          {
-            when: '1–2 years',
-            title: 'Colour refresh',
-            body: 'Once the strokes look noticeably softer, a refresh brings them back.',
-          },
-        ]}
-      />
+      <ul>
+        <li>
+          <strong>Day 0: Fresh brows.</strong> Strokes look crisp and a little
+          darker than your final result.
+        </li>
+        <li>
+          <strong>Days 3–10: Light flaking and fading.</strong> The brows can
+          look patchy or lighter as the skin heals. This is absolutely normal.
+        </li>
+        <li>
+          <strong>Within 2 months: Your touch-up.</strong> We fill any strokes
+          that didn’t hold evenly and fine-tune the shape.
+        </li>
+        <li>
+          <strong>1–2 years: Colour refresh.</strong> Once the strokes look
+          noticeably softer, a refresh brings them back.
+        </li>
+      </ul>
 
       <h2 id="what-affects-it">What makes microblading fade faster?</h2>
       <CompareTable
@@ -205,19 +178,18 @@ export default function HowLongDoesMicrobladingLastPage() {
         ]}
       />
 
-      <Callout label="My rules for making it last">
-        <ul>
-          <li>Keep the area clean and dry for 7 days after your appointment</li>
-          <li>
-            Use the aftercare product as directed, and avoid brow makeup for 2
-            weeks
-          </li>
-          <li>Skip swimming, saunas and heavy sweating while it heals</li>
-          <li>Keep direct sun off your brows while they heal</li>
-          <li>Keep retinol and exfoliants away from your brows once healed</li>
-          <li>Don’t skip the touch-up within 2 months</li>
-        </ul>
-      </Callout>
+      <h3>My rules for making it last</h3>
+      <ul>
+        <li>Keep the area clean and dry for 7 days after your appointment</li>
+        <li>
+          Use the aftercare product as directed, and avoid brow makeup for 2
+          weeks
+        </li>
+        <li>Skip swimming, saunas and heavy sweating while it heals</li>
+        <li>Keep direct sun off your brows while they heal</li>
+        <li>Keep retinol and exfoliants away from your brows once healed</li>
+        <li>Don’t skip the touch-up within 2 months</li>
+      </ul>
 
       <h2 id="refresh">When should I book a colour refresh?</h2>
       <p>

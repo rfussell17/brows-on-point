@@ -1,13 +1,6 @@
 // Written 2026-12-19, restyled 2026-12-20 in Jamie's first-person voice
 // (docs/BLOG-VOICE.md). Facts from the Facts Master and the live service pages.
-import {
-  Callout,
-  CompareTable,
-  Photo,
-  PullQuote,
-  StatRow,
-  Timeline,
-} from '@/components/blog/article'
+import { CompareTable, Photo } from '@/components/blog/article'
 import { BlogPostLayout } from '@/components/blog/blog-post-layout'
 import { Link } from '@/components/link'
 import { createPostMetadata } from '@/lib/blog-metadata'
@@ -79,16 +72,6 @@ export default function SalineVsLaserTattooRemovalPage() {
         what’s right for you.
       </p>
 
-      <StatRow
-        label="Saline removal at a glance"
-        stats={[
-          { value: '90 min', label: 'Per session' },
-          { value: '$125', label: 'Per session' },
-          { value: '7–14', label: 'Days for the scab to fall off' },
-          { value: '6–8 wks', label: 'Full healing between sessions' },
-        ]}
-      />
-
       <h2 id="how-saline-works">How does saline tattoo removal work?</h2>
       <p>
         Saline removal uses a needled machine to work a saline solution into the
@@ -150,10 +133,6 @@ export default function SalineVsLaserTattooRemovalPage() {
         situation.
       </p>
 
-      <PullQuote>
-        You’re not stuck with brows you don’t love. There’s a way back.
-      </PullQuote>
-
       <h2 id="emergency">What if my permanent makeup is brand new?</h2>
       <p>
         If you’ve just had permanent makeup done and you’re unhappy with it,
@@ -179,66 +158,50 @@ export default function SalineVsLaserTattooRemovalPage() {
       </p>
 
       <h2 id="healing">What does healing look like after saline removal?</h2>
-      <Timeline
-        steps={[
-          {
-            when: 'Days 1–3',
-            title: 'Keep it dry so a scab forms',
-            body: (
-              <ul>
-                <li>
-                  Blot with a clean paper towel every 30 to 60 minutes for the
-                  first few hours
-                </li>
-                <li>
-                  No water on the area, and keep shower spray off your face
-                </li>
-                <li>Skip ointments and creams for now</li>
-              </ul>
-            ),
-          },
-          {
-            when: 'Days 4–14',
-            title: 'Hands off the scab',
-            body: (
-              <ul>
-                <li>Let it fall off on its own, usually within 7 to 14 days</li>
-                <li>
-                  Avoid heavy workouts, saunas, hot tubs and long hot showers
-                </li>
-                <li>
-                  Keep makeup, active skincare and sunscreen off until the skin
-                  has closed
-                </li>
-              </ul>
-            ),
-          },
-          {
-            when: 'Weeks 2–8',
-            title: 'Soothe and protect',
-            body: (
-              <ul>
-                <li>
-                  Apply vitamin E oil or your recommended healing gel to the
-                  fresh skin
-                </li>
-                <li>
-                  Protect it from direct sun with a hat, sunglasses or mineral
-                  sunscreen
-                </li>
-                <li>Wait for full healing before another session</li>
-              </ul>
-            ),
-          },
-        ]}
-      />
+      <ul>
+        <li>
+          <strong>Days 1–3: Keep it dry so a scab forms.</strong>{' '}
+          <ul>
+            <li>
+              Blot with a clean paper towel every 30 to 60 minutes for the first
+              few hours
+            </li>
+            <li>No water on the area, and keep shower spray off your face</li>
+            <li>Skip ointments and creams for now</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Days 4–14: Hands off the scab.</strong>{' '}
+          <ul>
+            <li>Let it fall off on its own, usually within 7 to 14 days</li>
+            <li>Avoid heavy workouts, saunas, hot tubs and long hot showers</li>
+            <li>
+              Keep makeup, active skincare and sunscreen off until the skin has
+              closed
+            </li>
+          </ul>
+        </li>
+        <li>
+          <strong>Weeks 2–8: Soothe and protect.</strong>{' '}
+          <ul>
+            <li>
+              Apply vitamin E oil or your recommended healing gel to the fresh
+              skin
+            </li>
+            <li>
+              Protect it from direct sun with a hat, sunglasses or mineral
+              sunscreen
+            </li>
+            <li>Wait for full healing before another session</li>
+          </ul>
+        </li>
+      </ul>
 
-      <Callout label="The one rule I really mean" tone="dark">
-        <p>
-          Don’t pick the scab. The pigment we lifted is sitting in it, and
-          pulling it off early can compromise your results and risks scarring.
-        </p>
-      </Callout>
+      <h3>The one rule I really mean</h3>
+      <p>
+        Don’t pick the scab. The pigment we lifted is sitting in it, and pulling
+        it off early can compromise your results and risks scarring.
+      </p>
 
       <h2 id="who-should-wait">Who should wait?</h2>
       <p>

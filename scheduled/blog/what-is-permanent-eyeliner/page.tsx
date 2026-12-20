@@ -1,13 +1,6 @@
 // Written 2026-12-19, restyled 2026-12-20 in Jamie's first-person voice
 // (docs/BLOG-VOICE.md). Facts from the Facts Master and the live service pages.
-import {
-  Callout,
-  CompareTable,
-  Photo,
-  PullQuote,
-  StatRow,
-  Timeline,
-} from '@/components/blog/article'
+import { CompareTable, Photo } from '@/components/blog/article'
 import { BlogPostLayout } from '@/components/blog/blog-post-layout'
 import { Link } from '@/components/link'
 import { createPostMetadata } from '@/lib/blog-metadata'
@@ -75,16 +68,6 @@ export default function WhatIsPermanentEyelinerPage() {
         what the appointment involves, and what to expect while it heals.
       </p>
 
-      <StatRow
-        label="Permanent eyeliner at a glance"
-        stats={[
-          { value: '2–3 yrs', label: 'Typically lasts' },
-          { value: '1.5–2 hrs', label: 'Appointment time' },
-          { value: '7 days', label: 'Keep it clean and dry' },
-          { value: '2 wks', label: 'No eye makeup' },
-        ]}
-      />
-
       <h2 id="what-is-it">What is permanent eyeliner?</h2>
       <p>
         Permanent eyeliner is a cosmetic tattoo placed along the lash line. By
@@ -123,47 +106,36 @@ export default function WhatIsPermanentEyelinerPage() {
         natural version, and you can always add the lower line later.
       </p>
 
-      <PullQuote>
-        Nobody can quite tell what you’ve had done. They just notice your eyes
-        look more awake.
-      </PullQuote>
-
       <h2 id="how-it-works">How does a permanent eyeliner appointment work?</h2>
-      <Timeline
-        steps={[
-          {
-            when: 'Step 1',
-            title: 'Consultation',
-            body: 'We talk through the look you want and how thick the line should be.',
-          },
-          {
-            when: 'Step 2',
-            title: 'Numbing',
-            body: 'I apply a topical anesthetic. Most people feel pressure and some sensitivity rather than sharp pain.',
-          },
-          {
-            when: 'Step 3',
-            title: 'Pigment along the lash line',
-            body: 'I work slowly and carefully along the lash line. This is the longest part of your 1.5 to 2 hours.',
-          },
-          {
-            when: 'Step 4',
-            title: 'Aftercare',
-            body: 'You leave with your aftercare instructions, and we book your touch-up for within 2 months.',
-          },
-        ]}
-      />
+      <ul>
+        <li>
+          <strong>Step 1: Consultation.</strong> We talk through the look you
+          want and how thick the line should be.
+        </li>
+        <li>
+          <strong>Step 2: Numbing.</strong> I apply a topical anesthetic. Most
+          people feel pressure and some sensitivity rather than sharp pain.
+        </li>
+        <li>
+          <strong>Step 3: Pigment along the lash line.</strong> I work slowly
+          and carefully along the lash line. This is the longest part of your
+          1.5 to 2 hours.
+        </li>
+        <li>
+          <strong>Step 4: Aftercare.</strong> You leave with your aftercare
+          instructions, and we book your touch-up for within 2 months.
+        </li>
+      </ul>
 
-      <Callout label="Before you come in">
-        <ul>
-          <li>
-            Avoid blood thinners for 2 weeks before, unless they’re prescribed
-          </li>
-          <li>No alcohol for 48 hours before your appointment</li>
-          <li>Take out your contact lenses, and bring your glasses</li>
-          <li>Let me know about any eye conditions or sensitivities</li>
-        </ul>
-      </Callout>
+      <h3>Before you come in</h3>
+      <ul>
+        <li>
+          Avoid blood thinners for 2 weeks before, unless they’re prescribed
+        </li>
+        <li>No alcohol for 48 hours before your appointment</li>
+        <li>Take out your contact lenses, and bring your glasses</li>
+        <li>Let me know about any eye conditions or sensitivities</li>
+      </ul>
 
       <h2 id="healing">What does healing look like?</h2>
       <p>
@@ -191,15 +163,13 @@ export default function WhatIsPermanentEyelinerPage() {
       </p>
 
       <h2 id="who-should-wait">Who should wait?</h2>
-      <Callout label="When to wait" tone="dark">
-        <p>
-          Permanent eyeliner isn’t suitable during pregnancy or breastfeeding,
-          with active skin conditions or uncontrolled autoimmune conditions,
-          after recent chemotherapy, while taking blood thinners, or with a
-          history of keloid scarring. Lupus or rheumatoid arthritis needs to be
-          controlled and cleared with a doctor’s note first.
-        </p>
-      </Callout>
+      <p>
+        Permanent eyeliner isn’t suitable during pregnancy or breastfeeding,
+        with active skin conditions or uncontrolled autoimmune conditions, after
+        recent chemotherapy, while taking blood thinners, or with a history of
+        keloid scarring. Lupus or rheumatoid arthritis needs to be controlled
+        and cleared with a doctor’s note first.
+      </p>
       <p>
         Because the eye area is delicate, the FDA advises stopping any eye
         product that causes irritation and seeing a doctor if it continues (
