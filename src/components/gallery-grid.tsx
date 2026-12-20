@@ -1,5 +1,6 @@
 'use client'
 
+import { altFor } from '@/lib/image-alt'
 import { XMarkIcon } from '@heroicons/react/24/outline'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -49,8 +50,9 @@ export default function GalleryGrid({ groups }: { groups: GalleryGroup[] }) {
                   <Image
                     fill
                     src={src}
-                    alt={group.title}
+                    alt={altFor(src, `${group.title} photo`)}
                     sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
+                    quality={85}
                     className="object-cover transition duration-300 hover:scale-[1.03]"
                   />
                 </button>
@@ -70,9 +72,11 @@ export default function GalleryGrid({ groups }: { groups: GalleryGroup[] }) {
           <div className="relative">
             <Image
               src={open.src}
-              alt={open.title}
+              alt={altFor(open.src, `${open.title} photo`)}
               width={1600}
               height={1600}
+              sizes="(min-width: 1024px) 56rem, 90vw"
+              quality={90}
               className="h-auto max-h-[90vh] w-full object-contain"
             />
             <button

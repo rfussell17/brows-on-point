@@ -99,8 +99,8 @@ const groups: GalleryGroup[] = [
     images: [
       `${S}/smile/smile-tooth-gem-closeup-01.jpg`,
       `${S}/smile/smile-tooth-gem-closeup-02.jpg`,
-      `${S}/smile/smile-tooth-gem-closeup-03.jpg`,
-      `${S}/smile/smile-tooth-gem-closeup-04.jpg`,
+      `${S}/smile/smile-tooth-gem-closeup-05.jpg`,
+      `${S}/smile/smile-tooth-gem-closeup-09.jpg`,
     ],
   },
 ]

@@ -82,10 +82,12 @@ const Hero: React.FC<HeroProps> = ({ bgVariant = 'light' }) => {
       </div>
       <div className="lg:absolute lg:inset-y-0 lg:right-0 lg:w-1/2 lg:[clip-path:polygon(12%_0,100%_0,100%_100%,0_100%)]">
         <Image
-          alt=""
-          width={1000}
-          height={800}
-          src="/about/about-jamie-working-02.jpg"
+          alt="Jamie doing a permanent makeup brow treatment at the Brows on Point studio in West Kelowna"
+          width={1500}
+          height={2000}
+          src="/about/about-jamie-working-04.jpg"
+          quality={85}
+          priority
           className="aspect-[3/2] object-cover lg:aspect-auto lg:h-full lg:w-full"
           sizes="(min-width: 1024px) 50vw, 100vw"
         />

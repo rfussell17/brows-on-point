@@ -894,8 +894,8 @@ export const toothGemsServiceData: ServiceData = {
   galleryImages: [
     '/services/smile/smile-tooth-gem-closeup-01.jpg',
     '/services/smile/smile-tooth-gem-closeup-02.jpg',
-    '/services/smile/smile-tooth-gem-closeup-03.jpg',
-    '/services/smile/smile-tooth-gem-closeup-04.jpg',
+    '/services/smile/smile-tooth-gem-closeup-05.jpg',
+    '/services/smile/smile-tooth-gem-closeup-09.jpg',
   ],
   duration: '15-20 minutes',
   results: '6-24 months',
