@@ -18,7 +18,7 @@ import {
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Contact Me',
+  title: 'Contact Brows on Point, West Kelowna',
   description:
     'Contact Brows on Point in West Kelowna to book an appointment or have any questions about the services I offer.',
   alternates: { canonical: '/contact' },

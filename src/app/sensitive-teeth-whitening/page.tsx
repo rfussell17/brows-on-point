@@ -4,9 +4,9 @@ import { ogMeta } from '@/lib/site'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Sensitive Teeth Whitening in Kelowna',
+  title: '24K Gold Teeth Whitening in West Kelowna',
   description:
-    'Sensitive teeth? Brows on Point in West Kelowna has you covered, and offers 24k gold teeth whitening! $99. Book your appointment today.',
+    '24k gold teeth whitening at Brows on Point in West Kelowna: an in-studio cosmetic whitening session, serving Kelowna and the Westside. Book online.',
   alternates: { canonical: '/sensitive-teeth-whitening' },
   openGraph: ogMeta(
     '/og/sensitive-teeth-whitening-og_brows-on-point.jpg',

@@ -4,7 +4,7 @@ import { ogMeta } from '@/lib/site'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Saline Tattoo & PMU Removal in Kelowna',
+  title: 'Saline PMU Removal in West Kelowna & Kelowna',
   description:
     'Saline tattoo and eyebrow PMU removal in Kelowna at Brows on Point, a gentle alternative to laser removal. Sessions from $125. Book your consult today.',
   alternates: { canonical: '/saline-tattoo-removal' },

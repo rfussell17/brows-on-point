@@ -19,7 +19,7 @@ import {
 import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: {
-    absolute: 'Brows on Point | Brows, Lashes & Permanent Makeup in Kelowna',
+    absolute: 'Brows on Point | Lash, Brow & PMU Studio in West Kelowna',
   },
   description:
     'West Kelowna studio for brow tinting, lash lifts, microblading, powder brows, permanent eyeliner, tooth gems, RF skin tightening and teeth whitening.',

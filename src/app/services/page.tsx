@@ -17,7 +17,7 @@ import {
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'All Services in Kelowna',
+  title: 'Lash, Brow & PMU Services in West Kelowna',
   description:
     'All services at Brows on Point in West Kelowna: lash lifts, brow tinting, permanent makeup, teeth whitening and more. Book online.',
   alternates: { canonical: '/services' },
