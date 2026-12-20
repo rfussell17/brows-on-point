@@ -20,6 +20,7 @@ export const metadata: Metadata = {
   title: 'All Services in Kelowna',
   description:
     'All services at Brows on Point in West Kelowna: lash lifts, brow tinting, permanent makeup, teeth whitening and more. Book online.',
+  alternates: { canonical: '/services' },
   openGraph: ogMeta(
     '/og/all-services-og_brows-on-point.jpg',
     'My Services',

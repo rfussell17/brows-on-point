@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: 'Teeth Whitening in Kelowna',
   description:
     'Professional teeth whitening from $99 at Brows on Point. Basic, Ultra and 24k gold options. Book your whitening today.',
+  alternates: { canonical: '/teeth-whitening' },
   openGraph: ogMeta(
     '/og/teeth-whitening-og_brows-on-point.jpg',
     'Teeth Whitening',

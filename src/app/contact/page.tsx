@@ -21,6 +21,7 @@ export const metadata: Metadata = {
   title: 'Contact Me',
   description:
     'Contact Brows on Point in West Kelowna to book an appointment or have any questions about the services I offer.',
+  alternates: { canonical: '/contact' },
   openGraph: ogMeta(
     '/og/contact-og_brows-on-point.jpg',
     'Contact Brows on Point',

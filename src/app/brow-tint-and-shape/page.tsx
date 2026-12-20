@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: 'Eyebrow Tinting & Shaping in Kelowna',
   description:
     'Eyebrow tinting and shaping in Kelowna for $25 at Brows on Point. A semi-permanent tint darkens your brows while shaping cleans up the line.',
+  alternates: { canonical: '/brow-tint-and-shape' },
   openGraph: ogMeta(
     '/og/eyebrow-tint-and-shape-og_brows-on-point.jpg',
     'Eyebrow Tinting & Shaping',

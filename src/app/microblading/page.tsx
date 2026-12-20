@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: 'Microblading in Kelowna',
   description:
     'Microblading from $275 at Brows on Point in West Kelowna. Natural hair-like stroke brows for sparse or over-tweezed eyebrows. Book your appointment.',
+  alternates: { canonical: '/microblading' },
   openGraph: ogMeta(
     '/og/microblading-og_brows-on-point.jpg',
     'Microblading',

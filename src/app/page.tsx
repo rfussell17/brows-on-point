@@ -23,6 +23,7 @@ export const metadata: Metadata = {
   },
   description:
     'West Kelowna studio for brow tinting, lash lifts, microblading, powder brows, permanent eyeliner, tooth gems, RF skin tightening and teeth whitening.',
+  alternates: { canonical: '/' },
   openGraph: ogMeta('/og/brows-on-point-og.jpg', 'Brows on Point', '/'),
 }
 
