@@ -126,6 +126,7 @@ export function LocalBusinessJsonLd() {
       streetAddress: BUSINESS.address.street,
       addressLocality: BUSINESS.address.locality,
       addressRegion: BUSINESS.address.region,
+      postalCode: BUSINESS.address.postalCode,
       addressCountry: BUSINESS.address.country,
     },
     geo: GEO,

@@ -1,5 +1,13 @@
-// Written 2026-12-19 from the Facts Master and service pages. Health and aftercare
-// wording follows the live service pages; Jamie can review before the publish date.
+// Written 2026-12-19, restyled 2026-12-20 in Jamie's first-person voice
+// (docs/BLOG-VOICE.md). Facts from the Facts Master and the live service pages.
+import {
+  Callout,
+  CompareTable,
+  Photo,
+  PullQuote,
+  StatRow,
+  Timeline,
+} from '@/components/blog/article'
 import { BlogPostLayout } from '@/components/blog/blog-post-layout'
 import { Link } from '@/components/link'
 import { createPostMetadata } from '@/lib/blog-metadata'
@@ -9,6 +17,8 @@ const slug = 'does-microblading-hurt'
 const postMeta = blogPosts[slug]
 
 export const metadata = createPostMetadata(slug, postMeta)
+
+const ext = { target: '_blank', rel: 'noopener noreferrer' } as const
 
 const faqs = [
   {
@@ -62,115 +72,137 @@ export default function DoesMicrobladingHurtPage() {
       ]}
     >
       <p>
-        It’s one of the first questions people ask about microblading, and it
-        makes sense: it is a cosmetic tattoo. The honest answer is that most
-        people find it much more comfortable than they expected. Here’s what it
-        feels like and how to make it easier.
+        It’s one of the first questions I get about microblading, and it makes
+        total sense: it is a cosmetic tattoo. Here’s the honest answer: most of
+        my clients find it far more comfortable than they expected. Let me walk
+        you through what it actually feels like, and how to make it easier on
+        yourself.
       </p>
+
+      <StatRow
+        label="Microblading comfort at a glance"
+        stats={[
+          { value: 'Numbed', label: 'Before any strokes' },
+          { value: '2–2.5 hrs', label: 'Full appointment' },
+          { value: '48 hrs', label: 'No alcohol before' },
+          { value: '1–2 days', label: 'Typical tenderness' },
+        ]}
+      />
 
       <h2 id="does-it-hurt">Does microblading hurt?</h2>
       <p>
-        A topical anesthetic is applied before any strokes go in. A 2025 review
-        in Skin Appendage Disorders notes that microblading is frequently done
-        under topical anesthesia (
+        I apply a topical anesthetic before any strokes go in. A 2025 review in{' '}
+        <em>Skin Appendage Disorders</em> notes that microblading is frequently
+        done under topical anesthesia (
         <a
           href="https://karger.com/sad/article-split/11/4/355/919746/Eyebrow-Microblading-Science-Art-and-Complications"
-          target="_blank"
-          rel="noopener noreferrer"
+          {...ext}
         >
           Shishak and Kuthial, 2025
         </a>
         ). With numbing in place, most people describe the feeling as pressure
-        and a light scratching or “cat scratch” sensation rather than sharp
-        pain.
+        and a light scratching, “cat scratch” sensation rather than sharp pain.
+        Everyone’s sensitivity is different, so tell me how you’re doing and
+        we’ll go at your pace.
       </p>
 
+      <PullQuote>
+        Most clients find it far more comfortable than they expected.
+      </PullQuote>
+
       <h2 id="what-it-feels-like">What does it feel like, step by step?</h2>
-      <ol>
-        <li>
-          <strong>Brow mapping:</strong> no discomfort at all. Your shape is
-          measured and drawn on, and you approve it first.
-        </li>
-        <li>
-          <strong>Numbing:</strong> a topical anesthetic is applied to the brow
-          area.
-        </li>
-        <li>
-          <strong>Strokes:</strong> pressure and a scratching feeling. Some
-          areas, often the tails or the very front of the brow, can feel more
-          sensitive.
-        </li>
-        <li>
-          <strong>Colour check:</strong> a short pause to check saturation and
-          make adjustments.
-        </li>
-      </ol>
+      <Timeline
+        steps={[
+          {
+            when: 'Step 1',
+            title: 'Brow mapping',
+            body: 'No discomfort at all. I measure and draw your shape, and you approve it before anything else happens.',
+          },
+          {
+            when: 'Step 2',
+            title: 'Numbing',
+            body: 'A topical anesthetic goes on the brow area and is given time to work.',
+          },
+          {
+            when: 'Step 3',
+            title: 'Hair strokes',
+            body: 'Pressure and a scratching feeling. The tails or the very front of the brow can feel a bit more sensitive.',
+          },
+          {
+            when: 'Step 4',
+            title: 'Colour check',
+            body: 'A short pause while I check saturation and make adjustments.',
+          },
+        ]}
+      />
+
+      <Photo
+        src="/services/permanent-makeup/permanent-makeup-microblading-before-after-02.jpg"
+        caption="Microblading before and after."
+        square
+      />
 
       <h2 id="what-makes-it-worse">
         What makes microblading feel more uncomfortable?
       </h2>
-      <ul>
-        <li>
-          <strong>Caffeine</strong> on the day can make you jumpier and more
-          sensitive
-        </li>
-        <li>
-          <strong>Alcohol</strong> in the 48 hours before can increase bleeding
-          and sensitivity
-        </li>
-        <li>
-          <strong>Blood thinners</strong> increase bleeding, which can affect
-          both comfort and results
-        </li>
-        <li>
-          <strong>Sunburn or tanning</strong> on the brow area makes skin more
-          tender
-        </li>
-        <li>
-          <strong>Nerves.</strong> Being tense makes everything feel sharper
-        </li>
-      </ul>
+      <CompareTable
+        caption="What can make microblading more uncomfortable"
+        columns={['Factor', 'Why it matters']}
+        rows={[
+          ['Caffeine on the day', 'It can make you jumpier and more sensitive'],
+          [
+            'Alcohol in the 48 hours before',
+            'It can increase bleeding and sensitivity',
+          ],
+          [
+            'Blood thinners',
+            'More bleeding, which affects both comfort and results',
+          ],
+          ['Sunburn or a tan on the brows', 'Skin is already tender'],
+          ['Nerves', 'Being tense makes everything feel sharper'],
+        ]}
+      />
 
-      <h2 id="how-to-prepare">How should I prepare to keep it comfortable?</h2>
-      <ul>
-        <li>
-          Avoid blood thinners for 2 weeks before, unless they’re prescribed
-        </li>
-        <li>No alcohol for 48 hours before your appointment</li>
-        <li>No caffeine on the day</li>
-        <li>Stop retinol on the brow area 2 weeks before</li>
-        <li>No chemical peels or Botox in the brow area 30 days before</li>
-        <li>Eat beforehand and arrive with time to settle in</li>
-      </ul>
+      <Callout label="My prep list for a comfortable appointment">
+        <ul>
+          <li>
+            Avoid blood thinners for 2 weeks before, unless they’re prescribed
+          </li>
+          <li>No alcohol for 48 hours before your appointment</li>
+          <li>No caffeine on the day</li>
+          <li>Stop retinol on the brow area 2 weeks before</li>
+          <li>No chemical peels or Botox in the brow area 30 days before</li>
+          <li>Eat beforehand and arrive with time to settle in</li>
+        </ul>
+      </Callout>
 
       <h2 id="after">How do brows feel afterwards?</h2>
       <p>
         Some redness and tenderness right after the appointment is common, and
-        usually settles within a day or two. As the brows heal over the next
-        week or so, they may feel tight or itchy. Don’t pick or scratch, and
-        follow the aftercare you’re given.
+        usually settles within a day or two. As your brows heal over the next
+        week or so, they may feel tight or itchy. That’s absolutely normal. Just
+        don’t pick or scratch, and follow the aftercare I give you.
       </p>
 
       <h2 id="safety">What should I check before booking?</h2>
       <p>
-        Comfort also depends on a clean, careful setup. Interior Health advises
-        checking that equipment is sterilized and that single-use tools are
-        opened in front of you (
+        Comfort also comes down to a clean, careful setup. Interior Health
+        advises checking that equipment is sterilized and that single-use tools
+        are opened in front of you (
         <a
           href="https://infotel.ca/newsitem/caution-advised-when-getting-cosmetic-tattoos-interior-health/it36990"
-          target="_blank"
-          rel="noopener noreferrer"
+          {...ext}
         >
           Interior Health, via iNFOnews
         </a>
-        ).
+        ). Feel free to ask me about any of it.
       </p>
 
       <h2 id="book">Ready when you are</h2>
       <p>
-        Brows on Point is a brow and permanent makeup studio in West Kelowna,
-        serving Kelowna, Peachland and Lake Country. For pricing and how
-        appointments work, see
+        My brow and permanent makeup studio is in West Kelowna, and I see
+        clients from Kelowna, Peachland and Lake Country too. For pricing and
+        how appointments work, see{' '}
         <Link href="/microblading">microblading in West Kelowna</Link>.
       </p>
     </BlogPostLayout>

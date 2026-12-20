@@ -10,7 +10,7 @@ export const CONTACT_FORM_URL = '/contact#contact-form'
 // Sourced directly from live Acuity service descriptions (Jamie's own text,
 // repeated across many appointment types), not the questionnaire. No postal
 // code appears anywhere in that source, so none is invented here.
-export const BUSINESS_ADDRESS = '3344 Sundance Drive, West Kelowna, BC'
+export const BUSINESS_ADDRESS = '3344 Sundance Drive, West Kelowna, BC V4T 1S5'
 
 // Sourced from the old live site (browsonpointkelowna.com/services), which
 // lists both directly. Not in the questionnaire, but not contradicted by it
