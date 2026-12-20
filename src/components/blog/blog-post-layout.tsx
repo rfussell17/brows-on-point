@@ -56,7 +56,7 @@ export function BlogPostLayout({
 
       <article className="blog-article bg-light py-20 sm:py-28">
         <Container>
-          <div>
+          <div className="mx-auto max-w-5xl">
             <Link
               href="/blog"
               className="inline-flex items-center gap-2 text-small font-semibold text-secondary-600 hover:text-secondary-700"
