@@ -1,0 +1,43 @@
+name: Publish scheduled blog posts
+
+# Runs daily from the deploy branch (main). Posts queued in scheduled/blog/
+# only go live after the seo integration branch has been merged to main.
+on:
+  schedule:
+    - cron: '17 14 * * *' # 6:17 AM Pacific (7:17 AM during daylight time)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Publish due posts
+        id: publish
+        run: |
+          node scripts/publish-scheduled.mjs
+          if [ -n "$(git status --porcelain)" ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Check the site still builds
+        if: steps.publish.outputs.changed == 'true'
+        run: |
+          npm ci
+          npx prettier --write src/lib/blog-posts.ts
+          npm run build
+      - name: Commit and push
+        if: steps.publish.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A src scheduled
+          git commit -m "Publish scheduled blog posts"
+          git push origin HEAD:main
