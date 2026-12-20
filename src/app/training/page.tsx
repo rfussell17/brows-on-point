@@ -18,6 +18,7 @@ export const metadata: Metadata = {
   title: 'Lash Lift & Teeth Whitening Training',
   description:
     'Train with Brows on Point in West Kelowna. Hands-on lash lift and teeth whitening training courses for aspiring beauty professionals.',
+  alternates: { canonical: '/training' },
   openGraph: ogMeta(
     '/og/training-og_brows-on-point.jpg',
     'Lash Lift & Teeth Whitening Training',

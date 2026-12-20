@@ -17,6 +17,7 @@ export const metadata: Metadata = {
   title: 'About Jamie & Brows on Point',
   description:
     'Learn about Brows on Point, a West Kelowna beauty studio specializing in lash lifts, teeth whitening, permanent makeup, and more since 2016.',
+  alternates: { canonical: '/about' },
   openGraph: ogMeta(
     '/og/about-og_brows-on-point.jpg',
     'About Brows on Point',

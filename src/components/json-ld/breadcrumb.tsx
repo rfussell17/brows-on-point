@@ -8,6 +8,8 @@ export function BreadcrumbJsonLd({
   const data = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
+    // Stable id so the page's WebPage node can point at it.
+    '@id': `${SITE_URL}${items[items.length - 1]?.path ?? '/'}#breadcrumb`,
     itemListElement: items.map((item, index) => ({
       '@type': 'ListItem',
       position: index + 1,

@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   title: 'Gallery',
   description:
     'Before and after photos of lash lifts, brows, permanent makeup, teeth whitening and tooth gems at Brows on Point in West Kelowna.',
+  alternates: { canonical: '/gallery' },
   openGraph: ogMeta(
     '/og/brows-on-point-og.jpg',
     'Brows on Point Gallery',
