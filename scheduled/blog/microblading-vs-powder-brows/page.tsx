@@ -1,12 +1,6 @@
 // Written 2026-12-19, restyled 2026-12-20 in Jamie's first-person voice
 // (docs/BLOG-VOICE.md). Facts from the Facts Master and the live service pages.
-import {
-  Callout,
-  CompareTable,
-  PhotoPair,
-  PullQuote,
-  StatRow,
-} from '@/components/blog/article'
+import { CompareTable, PhotoPair } from '@/components/blog/article'
 import { BlogPostLayout } from '@/components/blog/blog-post-layout'
 import { Link } from '@/components/link'
 import { createPostMetadata } from '@/lib/blog-metadata'
@@ -81,16 +75,6 @@ export default function MicrobladingVsPowderBrowsPage() {
         your morning routine.
       </p>
 
-      <StatRow
-        label="Microblading and powder brows at a glance"
-        stats={[
-          { value: '$275', label: 'Microblading' },
-          { value: '$300', label: 'Powder brows' },
-          { value: '2–2.5 hrs', label: 'Either appointment' },
-          { value: '6–8 wks', label: 'Until your touch-up' },
-        ]}
-      />
-
       <h2 id="difference">
         What is the difference between microblading and powder brows?
       </h2>
@@ -158,11 +142,6 @@ export default function MicrobladingVsPowderBrowsPage() {
         </li>
       </ul>
 
-      <PullQuote>
-        Neither is better. The right one is the one that matches how you already
-        wear your brows.
-      </PullQuote>
-
       <h2 id="skin-type">Which is better for oily or mature skin?</h2>
       <p>
         Skin type is often the deciding factor. A 2025 review in{' '}
@@ -201,35 +180,34 @@ export default function MicrobladingVsPowderBrowsPage() {
         within 2 months, because some strokes don’t hold evenly the first time.
       </p>
 
-      <Callout label="What to check before booking either">
-        <p>
-          Both are tattoo procedures, so hygiene matters. Interior Health
-          advises checking that:
-        </p>
-        <ul>
-          <li>Equipment is sterilized</li>
-          <li>Single-use tools are opened in front of you</li>
-          <li>The studio has been inspected</li>
-        </ul>
-        <p>
-          (
-          <a
-            href="https://infotel.ca/newsitem/caution-advised-when-getting-cosmetic-tattoos-interior-health/it36990"
-            {...ext}
-          >
-            Interior Health, via iNFOnews
-          </a>
-          ). BC lists microblading and micropigmentation among the personal
-          services that provincial health guidelines cover (
-          <a
-            href="https://www2.gov.bc.ca/gov/content/health/keeping-bc-healthy-safe/pses-mpes"
-            {...ext}
-          >
-            Government of BC
-          </a>
-          ).
-        </p>
-      </Callout>
+      <h3>What to check before booking either</h3>
+      <p>
+        Both are tattoo procedures, so hygiene matters. Interior Health advises
+        checking that:
+      </p>
+      <ul>
+        <li>Equipment is sterilized</li>
+        <li>Single-use tools are opened in front of you</li>
+        <li>The studio has been inspected</li>
+      </ul>
+      <p>
+        (
+        <a
+          href="https://infotel.ca/newsitem/caution-advised-when-getting-cosmetic-tattoos-interior-health/it36990"
+          {...ext}
+        >
+          Interior Health, via iNFOnews
+        </a>
+        ). BC lists microblading and micropigmentation among the personal
+        services that provincial health guidelines cover (
+        <a
+          href="https://www2.gov.bc.ca/gov/content/health/keeping-bc-healthy-safe/pses-mpes"
+          {...ext}
+        >
+          Government of BC
+        </a>
+        ).
+      </p>
 
       <h2 id="cost">How much do they cost?</h2>
       <ul>
@@ -242,13 +220,12 @@ export default function MicrobladingVsPowderBrowsPage() {
         and we’ll figure it out together.
       </p>
 
-      <Callout label="When to wait" tone="dark">
-        <p>
-          Neither treatment is suitable during pregnancy or breastfeeding, or
-          with some medical conditions and medications. I’ll ask about your
-          health before we start, so we know it’s the right time for you.
-        </p>
-      </Callout>
+      <h3>When to wait</h3>
+      <p>
+        Neither treatment is suitable during pregnancy or breastfeeding, or with
+        some medical conditions and medications. I’ll ask about your health
+        before we start, so we know it’s the right time for you.
+      </p>
 
       <h2 id="book">Still deciding?</h2>
       <p>

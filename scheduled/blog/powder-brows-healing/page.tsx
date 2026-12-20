@@ -1,13 +1,6 @@
 // Written 2026-12-19, restyled 2026-12-20 in Jamie's first-person voice
 // (docs/BLOG-VOICE.md). Facts from the Facts Master and the live service pages.
-import {
-  Callout,
-  CompareTable,
-  PhotoPair,
-  PullQuote,
-  StatRow,
-  Timeline,
-} from '@/components/blog/article'
+import { PhotoPair, Timeline } from '@/components/blog/article'
 import { BlogPostLayout } from '@/components/blog/blog-post-layout'
 import { Link } from '@/components/link'
 import { createPostMetadata } from '@/lib/blog-metadata'
@@ -74,16 +67,6 @@ export default function PowderBrowsHealingPage() {
         panic at the mirror.
       </p>
 
-      <StatRow
-        label="Powder brows healing at a glance"
-        stats={[
-          { value: '7 days', label: 'Keep them clean and dry' },
-          { value: '25–50%', label: 'Normal fading after session one' },
-          { value: '6–8 wks', label: 'Your touch-up' },
-          { value: '3–4 wks', label: 'Then your final result' },
-        ]}
-      />
-
       <PhotoPair
         photos={[
           {
@@ -141,11 +124,6 @@ export default function PowderBrowsHealingPage() {
         ]}
       />
 
-      <PullQuote>
-        The touch-up is part of the process, not a fix for something that went
-        wrong.
-      </PullQuote>
-
       <h2 id="fading">Is it normal for powder brows to fade so much?</h2>
       <p>
         Yes! Fading and lightening of 25 to 50% after your first session is
@@ -156,51 +134,41 @@ export default function PowderBrowsHealingPage() {
       </p>
 
       <h2 id="aftercare">What helps powder brows heal well?</h2>
-      <Callout label="My healing rules">
-        <ul>
-          <li>Follow the 7-day clean-and-dry rule</li>
-          <li>Use only the aftercare product I give you</li>
-          <li>Keep sun off your brows while they heal</li>
-          <li>Don’t pick, scratch or rub</li>
-          <li>
-            Skip chemical peels and Botox in the brow area for 30 days after
-          </li>
-          <li>Come to your touch-up</li>
-        </ul>
-      </Callout>
+      <ul>
+        <li>Follow the 7-day clean-and-dry rule</li>
+        <li>Use only the aftercare product I give you</li>
+        <li>Keep sun off your brows while they heal</li>
+        <li>Don’t pick, scratch or rub</li>
+        <li>
+          Skip chemical peels and Botox in the brow area for 30 days after
+        </li>
+        <li>Come to your touch-up</li>
+      </ul>
 
       <h2 id="normal-or-not">What’s normal, and what isn’t?</h2>
-      <CompareTable
-        caption="Normal healing compared with signs to get checked"
-        columns={['Normal while healing', 'Get it checked']}
-        rows={[
-          [
-            'Redness and tenderness for the first few days',
-            'Pain that gets worse instead of better',
-          ],
-          ['Tightness and itching', 'Swelling that keeps increasing'],
-          ['Flaking and patchy colour in week 2', 'Heat or discharge'],
-          [
-            'Lighter colour in weeks 3 to 6',
-            'Anything that doesn’t look or feel right to you',
-          ],
-        ]}
-      />
+      <p>
+        <strong>Normal while healing:</strong> redness and tenderness for the
+        first few days, tightness and itching, flaking and patchy colour in week
+        2, and lighter colour in weeks 3 to 6.
+      </p>
+      <p>
+        <strong>Get it checked:</strong> pain that gets worse instead of better,
+        swelling that keeps increasing, heat or discharge, or anything that
+        doesn’t look or feel right to you.
+      </p>
 
-      <Callout label="When to get healing checked" tone="dark">
-        <p>
-          A 2025 review in <em>Skin Appendage Disorders</em> notes that
-          infection after brow cosmetic tattooing is rare but does happen (
-          <a
-            href="https://karger.com/sad/article-split/11/4/355/919746/Eyebrow-Microblading-Science-Art-and-Complications"
-            {...ext}
-          >
-            Shishak and Kuthial, 2025
-          </a>
-          ). If something doesn’t look or feel right, contact me and see a
-          doctor.
-        </p>
-      </Callout>
+      <h3>When to get healing checked</h3>
+      <p>
+        A 2025 review in <em>Skin Appendage Disorders</em> notes that infection
+        after brow cosmetic tattooing is rare but does happen (
+        <a
+          href="https://karger.com/sad/article-split/11/4/355/919746/Eyebrow-Microblading-Science-Art-and-Complications"
+          {...ext}
+        >
+          Shishak and Kuthial, 2025
+        </a>
+        ). If something doesn’t look or feel right, contact me and see a doctor.
+      </p>
 
       <p>
         Hygiene in the studio matters too. Interior Health advises checking that

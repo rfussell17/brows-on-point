@@ -1,13 +1,6 @@
 // Written 2026-12-19, restyled 2026-12-20 in Jamie's first-person voice
 // (docs/BLOG-VOICE.md). Facts from the Facts Master and the live service pages.
-import {
-  Callout,
-  CompareTable,
-  Photo,
-  PullQuote,
-  StatRow,
-  Timeline,
-} from '@/components/blog/article'
+import { Photo, Timeline } from '@/components/blog/article'
 import { BlogPostLayout } from '@/components/blog/blog-post-layout'
 import { Link } from '@/components/link'
 import { createPostMetadata } from '@/lib/blog-metadata'
@@ -79,16 +72,6 @@ export default function DoesMicrobladingHurtPage() {
         yourself.
       </p>
 
-      <StatRow
-        label="Microblading comfort at a glance"
-        stats={[
-          { value: 'Numbed', label: 'Before any strokes' },
-          { value: '2–2.5 hrs', label: 'Full appointment' },
-          { value: '48 hrs', label: 'No alcohol before' },
-          { value: '1–2 days', label: 'Typical tenderness' },
-        ]}
-      />
-
       <h2 id="does-it-hurt">Does microblading hurt?</h2>
       <p>
         I apply a topical anesthetic before any strokes go in. A 2025 review in{' '}
@@ -105,10 +88,6 @@ export default function DoesMicrobladingHurtPage() {
         Everyone’s sensitivity is different, so tell me how you’re doing and
         we’ll go at your pace.
       </p>
-
-      <PullQuote>
-        Most clients find it far more comfortable than they expected.
-      </PullQuote>
 
       <h2 id="what-it-feels-like">What does it feel like, step by step?</h2>
       <Timeline
@@ -145,36 +124,39 @@ export default function DoesMicrobladingHurtPage() {
       <h2 id="what-makes-it-worse">
         What makes microblading feel more uncomfortable?
       </h2>
-      <CompareTable
-        caption="What can make microblading more uncomfortable"
-        columns={['Factor', 'Why it matters']}
-        rows={[
-          ['Caffeine on the day', 'It can make you jumpier and more sensitive'],
-          [
-            'Alcohol in the 48 hours before',
-            'It can increase bleeding and sensitivity',
-          ],
-          [
-            'Blood thinners',
-            'More bleeding, which affects both comfort and results',
-          ],
-          ['Sunburn or a tan on the brows', 'Skin is already tender'],
-          ['Nerves', 'Being tense makes everything feel sharper'],
-        ]}
-      />
+      <ul>
+        <li>
+          <strong>Caffeine on the day</strong> can make you jumpier and more
+          sensitive.
+        </li>
+        <li>
+          <strong>Alcohol in the 48 hours before</strong> can increase bleeding
+          and sensitivity.
+        </li>
+        <li>
+          <strong>Blood thinners</strong> mean more bleeding, which affects both
+          comfort and results.
+        </li>
+        <li>
+          <strong>Sunburn or a tan on the brows</strong> leaves the skin already
+          tender.
+        </li>
+        <li>
+          <strong>Nerves.</strong> Being tense makes everything feel sharper.
+        </li>
+      </ul>
 
-      <Callout label="My prep list for a comfortable appointment">
-        <ul>
-          <li>
-            Avoid blood thinners for 2 weeks before, unless they’re prescribed
-          </li>
-          <li>No alcohol for 48 hours before your appointment</li>
-          <li>No caffeine on the day</li>
-          <li>Stop retinol on the brow area 2 weeks before</li>
-          <li>No chemical peels or Botox in the brow area 30 days before</li>
-          <li>Eat beforehand and arrive with time to settle in</li>
-        </ul>
-      </Callout>
+      <h3>My prep list for a comfortable appointment</h3>
+      <ul>
+        <li>
+          Avoid blood thinners for 2 weeks before, unless they’re prescribed
+        </li>
+        <li>No alcohol for 48 hours before your appointment</li>
+        <li>No caffeine on the day</li>
+        <li>Stop retinol on the brow area 2 weeks before</li>
+        <li>No chemical peels or Botox in the brow area 30 days before</li>
+        <li>Eat beforehand and arrive with time to settle in</li>
+      </ul>
 
       <h2 id="after">How do brows feel afterwards?</h2>
       <p>

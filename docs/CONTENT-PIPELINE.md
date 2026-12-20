@@ -18,7 +18,7 @@ Refresh the Audit tab, AI prompt log (Ahrefs Brand Radar report `01a2914a-c07e-7
 
 ## Post standard
 
-- Voice and format: follow `docs/BLOG-VOICE.md`. Posts are first person as Jamie, 1,100 to 1,600 words, with the branded pieces in `src/components/blog/article.tsx` (stat row, photos, table, timeline, callout, pull quote).
+- Voice and format: follow `docs/BLOG-VOICE.md`. Posts are first person as Jamie, text first, as long as the topic needs, with one or two visuals (photos, plus a table or timeline only where it really helps).
 - `meta.json`: `title`, `description` (150 to 158 characters), `date` (the publish date, YYYY-MM-DD), `category`, `keywords`, `ogImage`.
 - Open with a 40 to 60 word direct answer (the `tldr.summary` prop).
 - H2s phrased as the questions people search.

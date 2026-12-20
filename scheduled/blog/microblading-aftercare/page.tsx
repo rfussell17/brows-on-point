@@ -1,13 +1,6 @@
 // Written 2026-12-19, restyled 2026-12-20 in Jamie's first-person voice
 // (docs/BLOG-VOICE.md). Facts from the Facts Master and the live service pages.
-import {
-  Callout,
-  CompareTable,
-  PhotoPair,
-  PullQuote,
-  StatRow,
-  Timeline,
-} from '@/components/blog/article'
+import { PhotoPair, Timeline } from '@/components/blog/article'
 import { BlogPostLayout } from '@/components/blog/blog-post-layout'
 import { Link } from '@/components/link'
 import { createPostMetadata } from '@/lib/blog-metadata'
@@ -77,16 +70,6 @@ export default function MicrobladingAftercarePage() {
         simple, day-by-day guide. You’ll also leave your appointment with
         written instructions, so always follow those first.
       </p>
-
-      <StatRow
-        label="Microblading aftercare at a glance"
-        stats={[
-          { value: '7 days', label: 'Clean and dry' },
-          { value: '2 wks', label: 'No brow makeup' },
-          { value: '3–5', label: 'Days until peeling starts' },
-          { value: '2 mos', label: 'Touch-up within' },
-        ]}
-      />
 
       <h2 id="timeline">
         What does microblading healing look like, day by day?
@@ -158,66 +141,55 @@ export default function MicrobladingAftercarePage() {
         takes care of the rest.
       </p>
 
-      <PullQuote>
-        Don’t judge your brows at week three. Judge them after your touch-up.
-      </PullQuote>
-
       <h2 id="dos-donts">What should I do and avoid while healing?</h2>
-      <CompareTable
-        caption="Microblading aftercare do’s and don’ts"
-        columns={['Do', 'Don’t']}
-        rows={[
-          [
-            'Use only the aftercare product I give you',
-            'Use other creams, makeup or brow products for 2 weeks',
-          ],
-          [
-            'Keep the area clean and dry for 7 days',
-            'Let shower water or face wash run over your brows',
-          ],
-          ['Let flakes come away on their own', 'Pick, scratch or rub'],
-          [
-            'Keep direct sun off your brows',
-            'Swim, sauna, steam or do heavy workouts',
-          ],
-          [
-            'Book your touch-up within 2 months',
-            'Use retinol, exfoliating acids or peels near the area',
-          ],
-        ]}
-      />
+      <p>
+        <strong>Do:</strong>
+      </p>
+      <ul>
+        <li>Use only the aftercare product I give you</li>
+        <li>Keep the area clean and dry for 7 days</li>
+        <li>Let flakes come away on their own</li>
+        <li>Keep direct sun off your brows</li>
+        <li>Book your touch-up within 2 months</li>
+      </ul>
+      <p>
+        <strong>Don’t:</strong>
+      </p>
+      <ul>
+        <li>Use other creams, makeup or brow products for 2 weeks</li>
+        <li>Let shower water or face wash run over your brows</li>
+        <li>Pick, scratch or rub</li>
+        <li>Swim, sauna, steam or do heavy workouts</li>
+        <li>Use retinol, exfoliating acids or peels near the area</li>
+      </ul>
 
       <h2 id="long-term">How do I keep my brows fresh after healing?</h2>
-      <Callout label="Long-term brow care">
-        <ul>
-          <li>Wear a hat or sunscreen on your brows in strong sun</li>
-          <li>Keep retinol and exfoliants off your brows</li>
-          <li>Book a colour refresh when your brows look noticeably softer</li>
-        </ul>
-        <p>
-          For more on fading, read{' '}
-          <Link href="/blog/how-long-does-microblading-last">
-            how long microblading lasts
-          </Link>
-          .
-        </p>
-      </Callout>
+      <ul>
+        <li>Wear a hat or sunscreen on your brows in strong sun</li>
+        <li>Keep retinol and exfoliants off your brows</li>
+        <li>Book a colour refresh when your brows look noticeably softer</li>
+      </ul>
+      <p>
+        For more on fading, read{' '}
+        <Link href="/blog/how-long-does-microblading-last">
+          how long microblading lasts
+        </Link>
+        .
+      </p>
 
       <h2 id="when-to-worry">When should I get my brows checked?</h2>
-      <Callout label="Signs to get checked" tone="dark">
-        <p>
-          Mild redness, tightness and itching are part of healing. Increasing
-          pain, swelling, heat, spreading redness or discharge are not.
-          Infection after microblading is rare, but it does happen (
-          <a
-            href="https://karger.com/sad/article-split/11/4/355/919746/Eyebrow-Microblading-Science-Art-and-Complications"
-            {...ext}
-          >
-            Shishak and Kuthial, 2025
-          </a>
-          ). If something doesn’t look right, contact me and see a doctor.
-        </p>
-      </Callout>
+      <p>
+        Mild redness, tightness and itching are part of healing. Increasing
+        pain, swelling, heat, spreading redness or discharge are not. Infection
+        after microblading is rare, but it does happen (
+        <a
+          href="https://karger.com/sad/article-split/11/4/355/919746/Eyebrow-Microblading-Science-Art-and-Complications"
+          {...ext}
+        >
+          Shishak and Kuthial, 2025
+        </a>
+        ). If something doesn’t look right, contact me and see a doctor.
+      </p>
 
       <h2 id="book">Planning new brows?</h2>
       <p>

@@ -1,13 +1,6 @@
 // Written 2026-12-19, restyled 2026-12-20 in Jamie's first-person voice
 // (docs/BLOG-VOICE.md). Facts from the Facts Master and the live service pages.
-import {
-  Callout,
-  CompareTable,
-  PhotoPair,
-  PullQuote,
-  StatRow,
-  Timeline,
-} from '@/components/blog/article'
+import { CompareTable, PhotoPair } from '@/components/blog/article'
 import { BlogPostLayout } from '@/components/blog/blog-post-layout'
 import { Link } from '@/components/link'
 import { createPostMetadata } from '@/lib/blog-metadata'
@@ -69,16 +62,6 @@ export default function AreToothGemsSafePage() {
         hygiene around the gem, or prying it off at home. Here’s what dental
         sources say, and how I keep the risk low in my studio.
       </p>
-
-      <StatRow
-        label="Tooth gems at a glance"
-        stats={[
-          { value: '15–20', label: 'Minutes in my chair' },
-          { value: '0', label: 'Drilling' },
-          { value: '6–24 mos', label: 'Typically lasts' },
-          { value: '$40', label: 'Your first gem' },
-        ]}
-      />
 
       <h2 id="what-are-they">What is a tooth gem?</h2>
       <p>
@@ -152,10 +135,6 @@ export default function AreToothGemsSafePage() {
         ]}
       />
 
-      <PullQuote>
-        The gem is rarely the problem. The glue and the removal are.
-      </PullQuote>
-
       <h2 id="plaque">Can tooth gems cause cavities?</h2>
       <p>
         A gem creates a little edge where food and plaque can collect. Both
@@ -172,46 +151,37 @@ export default function AreToothGemsSafePage() {
         regular dental checkups.
       </p>
 
-      <Callout label="Check with your dentist first if" tone="dark">
-        <p>
-          A gem belongs on a healthy tooth. If you have a cavity, a cracked
-          tooth or recent dental work on the tooth you’re thinking about, talk
-          to your dentist before booking, and let me know about any recent
-          dental work at your appointment.
-        </p>
-      </Callout>
+      <h3>Check with your dentist first if</h3>
+      <p>
+        A gem belongs on a healthy tooth. If you have a cavity, a cracked tooth
+        or recent dental work on the tooth you’re thinking about, talk to your
+        dentist before booking, and let me know about any recent dental work at
+        your appointment.
+      </p>
 
       <h2 id="aftercare">How do I look after a tooth gem?</h2>
-      <Timeline
-        steps={[
-          {
-            when: 'First hour',
-            title: 'Let it cure',
-            body: 'No eating or drinking for at least 60 minutes, and no touching it with your fingers or tongue.',
-          },
-          {
-            when: 'First 24 hours',
-            title: 'Go easy',
-            body: (
-              <ul>
-                <li>Soft foods only, like yogurt, smoothies and soups</li>
-                <li>Skip brushing that tooth and rinse gently instead</li>
-                <li>Avoid acidic and fizzy drinks</li>
-              </ul>
-            ),
-          },
-          {
-            when: 'First 48 hours',
-            title: 'No electric brush on the gem',
-            body: 'Keep electric toothbrush heads off the gem itself.',
-          },
-          {
-            when: 'Ongoing',
-            title: 'Brush around it gently',
-            body: 'Use a soft-bristled brush around the edges and keep flossing the teeth beside it.',
-          },
-        ]}
-      />
+      <ul>
+        <li>
+          <strong>First hour: Let it cure.</strong> No eating or drinking for at
+          least 60 minutes, and no touching it with your fingers or tongue.
+        </li>
+        <li>
+          <strong>First 24 hours: Go easy.</strong>{' '}
+          <ul>
+            <li>Soft foods only, like yogurt, smoothies and soups</li>
+            <li>Skip brushing that tooth and rinse gently instead</li>
+            <li>Avoid acidic and fizzy drinks</li>
+          </ul>
+        </li>
+        <li>
+          <strong>First 48 hours: No electric brush on the gem.</strong> Keep
+          electric toothbrush heads off the gem itself.
+        </li>
+        <li>
+          <strong>Ongoing: Brush around it gently.</strong> Use a soft-bristled
+          brush around the edges and keep flossing the teeth beside it.
+        </li>
+      </ul>
       <p>
         If a gem comes loose, don’t try to reattach it yourself. Book in and I
         can replace it.

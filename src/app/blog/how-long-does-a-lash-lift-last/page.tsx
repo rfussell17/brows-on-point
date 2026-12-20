@@ -1,13 +1,6 @@
 // Written 2026-12-19, restyled 2026-12-20 in Jamie's first-person voice
 // (docs/BLOG-VOICE.md). Facts from the Facts Master and the live service pages.
-import {
-  Callout,
-  CompareTable,
-  PhotoPair,
-  PullQuote,
-  StatRow,
-  Timeline,
-} from '@/components/blog/article'
+import { CompareTable, PhotoPair } from '@/components/blog/article'
 import { BlogPostLayout } from '@/components/blog/blog-post-layout'
 import { Link } from '@/components/link'
 import { createPostMetadata } from '@/lib/blog-metadata'
@@ -80,16 +73,6 @@ export default function HowLongDoesALashLiftLastPage() {
         choose, and what you do in the first two days after your appointment.
       </p>
 
-      <StatRow
-        label="Lash lift at a glance"
-        stats={[
-          { value: '6–12', label: 'Weeks it typically lasts' },
-          { value: '45–60', label: 'Minutes in my chair' },
-          { value: '48 hrs', label: 'Keep it dry' },
-          { value: '4 wks', label: 'Minimum between lifts' },
-        ]}
-      />
-
       <h2 id="how-long">How long does a lash lift last?</h2>
       <p>
         A lash lift doesn’t “drop” on a set date. Each lifted lash eventually
@@ -130,30 +113,25 @@ export default function HowLongDoesALashLiftLastPage() {
         longer.
       </p>
 
-      <Timeline
-        steps={[
-          {
-            when: 'Day 0',
-            title: 'Fresh lift and tint',
-            body: 'Lashes are lifted from the root and tinted. This is your “I woke up like this!” moment.',
-          },
-          {
-            when: 'Days 1–2',
-            title: 'The curl is still setting',
-            body: 'No water, steam, heat or rubbing. This is the window that decides how long your lift holds.',
-          },
-          {
-            when: 'Weeks 3–6',
-            title: 'New lashes start to show',
-            body: 'A few straight new lashes grow in among the lifted ones. Totally normal.',
-          },
-          {
-            when: 'Weeks 6–12',
-            title: 'Time to rebook',
-            body: 'Enough lashes have cycled through that the lift looks mixed. Most clients rebook here.',
-          },
-        ]}
-      />
+      <ul>
+        <li>
+          <strong>Day 0: Fresh lift and tint.</strong> Lashes are lifted from
+          the root and tinted. This is your “I woke up like this!” moment.
+        </li>
+        <li>
+          <strong>Days 1–2: The curl is still setting.</strong> No water, steam,
+          heat or rubbing. This is the window that decides how long your lift
+          holds.
+        </li>
+        <li>
+          <strong>Weeks 3–6: New lashes start to show.</strong> A few straight
+          new lashes grow in among the lifted ones. Totally normal.
+        </li>
+        <li>
+          <strong>Weeks 6–12: Time to rebook.</strong> Enough lashes have cycled
+          through that the lift looks mixed. Most clients rebook here.
+        </li>
+      </ul>
 
       <p>
         That’s also why Cleveland Clinic calls lash lifts semi-permanent: the
@@ -167,10 +145,6 @@ export default function HowLongDoesALashLiftLastPage() {
         </a>
         ).
       </p>
-
-      <PullQuote>
-        The curl doesn’t wear off. It grows out, one lash at a time.
-      </PullQuote>
 
       <h2 id="which-lift">Which lash lift lasts the longest?</h2>
       <p>
@@ -236,22 +210,20 @@ export default function HowLongDoesALashLiftLastPage() {
         </li>
       </ul>
 
-      <Callout label="My 48-hour aftercare rules">
-        <ul>
-          <li>No water, steam or heat, so skip hot showers and saunas</li>
-          <li>No mascara or eye makeup</li>
-          <li>Hands off: no touching or rubbing your eyes</li>
-          <li>Sleep on your back the first night if you can</li>
-        </ul>
-        <p>
-          After that, you’re free to go back to normal. For the full routine,
-          read{' '}
-          <Link href="/blog/lash-lift-aftercare-tips">
-            how to make your lash lift and tint last longer
-          </Link>
-          .
-        </p>
-      </Callout>
+      <h3>My 48-hour aftercare rules</h3>
+      <ul>
+        <li>No water, steam or heat, so skip hot showers and saunas</li>
+        <li>No mascara or eye makeup</li>
+        <li>Hands off: no touching or rubbing your eyes</li>
+        <li>Sleep on your back the first night if you can</li>
+      </ul>
+      <p>
+        After that, you’re free to go back to normal. For the full routine, read{' '}
+        <Link href="/blog/lash-lift-aftercare-tips">
+          how to make your lash lift and tint last longer
+        </Link>
+        .
+      </p>
 
       <h2 id="how-often">How often can you get a lash lift?</h2>
       <p>
@@ -281,15 +253,14 @@ export default function HowLongDoesALashLiftLastPage() {
         <li>Let me know about any eye conditions or sensitivities</li>
       </ul>
 
-      <Callout label="When to wait" tone="dark">
-        <p>
-          A lash lift isn’t the right choice for everyone. Hold off if you’ve
-          had recent eye surgery, have an active eye infection or condition,
-          have severe allergies affecting the eye area, are in your first
-          trimester of pregnancy, or are having chemotherapy. If you have
-          sensitive eyes, mention it when you book.
-        </p>
-      </Callout>
+      <h3>When to wait</h3>
+      <p>
+        A lash lift isn’t the right choice for everyone. Hold off if you’ve had
+        recent eye surgery, have an active eye infection or condition, have
+        severe allergies affecting the eye area, are in your first trimester of
+        pregnancy, or are having chemotherapy. If you have sensitive eyes,
+        mention it when you book.
+      </p>
 
       <h2 id="book">Ready for your next lift?</h2>
       <p>
