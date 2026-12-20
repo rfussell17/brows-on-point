@@ -56,7 +56,7 @@ export function BlogPostLayout({
 
       <article className="blog-article bg-light py-20 sm:py-28">
         <Container>
-          <div className="mx-auto max-w-3xl">
+          <div>
             <Link
               href="/blog"
               className="inline-flex items-center gap-2 text-small font-semibold text-secondary-600 hover:text-secondary-700"
@@ -73,7 +73,7 @@ export function BlogPostLayout({
               </h1>
               <p className="mt-4 text-lead text-gray-600">{description}</p>
               <div className="mt-6 flex items-center gap-3 border-t border-primary-100 pt-6 text-small text-gray-500">
-                <span className="font-medium text-primary">Jamie Fussell</span>
+                <span className="font-medium text-primary">Jamie Dulyk</span>
                 <span aria-hidden="true">·</span>
                 <time dateTime={date}>{formatPostDate(date)}</time>
                 <span aria-hidden="true">·</span>

@@ -12,7 +12,6 @@ import {
 
 import { serviceLinks } from '@/lib/service-links'
 import { ACUITY_URL, CONTACT_FORM_URL } from '@/lib/site'
-import { EnvelopeIcon } from '@heroicons/react/24/outline'
 import {
   Bars2Icon,
   ChevronDownIcon,
@@ -225,10 +224,9 @@ export function Navbar({ banner }: { banner?: React.ReactNode }) {
           <MobileNavButton />
           <Link
             href={CONTACT_FORM_URL}
-            aria-label="Contact Me"
-            className="flex size-11 shrink-0 items-center justify-center rounded-full text-light transition-colors hover:bg-light/10"
+            className="flex h-11 shrink-0 items-center rounded-full px-2 text-small font-semibold tracking-wide text-light transition-colors hover:bg-light/10"
           >
-            <EnvelopeIcon className="size-6" aria-hidden="true" />
+            Contact
           </Link>
         </div>
         {logo}

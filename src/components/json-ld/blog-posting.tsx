@@ -28,7 +28,7 @@ export function BlogPostingJsonLd({
     mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
     url: pageUrl,
     image: [image],
-    author: { '@type': 'Person', name: 'Jamie Fussell' },
+    author: { '@type': 'Person', name: 'Jamie Dulyk' },
     publisher: {
       '@type': 'Organization',
       name: 'Brows on Point',
