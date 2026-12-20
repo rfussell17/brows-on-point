@@ -1,3 +1,4 @@
+import { altFor } from '@/lib/image-alt'
 import { ACUITY_URL, CONTACT_FORM_URL } from '@/lib/site'
 import {
   ClockIcon,
@@ -133,7 +134,7 @@ export default function ServiceHome({
                 fill
                 priority
                 src={image}
-                alt={title}
+                alt={altFor(image, title)}
                 sizes="(min-width: 1024px) 50vw, 100vw"
                 quality={85}
                 className="object-cover"

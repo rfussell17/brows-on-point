@@ -95,7 +95,7 @@ export default function AboutPage() {
                 </div>
               </div>
               <Image
-                alt="Jamie at Brows on Point"
+                alt="Jamie doing a permanent makeup brow treatment at the Brows on Point studio in West Kelowna"
                 src="/about/about-jamie-working-04.jpg"
                 width={1500}
                 height={2000}
@@ -127,7 +127,7 @@ export default function AboutPage() {
           <Container>
             <div className="mx-auto flex max-w-2xl flex-col gap-14 lg:mx-0 lg:max-w-none lg:flex-row lg:items-center lg:gap-24">
               <Image
-                alt="Jamie, Brows on Point"
+                alt="Jamie working on a client’s brows at Brows on Point"
                 width={1620}
                 height={2160}
                 src="/about/about-jamie-working-05.jpg"

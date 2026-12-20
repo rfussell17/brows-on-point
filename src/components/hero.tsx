@@ -79,7 +79,7 @@ const Hero: React.FC<HeroProps> = ({ bgVariant = 'light' }) => {
       </div>
       <div className="lg:absolute lg:inset-y-0 lg:right-0 lg:w-1/2 lg:[clip-path:polygon(12%_0,100%_0,100%_100%,0_100%)]">
         <Image
-          alt=""
+          alt="Jamie doing a permanent makeup brow treatment at the Brows on Point studio in West Kelowna"
           width={1500}
           height={2000}
           src="/about/about-jamie-working-04.jpg"

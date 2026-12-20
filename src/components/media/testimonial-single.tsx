@@ -41,7 +41,7 @@ const TestimonialSingle: React.FC<TestimonialSingleProps> = ({
         >
           {portrait && (
             <Image
-              alt={quote.author.name}
+              alt={`${quote.author.name}, Brows on Point client`}
               src={portrait}
               width={576}
               height={576}
