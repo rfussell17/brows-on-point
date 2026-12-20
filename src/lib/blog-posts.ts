@@ -41,4 +41,17 @@ export const blogPosts: Record<string, BlogPostMeta> = {
       'microblading cost',
     ],
   },
+  'how-long-does-a-lash-lift-last': {
+    title: 'How Long Does a Lash Lift Last?',
+    description:
+      'A lash lift lasts about 6 to 12 weeks. Here is why it grows out, what shortens or stretches that window, and how often you can safely book another lift.',
+    date: '2026-12-19',
+    category: 'Lashes',
+    ogImage: '/og/lash-lift-and-tint-og_brows-on-point.jpg',
+    keywords: [
+      'how long does a lash lift last',
+      'lash lift and tint',
+      'lash lift results',
+    ],
+  },
 }
