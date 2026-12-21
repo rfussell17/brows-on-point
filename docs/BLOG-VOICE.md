@@ -42,6 +42,6 @@ Pieces in `src/components/blog/article.tsx`:
 - `Timeline`: only when the timeline is the subject (healing posts).
 - `StatRow`, `Callout`, `PullQuote`: avoid. They repeat the TL;DR. Use plain lists, bold lead-ins and h3s instead.
 
-Layout: text, lists and headings sit in a ~42rem reading column (about 70 characters a line); photos and tables run wider. Plain lists carry extra indent.
+Layout: one ~44rem column for everything (text, photos and tables the same width). Plain lists carry extra indent.
 
 Keep the rest of the post standard in `docs/CONTENT-PIPELINE.md` (direct answer up top, question H2s, 2+ inline sources, one exact-anchor CTA, FAQ).
