@@ -183,7 +183,7 @@ function MobileNav() {
         </div>
         <NavLink
           href={ACUITY_URL}
-          className="block rounded-full bg-light py-3 text-center text-body font-semibold text-primary shadow-sm"
+          className="block rounded-full bg-accent py-3 text-center text-body font-semibold text-accent-ink shadow-sm hover:bg-accent-hover"
         >
           Book an Appointment
         </NavLink>
@@ -232,7 +232,7 @@ export function Navbar({ banner }: { banner?: React.ReactNode }) {
         {logo}
         <Link
           href={ACUITY_URL}
-          className="inline-flex h-10 shrink-0 items-center justify-self-end whitespace-nowrap rounded-full bg-light px-4 text-small font-semibold tracking-wide text-primary shadow-sm transition-colors hover:bg-primary-50"
+          className="inline-flex h-10 shrink-0 items-center justify-self-end whitespace-nowrap rounded-full bg-accent px-4 text-small font-semibold tracking-wide text-accent-ink shadow-sm transition-colors hover:bg-accent-hover"
         >
           Book Now
         </Link>
