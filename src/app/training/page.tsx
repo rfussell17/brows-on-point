@@ -103,7 +103,7 @@ export default function TrainingPage() {
           <div className="mx-auto mt-12 max-w-2xl text-center">
             <Link
               href={ACUITY_URL}
-              className="inline-flex rounded-md bg-light px-4 py-2.5 text-body font-semibold text-primary shadow-sm hover:bg-primary-50"
+              className="inline-flex rounded-md bg-accent px-4 py-2.5 text-body font-semibold text-accent-ink shadow-sm hover:bg-accent-hover"
             >
               Book a Training Course
             </Link>

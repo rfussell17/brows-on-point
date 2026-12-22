@@ -52,7 +52,7 @@ export function Callout({
         {label}
       </div>
       <div
-        className={`mt-3 space-y-2 text-body leading-relaxed [&_li]:ml-5 [&_li]:mt-1.5 [&_ol]:list-decimal [&_strong]:font-semibold [&_ul]:list-disc ${dark ? '[&_a]:text-secondary-100 [&_a]:underline' : '[&_a]:font-semibold [&_a]:text-secondary-600'}`}
+        className={`mt-3 space-y-2 text-body leading-relaxed [&_li]:ml-5 [&_li]:mt-1.5 [&_ol]:list-decimal [&_strong]:font-semibold [&_ul]:list-disc ${dark ? '[&_a]:text-secondary-100 [&_a]:underline' : '[&_a]:font-semibold [&_a]:text-accent-deep'}`}
       >
         {children}
       </div>

@@ -25,7 +25,10 @@ module.exports = {
         'clamp(2.25rem, 2.044rem + 0.884vw, 2.75rem)',
         { lineHeight: '1.15' },
       ], // reviewer names, stats, blog titles
-      heading: ['clamp(3.25rem, 3.043rem + 0.884vw, 3.75rem)', { lineHeight: '1' }], // section headings (script font)
+      heading: [
+        'clamp(3.25rem, 3.043rem + 0.884vw, 3.75rem)',
+        { lineHeight: '1' },
+      ], // section headings (script font)
       display: ['clamp(3.5rem, 2.878rem + 2.652vw, 5rem)', { lineHeight: '1' }], // page titles (script font)
     },
     extend: {
@@ -69,7 +72,7 @@ module.exports = {
       colors: {
         primary: {
           DEFAULT: '#322A30',
-          light: '#F3F1EE',
+          light: '#F3EDE3',
           50: '#F8F7F8',
           100: '#EFECEE',
           200: '#DCD5DA',
@@ -96,12 +99,21 @@ module.exports = {
           900: '#2E232A',
           950: '#1D161A',
         },
-        light: '#FEFEFC',
+        light: '#F8F3EA', // champagne (Jamie's palette, 2026-12)
+        // Gold accent, used sparingly (~10%): booking buttons, review stars,
+        // links. Label text on gold is accent.ink (5.0:1). Gold is too faint
+        // for text on light backgrounds, so text links there use accent.deep.
+        accent: {
+          DEFAULT: '#AE8642',
+          hover: '#BD9651',
+          deep: '#7C5E28',
+          ink: '#211C20',
+        },
       },
       backgroundImage: {
         'gradient-browns': 'linear-gradient(to right, #322A30, #634C5A)',
         'gradient-browns-soft':
-          'linear-gradient(135deg, #322A30, #634C5A, #FEFEFC)',
+          'linear-gradient(135deg, #322A30, #634C5A, #F8F3EA)',
         'gradient-browns-glow':
           'radial-gradient(circle at top, #634C5A, #322A30)',
       },
