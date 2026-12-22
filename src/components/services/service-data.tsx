@@ -150,7 +150,7 @@ export const lashServiceData: ServiceData = {
   ],
   duration: '45-60 minutes',
   results: '6-12 weeks',
-  price: 'From $70',
+  price: 'From $75',
   thumbnail: '/services/lashes/lashes-lift-bomb-before-after-03.jpg',
   about: (
     <>
@@ -180,7 +180,7 @@ export const lashServiceData: ServiceData = {
     },
     {
       name: 'BOMB Lash Lift and Tint',
-      price: '$70',
+      price: '$75',
       description: (
         <>
           Brows on Point&apos;s signature treatment, with a biotin-infused
@@ -191,7 +191,7 @@ export const lashServiceData: ServiceData = {
     },
     {
       name: 'Korean Lash Lift and Tint',
-      price: '$75',
+      price: '$85',
       description: (
         <>
           A more gentle, relaxed curl than the BOMB Lift using a Korean lash
@@ -691,7 +691,7 @@ export const salineRemovalServiceData: ServiceData = {
   duration: '90 minutes',
   results:
     'Often requires more than one session (unless Emergency Removal, done less than 72 hours after fresh PMU, which can have up to 98% removal success rate after one session)',
-  price: '$125',
+  price: '$150',
   about: (
     <>
       If you&apos;re comparing laser eyebrow tattoo removal to other options,

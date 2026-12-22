@@ -162,7 +162,7 @@ Three answers conflict with other answers. Do not resolve them yourself — emit
 
 1. **Booking notice period.** Q20 says 24 hours. Q22 approves rewriting the eyeliner wording to "more than 48 hours before." Both cannot be true. **No booking policy copy gets written until this is settled.**
 2. **PMU training.** Q30 says remove PMU training from the site entirely. Q52 says give training a proper page. These are compatible only if the training page covers **lash lift ($500) and whitening ($550) and nothing else**. Build it that way, and put no PMU training anywhere.
-3. **Saline removal price.** Q4 sets saline PMU removal at $125. Q26 confirms an "emergency saline removal" that the current site prices at $150. Either these are two different services or one price is wrong. Blocker.
+3. **Saline removal price.** Q4 sets saline PMU removal at $125. Q26 confirms an "emergency saline removal" that the current site prices at $150. Either these are two different services or one price is wrong. Blocker. RESOLVED 2026-12-22: removal is $150, per the booking page.
 
 ---
 
@@ -356,7 +356,7 @@ Full data is in `Brows on Point — Page Keyword Map.csv`. Summary:
   NOTE: 13,000/mo, the biggest commercial cluster on the site, and KD 0. This is the money page.
         It must cover keratin, BOMB and Korean lash lift, plus "lash perm" and "lash lamination"
         as synonyms, all on this one page.
-  PRICE: BOMB lash lift + tint = $70 (Q3). Korean lift $85 / Korean lift & tint $95 are NOT confirmed —
+  PRICE (updated 2026-12-22, booking page is right): Keratin $80, BOMB $75, Korean lift & tint $85. Earlier: BOMB = $70 (Q3). Korean lift $85 / Korean lift & tint $95 are NOT confirmed —
          they carry a TODO in service-data.tsx. Treat as blocked.
   BLOCKED: aftercare products (Q32)
 
@@ -420,7 +420,7 @@ Full data is in `Brows on Point — Page Keyword Map.csv`. Summary:
         + 8 more
   NOTE: several keywords say "laser" but Jamie offers SALINE. The page must address the difference
         honestly — explain saline, acknowledge laser exists, don't claim to offer it.
-  BLOCKED: aftercare (Q42), after-hours fee (Q28), and the $125 vs $150 price conflict (Q4 vs Q26)
+  BLOCKED: aftercare (Q42), after-hours fee (Q28), and the $125 vs $150 price conflict (Q4 vs Q26) RESOLVED 2026-12-22: $150, per the booking page.
 
 ### Smile Services (Hub)  →  /smile/
   PRIMARY: none — navigation page only
