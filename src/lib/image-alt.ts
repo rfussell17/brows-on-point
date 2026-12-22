@@ -80,6 +80,34 @@ export const IMAGE_ALT: Record<string, string> = {
     'Jamie doing a permanent makeup brow treatment at the Brows on Point studio in West Kelowna',
   '/about/about-jamie-working-05.jpg':
     'Jamie working on a client’s brows at Brows on Point',
+
+  // Jamie's blog photos (from her email, 2026-12-20). See public/blog/jamie/README.md
+  '/blog/jamie/teeth-whitening-before-after-01.jpg':
+    'Teeth whitening before and after: teeth in a cheek retractor on top, whiter smile below',
+  '/blog/jamie/teeth-whitening-before-after-02.jpg':
+    'Teeth whitening before and after with a pink cheek retractor on top and the brighter smile below',
+  '/blog/jamie/teeth-whitening-before-after-03.jpg':
+    'Teeth whitening before and after on a client with a nose ring',
+  '/blog/jamie/teeth-whitening-before-after-04.jpg':
+    'Teeth whitening before and after, side by side',
+  '/blog/jamie/teeth-whitening-before-after-05.jpg':
+    'Teeth whitening before and after: yellowed teeth in a pink retractor on top, lighter teeth below',
+  '/blog/jamie/teeth-whitening-before-after-06.jpg':
+    'Teeth whitening before and after on a client with a lip piercing',
+  '/blog/jamie/teeth-whitening-before-after-07.jpg':
+    'Teeth whitening before and after: teeth in a pink retractor on top, brighter smile below',
+  '/blog/jamie/lash-lift-closeup-01.jpg':
+    'Close-up of lifted lashes on a blue eye after a lash lift',
+  '/blog/jamie/permanent-eyeliner-fresh-01.jpg':
+    'Close-up of a freshly done lash line enhancement',
+  '/blog/jamie/brows-before-after-01.jpg':
+    'Brows before and after, with lifted lashes in the after photo',
+  '/blog/jamie/microblading-brows-fresh-01.jpg':
+    'Fresh hair-stroke brows on a client with closed eyes',
+  '/blog/jamie/brows-fresh-01.jpg':
+    'Freshly done soft shaded brows, seen from above',
+  '/blog/jamie/tooth-gems-01.jpg':
+    'Smile with three small crystal tooth gems on the upper teeth',
 }
 
 /** Alt text for a photo, falling back to the given label. */
