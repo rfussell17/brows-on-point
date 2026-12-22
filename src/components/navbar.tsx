@@ -50,7 +50,6 @@ const links = [
   { href: '/testimonials', label: 'Testimonials' },
   { href: '/blog', label: 'Blog' },
   { href: CONTACT_FORM_URL, label: 'Contact' },
-  { href: ACUITY_URL, label: 'Book an Appointment' },
 ]
 
 const servicesButtonClass =
@@ -64,7 +63,7 @@ function DesktopNav() {
   useEffect(() => setHydrated(true), [])
 
   return (
-    <nav className="relative hidden text-light lg:flex">
+    <nav className="relative hidden items-center text-light lg:flex">
       <div className="relative flex">
         {!hydrated ? (
           <Link href="/services" className={servicesButtonClass}>
@@ -119,6 +118,14 @@ function DesktopNav() {
           </Link>
         </div>
       ))}
+      {/* Booking is the one gold element in the bar, so it stands apart from
+          the text links the same way the mobile Book Now pill does. */}
+      <Link
+        href={ACUITY_URL}
+        className="ml-4 inline-flex h-12 items-center whitespace-nowrap rounded-full bg-accent px-7 text-body font-semibold text-accent-ink shadow-md ring-1 ring-inset ring-black/10 transition-colors hover:bg-accent-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+      >
+        Book an Appointment
+      </Link>
     </nav>
   )
 }
@@ -141,10 +148,7 @@ function MobileNavButton() {
 }
 
 function MobileNav() {
-  const pageLinks = [
-    { href: '/about', label: 'About' },
-    ...links.filter((link) => link.href !== ACUITY_URL),
-  ]
+  const pageLinks = [{ href: '/about', label: 'About' }, ...links]
   return (
     <DisclosurePanel className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-b border-light/10 bg-primary-950 lg:hidden">
       <div className="flex flex-col gap-8 px-6 py-6">
@@ -207,8 +211,8 @@ export function Navbar({ banner }: { banner?: React.ReactNode }) {
   return (
     <Disclosure as="header" className="sticky top-0 z-50">
       {/* Desktop: logo, then the full menu. */}
-      <div className="relative hidden justify-around bg-primary lg:flex">
-        <div className="relative flex gap-6 py-3">
+      <div className="relative hidden h-20 items-center justify-between border-b border-light/10 bg-primary px-8 lg:flex xl:px-12">
+        <div className="relative flex items-center gap-6">
           {logo}
           {banner && (
             <div className="relative flex items-center p-3">{banner}</div>
