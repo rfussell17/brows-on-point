@@ -110,7 +110,7 @@ export default function LashLiftVsLashExtensionsPage() {
           ],
           [
             'At Brows on Point',
-            'Keratin $80, BOMB $70, Korean $75',
+            'Keratin $80, BOMB $75, Korean $85',
             'Not offered',
           ],
         ]}
@@ -190,7 +190,7 @@ export default function LashLiftVsLashExtensionsPage() {
 
       <h2 id="cost">Which costs less over time?</h2>
       <p>
-        A lash lift is a single appointment every 6 to 12 weeks, starting at $70
+        A lash lift is a single appointment every 6 to 12 weeks, starting at $75
         in my studio for the BOMB lift. Extensions usually mean a full set plus
         fills every few weeks, so the yearly cost tends to be higher.
       </p>

@@ -45,8 +45,8 @@ export default function KeratinLashLiftPage() {
           'All three lash lifts curl and tint your natural lashes. The Keratin lift gives a natural curl and lasts up to 12 weeks. The BOMB lift adds a biotin-infused formula for extra hold and a more dramatic curl. The Korean lift gives a softer, more relaxed curl. The right one depends on your lashes and the look you want.',
         points: [
           'Keratin: natural curl, up to 12 weeks, $80',
-          'BOMB: extra hold, more dramatic curl, $70',
-          'Korean: softer, relaxed curl, $75',
+          'BOMB: extra hold, more dramatic curl, $75',
+          'Korean: softer, relaxed curl, $85',
           'Tint is included with every option',
         ],
       }}
@@ -96,7 +96,7 @@ export default function KeratinLashLiftPage() {
             '6 to 12 weeks, typical',
           ],
           ['Tint included', 'Yes', 'Yes', 'Yes'],
-          ['Price', '$80', '$70', '$75'],
+          ['Price', '$80', '$75', '$85'],
         ]}
       />
 
