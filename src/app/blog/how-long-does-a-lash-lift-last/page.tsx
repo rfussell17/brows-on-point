@@ -166,13 +166,13 @@ export default function HowLongDoesALashLiftLastPage() {
             'BOMB Lash Lift and Tint',
             'My signature. A more dramatic curl',
             'A biotin-infused formula added for extra hold.',
-            '$70',
+            '$75',
           ],
           [
             'Korean Lash Lift and Tint',
             'A gentler, more relaxed curl',
             'A Korean technique and specialized product.',
-            '$75',
+            '$85',
           ],
         ]}
       />

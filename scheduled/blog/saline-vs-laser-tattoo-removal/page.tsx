@@ -120,7 +120,7 @@ export default function SalineVsLaserTattooRemovalPage() {
             'Often more than one',
             'Can take 6 to 12 visits, sometimes more',
           ],
-          ['At Brows on Point', '$125 per session', 'Not offered'],
+          ['At Brows on Point', '$150 per session', 'Not offered'],
         ]}
       />
 

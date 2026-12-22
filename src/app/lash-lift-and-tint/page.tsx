@@ -6,7 +6,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'Lash Lift and Tint in West Kelowna & Kelowna',
   description:
-    'Keratin, BOMB or Korean lash lift and tint in Kelowna from $70 at Brows on Point in West Kelowna. Lifted, darker lashes, no extensions. Book online today.',
+    'Keratin, BOMB or Korean lash lift and tint in Kelowna from $75 at Brows on Point in West Kelowna. Lifted, darker lashes, no extensions. Book online today.',
   alternates: { canonical: '/lash-lift-and-tint' },
   openGraph: ogMeta(
     '/og/lash-lift-and-tint-og_brows-on-point.jpg',
