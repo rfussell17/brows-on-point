@@ -23,8 +23,7 @@ Use them with the blog components, for example `<Photo src="/blog/jamie/tooth-ge
 | brows-fresh-01.jpg | Fresh soft shaded brows, from above | Screenshot_20261126_125736_Photos(1).jpg |
 | tooth-gems-01.jpg | Tooth gems close-up | 1598374.jpg |
 
-VERIFY: `tooth-gems-01.jpg` looks like a professional or stock photo (numeric filename, heavy
-retouching). Confirm with Jamie that it is her own work before using it on the site.
+Robin confirmed on 2026-12-21 that all 13 photos are Jamie's own work, including `tooth-gems-01.jpg`.
 
 Consent: before-and-after photos of clients go on the blog only if the client agreed to their
 photo being shared (Jamie sent these for that use; confirm if unsure).
