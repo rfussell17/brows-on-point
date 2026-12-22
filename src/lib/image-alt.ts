@@ -98,8 +98,8 @@ export const IMAGE_ALT: Record<string, string> = {
     'Teeth whitening before and after: teeth in a pink retractor on top, brighter smile below',
   '/blog/jamie/lash-lift-closeup-01.jpg':
     'Close-up of lifted lashes on a blue eye after a lash lift',
-  '/blog/jamie/permanent-eyeliner-fresh-01.jpg':
-    'Close-up of a freshly done lash line enhancement',
+  '/blog/jamie/brows-fresh-02.jpg':
+    'Freshly done soft shaded brow on a mature client, close-up',
   '/blog/jamie/brows-before-after-01.jpg':
     'Brows before and after, with lifted lashes in the after photo',
   '/blog/jamie/microblading-brows-fresh-01.jpg':

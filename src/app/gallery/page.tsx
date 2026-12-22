@@ -25,6 +25,7 @@ export const metadata: Metadata = {
 }
 
 const S = '/services'
+const J = '/blog/jamie'
 
 // Every service photo in public/services, grouped by the service it shows.
 // lashes-tinting-closeup-01.jpg is left out: it isn't a tint-only photo.
@@ -39,6 +40,7 @@ const groups: GalleryGroup[] = [
       `${S}/lashes/lashes-lift-bomb-before-after-03.jpg`,
       `${S}/lashes/lashes-lift-keratin-before-after-01.jpg`,
       `${S}/lashes/lashes-lift-keratin-before-after-02.jpg`,
+      `${J}/lash-lift-closeup-01.jpg`,
     ],
   },
   {
@@ -50,6 +52,8 @@ const groups: GalleryGroup[] = [
       `${S}/permanent-makeup/permanent-makeup-microblading-before-after-02.jpg`,
       `${S}/permanent-makeup/permanent-makeup-microblading-before-after-03.jpg`,
       `${S}/permanent-makeup/permanent-makeup-microblading-healed-01.jpg`,
+      `${J}/brows-before-after-01.jpg`,
+      `${J}/microblading-brows-fresh-01.jpg`,
     ],
   },
   {
@@ -91,6 +95,13 @@ const groups: GalleryGroup[] = [
       `${S}/smile/smile-teeth-whitening-ultra-before-after-02.jpg`,
       `${S}/smile/smile-teeth-whitening-ultra-before-after-03.jpg`,
       `${S}/smile/smile-teeth-whitening-before-after-01.jpg`,
+      `${J}/teeth-whitening-before-after-01.jpg`,
+      `${J}/teeth-whitening-before-after-02.jpg`,
+      `${J}/teeth-whitening-before-after-03.jpg`,
+      `${J}/teeth-whitening-before-after-04.jpg`,
+      `${J}/teeth-whitening-before-after-05.jpg`,
+      `${J}/teeth-whitening-before-after-06.jpg`,
+      `${J}/teeth-whitening-before-after-07.jpg`,
     ],
   },
   {
@@ -101,6 +112,7 @@ const groups: GalleryGroup[] = [
       `${S}/smile/smile-tooth-gem-closeup-02.jpg`,
       `${S}/smile/smile-tooth-gem-closeup-05.jpg`,
       `${S}/smile/smile-tooth-gem-closeup-09.jpg`,
+      `${J}/tooth-gems-01.jpg`,
     ],
   },
 ]
