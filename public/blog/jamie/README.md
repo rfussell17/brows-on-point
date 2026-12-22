@@ -17,8 +17,8 @@ Use them with the blog components, for example `<Photo src="/blog/jamie/tooth-ge
 | teeth-whitening-before-after-06.jpg | Whitening before/after, client with lip piercing | 20261211_134845_Photos.jpg |
 | teeth-whitening-before-after-07.jpg | Whitening before/after, pink retractor | 20261219214901.webp |
 | lash-lift-closeup-01.jpg | Lash lift close-up, blue eye | AirBrush_20261108100821.jpg |
-| permanent-eyeliner-fresh-01.jpg | Fresh lash line close-up | 20261120115331.jpg |
-| brows-before-after-01.jpg | Brows before/after (with lash lift) | 20261205_134637235.jpg |
+| brows-fresh-02.jpg | Fresh soft shaded brow, mature client, close-up (rotated upright) | 20261120115331.jpg |
+| brows-before-after-01.jpg | Brows before/after, hair strokes (with lash lift; each half rotated upright) | 20261205_134637235.jpg |
 | microblading-brows-fresh-01.jpg | Fresh hair-stroke brows (rotated upright) | 797712899695.jpg |
 | brows-fresh-01.jpg | Fresh soft shaded brows, from above | Screenshot_20261126_125736_Photos(1).jpg |
 | tooth-gems-01.jpg | Tooth gems close-up | 1598374.jpg |
