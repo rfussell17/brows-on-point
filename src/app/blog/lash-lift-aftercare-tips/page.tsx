@@ -1,3 +1,4 @@
+import { Photo } from '@/components/blog/article'
 import { BlogPostLayout } from '@/components/blog/blog-post-layout'
 import { Link } from '@/components/link'
 import { createPostMetadata } from '@/lib/blog-metadata'
@@ -48,6 +49,12 @@ export default function LashLiftAftercareTipsPage() {
         first two days determines how well the curl and colour hold over the
         following weeks.
       </p>
+
+      <Photo
+        src="/blog/jamie/lash-lift-closeup-01.jpg"
+        caption="A lash lift and tint at Brows on Point."
+        square
+      />
 
       <h2>The first 48 hours matter most</h2>
       <p>

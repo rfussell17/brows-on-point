@@ -1,5 +1,6 @@
 // DRAFT: written from the facts on the Microblading service page. Jamie should
 // review the health, healing and safety wording before this goes live.
+import { Photo } from '@/components/blog/article'
 import { BlogPostLayout } from '@/components/blog/blog-post-layout'
 import { Link } from '@/components/link'
 import { createPostMetadata } from '@/lib/blog-metadata'
@@ -215,6 +216,11 @@ export default function WhatIsMicrobladingPage() {
         approve the mapped shape before any pigment goes in, there should be no
         surprises.
       </p>
+      <Photo
+        src="/blog/jamie/brows-before-after-01.jpg"
+        caption="Brows before (top) and after (bottom) at Brows on Point."
+        square
+      />
       <p>
         Remember that your brows will look different while they heal. Judge the
         result after the colour has settled and your touch-up is done, not on
