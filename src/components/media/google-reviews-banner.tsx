@@ -83,7 +83,7 @@ const GoogleReviewsBanner: React.FC<GoogleReviewsBannerProps> = ({
                 <StarIcon
                   key={i}
                   className={`h-6 w-6 ${
-                    i < Math.round(rating) ? 'text-secondary-300' : starOffColor
+                    i < Math.round(rating) ? 'text-accent' : starOffColor
                   }`}
                   aria-hidden="true"
                 />
@@ -110,7 +110,7 @@ const GoogleReviewsBanner: React.FC<GoogleReviewsBannerProps> = ({
               </p>
               <Link
                 href={cta.buttonHref}
-                className="mt-6 inline-block rounded-md bg-light px-5 py-2.5 text-body font-semibold text-primary shadow-sm hover:bg-primary-50"
+                className="mt-6 inline-block rounded-md bg-accent px-5 py-2.5 text-body font-semibold text-accent-ink shadow-sm hover:bg-accent-hover"
               >
                 {cta.buttonText}
               </Link>
