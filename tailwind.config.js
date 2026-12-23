@@ -103,6 +103,13 @@ module.exports = {
         // Gold accent, used sparingly (~10%): booking buttons, review stars,
         // links. Label text on gold is accent.ink (5.0:1). Gold is too faint
         // for text on light backgrounds, so text links there use accent.deep.
+        // Champagne tints for boxes, table stripes and dividers on the
+        // champagne `light` background (instead of cool greys and white).
+        cream: {
+          100: '#F1E8D8',
+          200: '#E4D5BA',
+          300: '#CDB68E',
+        },
         accent: {
           DEFAULT: '#AE8642',
           hover: '#BD9651',
