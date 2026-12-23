@@ -27,8 +27,8 @@ export function BlogFilter({
           onClick={() => setActive(null)}
           className={`cursor-pointer rounded-full px-4 py-1.5 text-small font-semibold uppercase tracking-wide transition-colors ${
             active === null
-              ? 'bg-primary text-light'
-              : 'bg-primary-100 text-primary hover:bg-primary-200'
+              ? 'bg-accent text-accent-ink'
+              : 'bg-primary-800 text-light ring-1 ring-inset ring-secondary-700 hover:bg-primary-700'
           }`}
         >
           All Posts <span className="opacity-60">({posts.length})</span>
@@ -41,8 +41,8 @@ export function BlogFilter({
               onClick={() => setActive(isActive ? null : category)}
               className={`cursor-pointer rounded-full px-4 py-1.5 text-small font-semibold uppercase tracking-wide transition-colors ${
                 isActive
-                  ? 'bg-primary text-light'
-                  : 'bg-primary-100 text-primary hover:bg-primary-200'
+                  ? 'bg-accent text-accent-ink'
+                  : 'bg-primary-800 text-light ring-1 ring-inset ring-secondary-700 hover:bg-primary-700'
               }`}
             >
               {category}{' '}

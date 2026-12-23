@@ -22,7 +22,7 @@ export function StatRow({
           <div className="text-3xl sm:text-4xl font-serif leading-none text-light">
             {stat.value}
           </div>
-          <div className="mt-2 text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-secondary-200">
+          <div className="mt-2 text-[0.7rem] text-accent font-semibold uppercase tracking-[0.12em]">
             {stat.label}
           </div>
         </div>
@@ -43,16 +43,16 @@ export function Callout({
   const dark = tone === 'dark'
   return (
     <aside
-      className={`not-prose my-10 rounded-2xl p-6 sm:p-7 ${dark ? 'bg-secondary-800 text-light' : 'bg-secondary-50 text-primary ring-1 ring-secondary-100'}`}
+      className={`not-prose my-10 rounded-2xl p-6 sm:p-7 ${dark ? 'bg-primary text-light' : 'bg-cream-100 text-primary ring-1 ring-cream-200'}`}
       aria-label={label}
     >
       <div
-        className={`text-[0.7rem] font-semibold uppercase tracking-[0.15em] ${dark ? 'text-secondary-200' : 'text-secondary-600'}`}
+        className={`text-[0.7rem] font-semibold uppercase tracking-[0.15em] ${dark ? 'text-accent' : 'text-secondary-700'}`}
       >
         {label}
       </div>
       <div
-        className={`mt-3 space-y-2 text-body leading-relaxed [&_li]:ml-5 [&_li]:mt-1.5 [&_ol]:list-decimal [&_strong]:font-semibold [&_ul]:list-disc ${dark ? '[&_a]:text-secondary-100 [&_a]:underline' : '[&_a]:font-semibold [&_a]:text-accent-deep'}`}
+        className={`mt-3 space-y-2 text-body leading-relaxed [&_li]:ml-5 [&_li]:mt-1.5 [&_ol]:list-decimal [&_strong]:font-semibold [&_ul]:list-disc ${dark ? '[&_a]:text-accent [&_a]:underline' : '[&_a]:font-semibold [&_a]:text-accent-deep'}`}
       >
         {children}
       </div>
@@ -69,12 +69,12 @@ export function PullQuote({
   cite?: ReactNode
 }) {
   return (
-    <figure className="not-prose my-12 border-l-[3px] border-secondary-400 pl-6">
+    <figure className="not-prose my-12 border-l-[3px] border-accent pl-6">
       <blockquote className="text-2xl font-serif italic leading-snug text-primary sm:text-[1.75rem]">
         {children}
       </blockquote>
       {cite && (
-        <figcaption className="mt-3 text-small text-gray-500">
+        <figcaption className="mt-3 text-small text-primary-500">
           {cite}
         </figcaption>
       )}
@@ -92,7 +92,7 @@ export function CompareTable({
   rows: ReactNode[][]
 }) {
   return (
-    <div className="not-prose my-10 overflow-x-auto rounded-2xl ring-1 ring-primary-100">
+    <div className="not-prose my-10 overflow-x-auto rounded-2xl ring-1 ring-cream-200">
       <table className="w-full border-collapse text-left text-[0.95rem]">
         {caption && <caption className="sr-only">{caption}</caption>}
         <thead>
@@ -110,7 +110,7 @@ export function CompareTable({
         </thead>
         <tbody>
           {rows.map((row, r) => (
-            <tr key={r} className={r % 2 ? 'bg-primary-50' : 'bg-light'}>
+            <tr key={r} className={r % 2 ? 'bg-cream-100' : 'bg-light'}>
               {row.map((cell, c) =>
                 c === 0 ? (
                   <th
@@ -121,7 +121,7 @@ export function CompareTable({
                     {cell}
                   </th>
                 ) : (
-                  <td key={c} className="px-4 py-3 align-top text-gray-700">
+                  <td key={c} className="px-4 py-3 align-top text-primary-600">
                     {cell}
                   </td>
                 ),
@@ -146,20 +146,20 @@ export function Timeline({
           {i < steps.length - 1 && (
             <span
               aria-hidden="true"
-              className="absolute left-[1.125rem] top-10 h-[calc(100%-2.5rem)] w-px bg-secondary-200"
+              className="absolute left-[1.125rem] top-10 h-[calc(100%-2.5rem)] w-px bg-cream-300"
             />
           )}
           <span className="flex h-9 w-9 flex-none items-center justify-center rounded-full bg-primary text-small font-semibold text-light">
             {i + 1}
           </span>
           <div className="pt-1">
-            <div className="text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-secondary-600">
+            <div className="text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-secondary-700">
               {step.when}
             </div>
             <div className="text-xl mt-1 font-serif text-primary">
               {step.title}
             </div>
-            <div className="mt-2 text-body leading-relaxed text-gray-700 [&_li]:ml-5 [&_li]:mt-1 [&_ul]:list-disc">
+            <div className="mt-2 text-body leading-relaxed text-primary-600 [&_li]:ml-5 [&_li]:mt-1 [&_ul]:list-disc">
               {step.body}
             </div>
           </div>
@@ -183,7 +183,7 @@ export function Photo({
   return (
     <figure className="not-prose my-10">
       <div
-        className={`relative w-full overflow-hidden rounded-2xl bg-primary-50 ${square ? 'aspect-square' : 'aspect-[4/3]'}`}
+        className={`relative w-full overflow-hidden rounded-2xl bg-cream-100 ${square ? 'aspect-square' : 'aspect-[4/3]'}`}
       >
         <Image
           src={src}
@@ -195,7 +195,7 @@ export function Photo({
         />
       </div>
       {caption && (
-        <figcaption className="mt-3 text-small text-gray-500">
+        <figcaption className="mt-3 text-small text-primary-500">
           {caption}
         </figcaption>
       )}
@@ -212,7 +212,7 @@ export function PhotoPair({
     <div className="not-prose my-10 grid gap-4 sm:grid-cols-2">
       {photos.map((p) => (
         <figure key={p.src}>
-          <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-primary-50">
+          <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-cream-100">
             <Image
               src={p.src}
               alt={altFor(p.src, '')}
@@ -223,7 +223,7 @@ export function PhotoPair({
             />
           </div>
           {p.caption && (
-            <figcaption className="mt-2 text-small text-gray-500">
+            <figcaption className="mt-2 text-small text-primary-500">
               {p.caption}
             </figcaption>
           )}
