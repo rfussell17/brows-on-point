@@ -54,4 +54,13 @@ export const blogPosts: Record<string, BlogPostMeta> = {
       'lash lift results',
     ],
   },
+  'microblading-vs-powder-brows': {
+    title: 'Microblading vs Powder Brows: Which to Choose',
+    description:
+      'Microblading draws hair-like strokes; powder brows build soft shading. Compare the look, skin types, healing, how long each lasts and what each one costs.',
+    date: '2026-12-23',
+    category: 'Permanent Makeup',
+    ogImage: '/og/powder-brows-og_brows-on-point.jpg',
+    keywords: ['microblading vs powder brows', 'powder brows', 'microblading'],
+  },
 }
