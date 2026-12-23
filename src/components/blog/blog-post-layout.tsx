@@ -1,8 +1,8 @@
 import { Container } from '@/components/container'
-import FAQSection from '@/components/faq-section'
 import { Footer } from '@/components/footer'
 import { BlogPostingJsonLd } from '@/components/json-ld/blog-posting'
 import { BreadcrumbJsonLd } from '@/components/json-ld/breadcrumb'
+import { FaqPageJsonLd } from '@/components/json-ld/faq-page'
 import { Link } from '@/components/link'
 import GoogleReviewsBanner from '@/components/media/google-reviews-banner'
 import { calcReadTime, formatPostDate, type BlogPostMeta } from '@/lib/blog'
@@ -60,21 +60,21 @@ export function BlogPostLayout({
             <div>
               <Link
                 href="/blog"
-                className="inline-flex items-center gap-2 text-small font-semibold text-secondary-600 hover:text-secondary-700"
+                className="inline-flex items-center gap-2 text-small font-semibold text-accent-deep hover:underline"
               >
                 <span aria-hidden="true">←</span> Back to blog
               </Link>
             </div>
 
             <header className="mt-8">
-              <span className="inline-block rounded bg-secondary-100 px-3 py-1.5 text-small font-semibold uppercase tracking-wide text-secondary-700">
+              <span className="inline-block rounded bg-cream-100 px-3 py-1.5 text-small font-semibold uppercase tracking-wide text-secondary-700">
                 {category}
               </span>
               <h1 className="mt-6 text-accent font-medium text-primary">
                 {title}
               </h1>
-              <p className="mt-4 text-lead text-gray-600">{description}</p>
-              <div className="mt-6 flex items-center gap-3 border-t border-primary-100 pt-6 text-small text-gray-500">
+              <p className="mt-4 text-lead text-primary-500">{description}</p>
+              <div className="mt-6 flex items-center gap-3 border-t border-cream-200 pt-6 text-small text-primary-500">
                 <span className="font-medium text-primary">Jamie Dulyk</span>
                 <span aria-hidden="true">·</span>
                 <time dateTime={date}>{formatPostDate(date)}</time>
@@ -84,12 +84,12 @@ export function BlogPostLayout({
             </header>
 
             {tldr && (
-              <aside className="mt-10 rounded-2xl bg-primary-50 p-6 ring-1 ring-primary-100">
-                <div className="text-small font-semibold uppercase tracking-wide text-secondary-600">
+              <aside className="mt-10 rounded-2xl bg-cream-100 p-6 ring-1 ring-cream-200">
+                <div className="text-small font-semibold uppercase tracking-wide text-secondary-700">
                   TL;DR
                 </div>
                 <p className="mt-2 text-body text-primary">{tldr.summary}</p>
-                <ul className="mt-4 list-disc space-y-1.5 pl-5 text-small text-gray-600">
+                <ul className="mt-4 list-disc space-y-1.5 pl-5 text-small text-primary-600">
                   {tldr.points.map((point) => (
                     <li key={point}>{point}</li>
                   ))}
@@ -101,9 +101,25 @@ export function BlogPostLayout({
               {children}
             </div>
 
+            {faqs && faqs.length > 0 && (
+              <section
+                aria-labelledby="faq-heading"
+                className="prose prose-blog mt-12 max-w-none prose-headings:text-primary prose-p:my-3"
+              >
+                <FaqPageJsonLd faqs={faqs} />
+                <h2 id="faq-heading">Frequently asked questions</h2>
+                {faqs.map((faq) => (
+                  <div key={faq.question}>
+                    <h3>{faq.question}</h3>
+                    <p>{faq.answer}</p>
+                  </div>
+                ))}
+              </section>
+            )}
+
             {relatedPosts && relatedPosts.length > 0 && (
-              <section className="mt-16 rounded-2xl bg-primary-50 p-6 ring-1 ring-primary-100">
-                <div className="text-small font-semibold uppercase tracking-wide text-secondary-600">
+              <section className="mt-16 rounded-2xl bg-cream-100 p-6 ring-1 ring-cream-200">
+                <div className="text-small font-semibold uppercase tracking-wide text-secondary-700">
                   Keep reading
                 </div>
                 <ul className="mt-4 space-y-2">
@@ -111,7 +127,7 @@ export function BlogPostLayout({
                     <li key={post.href}>
                       <Link
                         href={post.href}
-                        className="font-medium text-primary hover:text-secondary-600 hover:underline"
+                        className="font-medium text-primary hover:text-accent-deep hover:underline"
                       >
                         {post.title}
                       </Link>
@@ -121,7 +137,7 @@ export function BlogPostLayout({
               </section>
             )}
 
-            <p className="mt-16 text-center text-small text-gray-400">
+            <p className="mt-16 text-center text-small text-primary-500">
               This post is for general information and isn&apos;t a substitute
               for an in-person consultation.
             </p>
@@ -129,15 +145,11 @@ export function BlogPostLayout({
         </Container>
       </article>
 
-      {faqs && faqs.length > 0 && (
-        <FAQSection faqs={faqs} bgVariant="primary" />
-      )}
-
       <GoogleReviewsBanner
         rating={GOOGLE_RATING}
         reviewCount={GOOGLE_REVIEW_COUNT}
         reviewsUrl={GOOGLE_REVIEWS_URL}
-        bgVariant={faqs && faqs.length > 0 ? 'primary-950' : 'primary'}
+        bgVariant="primary"
         cta={BOOKING_CTA}
       />
 
