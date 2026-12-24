@@ -1,4 +1,10 @@
-import { ACUITY_URL } from '@/lib/site'
+import {
+  ACUITY_URL,
+  GOOGLE_RATING,
+  GOOGLE_REVIEW_COUNT,
+  GOOGLE_REVIEWS_URL,
+} from '@/lib/site'
+import { StarIcon } from '@heroicons/react/24/solid'
 import Image from 'next/image'
 import Link from 'next/link'
 import React from 'react'
@@ -22,9 +28,9 @@ const Hero: React.FC<HeroProps> = ({ bgVariant = 'light' }) => {
         <div className="relative z-10 flex min-h-[80vh] flex-col justify-center lg:w-full lg:max-w-2xl">
           <div className="relative px-6 py-16 sm:py-20 lg:px-8 lg:py-0 lg:pr-0">
             <div className="mx-auto max-w-2xl lg:mx-0 lg:max-w-xl">
-              <div className="hidden sm:mb-10 sm:flex">
+              <div className="hidden sm:mb-8 sm:flex">
                 <div className="relative inline-block rounded-full bg-secondary-900 px-3 py-1 text-small tracking-wider text-secondary-200">
-                  High-Quality Esthetic Services in West Kelowna
+                  Lash, Brow &amp; Permanent Makeup in West Kelowna
                 </div>
               </div>
               <h1 className="sr-only">
@@ -50,15 +56,30 @@ const Hero: React.FC<HeroProps> = ({ bgVariant = 'light' }) => {
                 />
               )}
               <p
-                className={`mt-6 text-body ${isDark ? 'text-gray-100' : 'text-gray-600'}`}
+                className={`mt-6 text-balance font-[family-name:var(--font-blog-heading),Georgia,serif] text-quote font-medium ${isDark ? 'text-light' : 'text-primary'}`}
               >
-                Whether you want lash lifts, permanent makeup, brow/lash tinting
-                or teeth whitening. Brows on Point ensures a comfortable
-                experience. My goal is to not only make you feel more beautiful
-                on the outside, but more importantly to feel more beautiful and
-                confident from the inside!
+                Lash lifts and natural-looking brows, by Jamie since 2016
               </p>
-              <div className="mt-10 flex items-center gap-x-6">
+              <p
+                className={`mt-4 text-body ${isDark ? 'text-gray-100' : 'text-gray-600'}`}
+              >
+                Lash lifts are my specialty: Keratin, Korean or my signature
+                BOMB lift. I also do brow tinting, microblading, powder brows,
+                permanent eyeliner and teeth whitening at my West Kelowna
+                studio. I&apos;ll walk you through every step, so you feel
+                comfortable from start to finish.
+              </p>
+              <Link
+                href={GOOGLE_REVIEWS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`mt-6 inline-flex items-center gap-x-2 text-body font-semibold ${isDark ? 'text-light' : 'text-primary'}`}
+              >
+                <StarIcon className="h-5 w-5 text-accent" aria-hidden="true" />
+                {GOOGLE_RATING.toFixed(1)} from {GOOGLE_REVIEW_COUNT} Google
+                reviews
+              </Link>
+              <div className="mt-8 flex items-center gap-x-6">
                 <Link
                   href={ACUITY_URL}
                   className={

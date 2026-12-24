@@ -50,14 +50,11 @@ const DetailRow: React.FC<DetailRowProps> = ({ bgVariant = 'primary' }) => {
     <div className={`${bgClass} py-28 sm:py-36`}>
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-4xl lg:mx-0">
-          <h2 className="text-heading text-light">
-            Feel Wonderful Inside and Out
-          </h2>
+          <h2 className="text-heading text-light">Less to Do in the Morning</h2>
           <p className="mt-6 text-gray-100">
-            I offer a variety of beauty and self-care services to help you look
-            and feel your best. From enhancing your lashes and brows, to
-            permanent makeup services. There’s something for everyone here.
-            Here’s a closer look at some of my popular services:
+            Most of what I do has one goal: you wake up already looking put
+            together. That could be a lash lift that lasts 6-12 weeks, or
+            permanent makeup that lasts 1-3 years. Here’s a closer look:
           </p>
         </div>
         <div className="mx-auto mt-16 max-w-xl sm:mt-20 lg:mt-24 lg:max-w-none">
