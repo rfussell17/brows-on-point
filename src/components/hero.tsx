@@ -75,7 +75,10 @@ const Hero: React.FC<HeroProps> = ({ bgVariant = 'light' }) => {
                 rel="noopener noreferrer"
                 className={`mt-6 inline-flex items-center gap-x-2 text-body font-semibold ${isDark ? 'text-light' : 'text-primary'}`}
               >
-                <StarIcon className="h-5 w-5 text-accent" aria-hidden="true" />
+                <StarIcon
+                  className={`h-5 w-5 ${isDark ? 'text-secondary-300' : 'text-secondary-500'}`}
+                  aria-hidden="true"
+                />
                 {GOOGLE_RATING.toFixed(1)} from {GOOGLE_REVIEW_COUNT} Google
                 reviews
               </Link>
@@ -85,7 +88,7 @@ const Hero: React.FC<HeroProps> = ({ bgVariant = 'light' }) => {
                   className={
                     isDark
                       ? 'rounded-md bg-accent px-3.5 py-2.5 text-body font-semibold text-accent-ink shadow-sm hover:bg-accent-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light'
-                      : 'rounded-md bg-accent px-3.5 py-2.5 text-body font-semibold text-accent-ink shadow-sm hover:bg-accent-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary'
+                      : 'hover:opacity-90 rounded-md bg-primary px-3.5 py-2.5 text-body font-semibold text-light shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary'
                   }
                 >
                   Book Now

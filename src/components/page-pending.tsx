@@ -20,7 +20,7 @@ export function PagePending({ title, note }: { title: string; note?: string }) {
         <div className="mt-8">
           <Link
             href={ACUITY_URL}
-            className="inline-flex rounded-md bg-accent px-3.5 py-2.5 text-body font-semibold text-accent-ink shadow-sm hover:bg-accent-hover"
+            className="inline-flex rounded-md bg-primary px-3.5 py-2.5 text-body font-semibold text-light shadow-sm hover:opacity-90"
           >
             Book Now
           </Link>

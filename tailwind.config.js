@@ -72,7 +72,7 @@ module.exports = {
       colors: {
         primary: {
           DEFAULT: '#322A30',
-          light: '#F3EDE3',
+          light: '#F3F1EE',
           50: '#F8F7F8',
           100: '#EFECEE',
           200: '#DCD5DA',
@@ -99,28 +99,29 @@ module.exports = {
           900: '#2E232A',
           950: '#1D161A',
         },
-        light: '#F8F3EA', // champagne (Jamie's palette, 2026-12)
-        // Gold accent, used sparingly (~10%): booking buttons, review stars,
-        // links. Label text on gold is accent.ink (5.0:1). Gold is too faint
-        // for text on light backgrounds, so text links there use accent.deep.
-        // Champagne tints for boxes, table stripes and dividers on the
-        // champagne `light` background (instead of cool greys and white).
+        light: '#FEFEFC',
+        // Warm neutral tints for boxes, table stripes and dividers on the
+        // light background (instead of plain white or cool grey).
         cream: {
-          100: '#F1E8D8',
-          200: '#E4D5BA',
-          300: '#CDB68E',
+          100: '#F3F1EE',
+          200: '#E2DCD6',
+          300: '#C9BFB8',
         },
+        // Booking buttons and small highlights. Original palette: cream
+        // buttons with plum labels on the dark sections. On light sections,
+        // booking buttons use bg-primary/text-light instead. accent.deep is
+        // for text links on light backgrounds.
         accent: {
-          DEFAULT: '#AE8642',
-          hover: '#BD9651',
-          deep: '#7C5E28',
-          ink: '#211C20',
+          DEFAULT: '#FEFEFC',
+          hover: '#EFECEE',
+          deep: '#634C5A',
+          ink: '#322A30',
         },
       },
       backgroundImage: {
         'gradient-browns': 'linear-gradient(to right, #322A30, #634C5A)',
         'gradient-browns-soft':
-          'linear-gradient(135deg, #322A30, #634C5A, #F8F3EA)',
+          'linear-gradient(135deg, #322A30, #634C5A, #FEFEFC)',
         'gradient-browns-glow':
           'radial-gradient(circle at top, #634C5A, #322A30)',
       },

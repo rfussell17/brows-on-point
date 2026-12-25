@@ -83,7 +83,7 @@ const GoogleReviewsBanner: React.FC<GoogleReviewsBannerProps> = ({
                 <StarIcon
                   key={i}
                   className={`h-6 w-6 ${
-                    i < Math.round(rating) ? 'text-accent' : starOffColor
+                    i < Math.round(rating) ? 'text-secondary-300' : starOffColor
                   }`}
                   aria-hidden="true"
                 />
