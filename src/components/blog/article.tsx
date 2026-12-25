@@ -47,12 +47,12 @@ export function Callout({
       aria-label={label}
     >
       <div
-        className={`text-[0.7rem] font-semibold uppercase tracking-[0.15em] ${dark ? 'text-accent' : 'text-secondary-700'}`}
+        className={`text-[0.7rem] font-semibold uppercase tracking-[0.15em] ${dark ? 'text-secondary-200' : 'text-secondary-700'}`}
       >
         {label}
       </div>
       <div
-        className={`mt-3 space-y-2 text-body leading-relaxed [&_li]:ml-5 [&_li]:mt-1.5 [&_ol]:list-decimal [&_strong]:font-semibold [&_ul]:list-disc ${dark ? '[&_a]:text-accent [&_a]:underline' : '[&_a]:font-semibold [&_a]:text-accent-deep'}`}
+        className={`mt-3 space-y-2 text-body leading-relaxed [&_li]:ml-5 [&_li]:mt-1.5 [&_ol]:list-decimal [&_strong]:font-semibold [&_ul]:list-disc ${dark ? '[&_a]:text-secondary-100 [&_a]:underline' : '[&_a]:font-semibold [&_a]:text-accent-deep'}`}
       >
         {children}
       </div>
@@ -69,7 +69,7 @@ export function PullQuote({
   cite?: ReactNode
 }) {
   return (
-    <figure className="not-prose my-12 border-l-[3px] border-accent pl-6">
+    <figure className="not-prose my-12 border-l-[3px] border-secondary-400 pl-6">
       <blockquote className="text-2xl font-serif italic leading-snug text-primary sm:text-[1.75rem]">
         {children}
       </blockquote>
