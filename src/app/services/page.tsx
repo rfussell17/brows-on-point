@@ -42,10 +42,9 @@ const ServicesPage = () => {
           <div className="mx-auto max-w-2xl text-center">
             <h1 className="text-display text-light">My Services</h1>
             <p className="mt-8 text-lead text-gray-100">
-              Welcome to Brows on Point, where beauty meets affordability and
-              expertise. Since 2016, I&apos;ve been helping clients discover
-              their most confident selves through personalized aesthetic
-              services.
+              Lash lifts are my specialty, and natural-looking brows are close
+              behind. Not sure what suits you? Ask me first, and I&apos;ll help
+              you choose.
             </p>
           </div>
         </Container>
