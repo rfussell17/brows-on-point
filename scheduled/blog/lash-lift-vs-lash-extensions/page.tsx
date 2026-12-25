@@ -13,29 +13,6 @@ export const metadata = createPostMetadata(slug, postMeta)
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' } as const
 
-const faqs = [
-  {
-    question: 'Is a lash lift better than extensions?',
-    answer:
-      'Neither is better for everyone. A lash lift suits people who want low upkeep and a natural look using their own lashes. Extensions suit people who want added length or volume and don’t mind regular fills.',
-  },
-  {
-    question: 'Does a lash lift damage your lashes?',
-    answer:
-      'An occasional lash lift from a trained professional is a common, low-risk treatment. Repeated back-to-back chemical treatments are the bigger concern, so leave at least 4 weeks between lifts.',
-  },
-  {
-    question: 'Can I get a lash lift if I have extensions?',
-    answer:
-      'Extensions need to be fully removed and your natural lashes clean before a lash lift.',
-  },
-  {
-    question: 'Does Brows on Point do lash extensions?',
-    answer:
-      'No. Brows on Point offers lash lifts and lash tinting for natural lashes, not extensions.',
-  },
-]
-
 export default function LashLiftVsLashExtensionsPage() {
   return (
     <BlogPostLayout
@@ -51,7 +28,6 @@ export default function LashLiftVsLashExtensionsPage() {
           'Extensions usually need fills every 2 to 3 weeks',
         ],
       }}
-      faqs={faqs}
       relatedPosts={[
         { title: 'Lash Lift and Tint', href: '/lash-lift-and-tint' },
         {

@@ -13,34 +13,6 @@ export const metadata = createPostMetadata(slug, postMeta)
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' } as const
 
-const faqs = [
-  {
-    question: 'How long does a lash lift last?',
-    answer:
-      'A lash lift and tint typically lasts 6 to 12 weeks. It grows out gradually as your natural lashes shed and are replaced, rather than dropping all at once.',
-  },
-  {
-    question: 'Does a keratin lash lift last longer?',
-    answer:
-      'At Brows on Point, the Keratin Lash Lift and Tint is the option with results lasting up to 12 weeks. How long any lift lasts still depends on your own lash growth cycle and aftercare.',
-  },
-  {
-    question: 'How soon can I get another lash lift?',
-    answer:
-      'Wait at least 4 weeks after a previous lash lift before booking another one. Most people rebook when the lift has visibly grown out, which is often 6 to 12 weeks.',
-  },
-  {
-    question: 'Does the tint last as long as the lift?',
-    answer:
-      'The tint and lift are applied together, and both grow out as your lashes are replaced. Oil-based makeup removers can fade tint faster, so a gentle, oil-free remover helps it hold.',
-  },
-  {
-    question: 'Can I wear mascara after a lash lift?',
-    answer:
-      'Skip mascara and eye makeup for the first 48 hours. After that you can wear it, though most clients find they don’t need it.',
-  },
-]
-
 export default function HowLongDoesALashLiftLastPage() {
   return (
     <BlogPostLayout
@@ -56,7 +28,6 @@ export default function HowLongDoesALashLiftLastPage() {
           'Wait at least 4 weeks between lifts',
         ],
       }}
-      faqs={faqs}
       relatedPosts={[
         { title: 'Lash Lift and Tint', href: '/lash-lift-and-tint' },
         {

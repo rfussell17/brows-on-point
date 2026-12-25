@@ -13,28 +13,6 @@ export const metadata = createPostMetadata(slug, postMeta)
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' } as const
 
-const faqs = [
-  {
-    question: 'What is a keratin lash lift?',
-    answer:
-      'A keratin lash lift is a lash lift infused with keratin protein. At Brows on Point it gives a natural curl, with results lasting up to 12 weeks.',
-  },
-  {
-    question: 'What is a Korean lash lift?',
-    answer:
-      'A Korean lash lift uses a Korean technique and specialized product for a softer, more relaxed curl than a dramatic lift.',
-  },
-  {
-    question: 'Which lash lift gives the most curl?',
-    answer:
-      'At Brows on Point, the BOMB Lash Lift and Tint gives the most dramatic curl, with a biotin-infused formula for extra hold.',
-  },
-  {
-    question: 'Is tint included with every lash lift?',
-    answer: 'Yes. Every lash lift option at Brows on Point includes a tint.',
-  },
-]
-
 export default function KeratinLashLiftPage() {
   return (
     <BlogPostLayout
@@ -50,7 +28,6 @@ export default function KeratinLashLiftPage() {
           'Tint is included with every option',
         ],
       }}
-      faqs={faqs}
       relatedPosts={[
         { title: 'Lash Lift and Tint', href: '/lash-lift-and-tint' },
         {

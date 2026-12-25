@@ -52,9 +52,9 @@ Total: 10 pillars, about 55 supporting posts. Older-audience angle (mature skin,
 
 ## Post spec
 
-- Pillar: 1,800–2,500 words, table of contents, "In short" box at the top, FAQ block, hero image, author/reviewer line, last-reviewed date.
+- Pillar: 1,800–2,500 words, table of contents, "In short" box at the top, hero image, author/reviewer line, last-reviewed date.
 - Supporting: 900–1,500 words, same structure without the table of contents.
-- FAQ block on every post (JSON-LD FAQ schema).
+- No FAQ by default. Add one only for questions the post doesn't already answer (see `docs/CONTENT-PIPELINE.md`).
 - One CTA block at the end ("Ready to book?") linking to the service page and Acuity.
 - Real photos from `public/overflow/` where possible.
 

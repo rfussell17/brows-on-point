@@ -9,21 +9,6 @@ const postMeta = blogPosts[slug]
 
 export const metadata = createPostMetadata(slug, postMeta)
 
-const faqs = [
-  {
-    question:
-      'How long will my lash lift and tint last if I follow the aftercare?',
-    answer:
-      'A lash lift and tint typically lasts 6-12 weeks, depending on which technique you choose and your natural lash growth cycle.',
-  },
-  {
-    question:
-      'Can I wear mascara once the 48-hour lash lift aftercare window has passed?',
-    answer:
-      "Yes, once the 48-hour aftercare window has passed, though many clients find they don't need it, since the lift and tint already do the work.",
-  },
-]
-
 export default function LashLiftAftercareTipsPage() {
   return (
     <BlogPostLayout
@@ -39,7 +24,6 @@ export default function LashLiftAftercareTipsPage() {
           'Sleep on your back the first night, if you can',
         ],
       }}
-      faqs={faqs}
     >
       <p>
         A lash lift and tint reshapes your natural lashes around a small

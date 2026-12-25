@@ -13,29 +13,6 @@ export const metadata = createPostMetadata(slug, postMeta)
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' } as const
 
-const faqs = [
-  {
-    question: 'Does microblading hurt?',
-    answer:
-      'A topical anesthetic is applied before the procedure, so most people describe it as pressure and light scratching rather than sharp pain. Everyone’s sensitivity is different.',
-  },
-  {
-    question: 'Is microblading more painful than a tattoo?',
-    answer:
-      'Microblading uses a hand tool and works in the upper layers of the skin, and it’s done under topical numbing. Many people find it more comfortable than they expected.',
-  },
-  {
-    question: 'How can I make microblading hurt less?',
-    answer:
-      'Follow the preparation steps: no alcohol for 48 hours before, no caffeine on the day, and no blood thinners for 2 weeks before unless prescribed.',
-  },
-  {
-    question: 'Will my brows be sore afterwards?',
-    answer:
-      'Some tenderness and redness right after the appointment is common and usually settles within a day or two.',
-  },
-]
-
 export default function DoesMicrobladingHurtPage() {
   return (
     <BlogPostLayout
@@ -51,7 +28,6 @@ export default function DoesMicrobladingHurtPage() {
           'Tenderness afterwards usually settles quickly',
         ],
       }}
-      faqs={faqs}
       relatedPosts={[
         { title: 'Microblading', href: '/microblading' },
         {
@@ -87,6 +63,11 @@ export default function DoesMicrobladingHurtPage() {
         and a light scratching, “cat scratch” sensation rather than sharp pain.
         Everyone’s sensitivity is different, so tell me how you’re doing and
         we’ll go at your pace.
+      </p>
+      <p>
+        It isn’t the same as getting a regular tattoo, either. I use a hand tool
+        instead of a tattoo machine, and the pigment stays in the upper layers
+        of the skin.
       </p>
 
       <h2 id="what-it-feels-like">What does it feel like, step by step?</h2>
