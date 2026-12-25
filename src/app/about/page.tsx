@@ -61,10 +61,10 @@ export default function AboutPage() {
             <div className="mx-auto max-w-2xl text-center">
               <h1 className="text-display text-light">About Brows on Point</h1>
               <p className="mt-8 text-gray-100">
-                Welcome to Brows on Point, where beauty meets affordability and
-                expertise. Since 2016, I&apos;ve been helping clients discover
-                their most confident selves through personalized aesthetic
-                services.
+                I&apos;m Jamie. Lash lifts are my specialty, and I&apos;ve been
+                doing lashes, brows and permanent makeup in West Kelowna since
+                2016. I listen first, explain each step, and aim for results
+                that still look like you.
               </p>
             </div>
           </Container>
