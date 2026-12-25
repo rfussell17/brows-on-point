@@ -28,11 +28,6 @@ const Hero: React.FC<HeroProps> = ({ bgVariant = 'light' }) => {
         <div className="relative z-10 flex min-h-[80vh] flex-col justify-center lg:w-full lg:max-w-2xl">
           <div className="relative px-6 py-16 sm:py-20 lg:px-8 lg:py-0 lg:pr-0">
             <div className="mx-auto max-w-2xl lg:mx-0 lg:max-w-xl">
-              <div className="hidden sm:mb-8 sm:flex">
-                <div className="relative inline-block rounded-full bg-secondary-900 px-3 py-1 text-small tracking-wider text-secondary-200">
-                  Lash, Brow &amp; Permanent Makeup in West Kelowna
-                </div>
-              </div>
               <h1 className="sr-only">
                 Brows on Point: Lash, Brow &amp; Permanent Makeup Studio in West
                 Kelowna
