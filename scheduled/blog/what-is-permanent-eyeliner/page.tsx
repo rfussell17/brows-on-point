@@ -13,29 +13,6 @@ export const metadata = createPostMetadata(slug, postMeta)
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' } as const
 
-const faqs = [
-  {
-    question: 'What is permanent eyeliner?',
-    answer:
-      'Permanent eyeliner is a cosmetic tattoo that places pigment along the lash line. A subtle lash line enhancement makes lashes look thicker without a visible line of makeup.',
-  },
-  {
-    question: 'How long does permanent eyeliner last?',
-    answer:
-      'Permanent eyeliner typically lasts 2 to 3 years before it needs a colour refresh, depending on your skin and sun exposure.',
-  },
-  {
-    question: 'Does permanent eyeliner hurt?',
-    answer:
-      'A topical anesthetic is applied before pigment goes in. Most people feel pressure and some sensitivity rather than sharp pain.',
-  },
-  {
-    question: 'Can I wear contact lenses during permanent eyeliner?',
-    answer:
-      'No. Contact lenses need to come out before the treatment. Bring your glasses to wear home.',
-  },
-]
-
 export default function WhatIsPermanentEyelinerPage() {
   return (
     <BlogPostLayout
@@ -51,7 +28,6 @@ export default function WhatIsPermanentEyelinerPage() {
           'No eye makeup for 2 weeks while it heals',
         ],
       }}
-      faqs={faqs}
       relatedPosts={[
         { title: 'Permanent Eyeliner', href: '/permanent-eyeliner' },
         {

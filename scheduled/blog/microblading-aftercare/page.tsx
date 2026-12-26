@@ -13,28 +13,6 @@ export const metadata = createPostMetadata(slug, postMeta)
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' } as const
 
-const faqs = [
-  {
-    question: 'How long should I keep microblading dry?',
-    answer:
-      'Keep the brow area clean and dry for 7 days after your appointment.',
-  },
-  {
-    question: 'When can I wear makeup on my brows after microblading?',
-    answer: 'Avoid makeup on the brow area for 2 weeks while the skin heals.',
-  },
-  {
-    question: 'Is it normal for microblading to flake?',
-    answer:
-      'Yes. Peeling usually starts a few days after the appointment. Let the flakes come away on their own.',
-  },
-  {
-    question: 'When is the microblading touch-up?',
-    answer:
-      'At Brows on Point, your touch-up is within 2 months of your first appointment.',
-  },
-]
-
 export default function MicrobladingAftercarePage() {
   return (
     <BlogPostLayout
@@ -50,7 +28,6 @@ export default function MicrobladingAftercarePage() {
           'Touch-up within 2 months',
         ],
       }}
-      faqs={faqs}
       relatedPosts={[
         { title: 'Microblading', href: '/microblading' },
         {
@@ -141,26 +118,12 @@ export default function MicrobladingAftercarePage() {
         takes care of the rest.
       </p>
 
-      <h2 id="dos-donts">What should I do and avoid while healing?</h2>
-      <p>
-        <strong>Do:</strong>
-      </p>
+      <h2 id="dos-donts">What else should I avoid while healing?</h2>
+      <p>On top of the day-by-day steps above:</p>
       <ul>
-        <li>Use only the aftercare product I give you</li>
-        <li>Keep the area clean and dry for 7 days</li>
-        <li>Let flakes come away on their own</li>
+        <li>No makeup, creams or other brow products for 2 weeks</li>
         <li>Keep direct sun off your brows</li>
-        <li>Book your touch-up within 2 months</li>
-      </ul>
-      <p>
-        <strong>Don’t:</strong>
-      </p>
-      <ul>
-        <li>Use other creams, makeup or brow products for 2 weeks</li>
-        <li>Let shower water or face wash run over your brows</li>
-        <li>Pick, scratch or rub</li>
-        <li>Swim, sauna, steam or do heavy workouts</li>
-        <li>Use retinol, exfoliating acids or peels near the area</li>
+        <li>Keep retinol, exfoliating acids and peels away from the area</li>
       </ul>
 
       <h2 id="long-term">How do I keep my brows fresh after healing?</h2>

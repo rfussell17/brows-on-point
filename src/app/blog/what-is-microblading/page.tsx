@@ -11,34 +11,6 @@ const postMeta = blogPosts[slug]
 
 export const metadata = createPostMetadata(slug, postMeta)
 
-const faqs = [
-  {
-    question: 'What is microblading?',
-    answer:
-      'Microblading is a semi-permanent tattoo technique that uses a fine hand tool to deposit pigment in thin, hair-like strokes in the eyebrow area. It fills in sparse patches or reshapes brows, and typically lasts 1-2 years.',
-  },
-  {
-    question: 'Is microblading permanent?',
-    answer:
-      'No. Microblading is semi-permanent. The pigment fades gradually and typically lasts 1-2 years, depending on your skin type and how well you follow the aftercare.',
-  },
-  {
-    question: 'Does microblading hurt?',
-    answer:
-      'A topical anesthetic is applied before the procedure begins, so most clients describe the sensation as pressure rather than pain.',
-  },
-  {
-    question: 'What does the microblading healing process look like?',
-    answer:
-      'Initial healing takes about 7-10 days, and the colour settles into its final shade over the following few weeks.',
-  },
-  {
-    question: 'How much does microblading cost at Brows on Point?',
-    answer:
-      'At Brows on Point, microblading is $275 for your first appointment, which includes brow mapping and the full procedure. A touch-up is $100, bringing your first year to $375.',
-  },
-]
-
 export default function WhatIsMicrobladingPage() {
   return (
     <BlogPostLayout
@@ -55,7 +27,6 @@ export default function WhatIsMicrobladingPage() {
           'Not suitable during pregnancy or breastfeeding, among other conditions',
         ],
       }}
-      faqs={faqs}
       relatedPosts={[
         {
           title: 'Microblading in Kelowna',

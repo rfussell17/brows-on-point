@@ -13,34 +13,6 @@ export const metadata = createPostMetadata(slug, postMeta)
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' } as const
 
-const faqs = [
-  {
-    question: 'What is the difference between microblading and powder brows?',
-    answer:
-      'Microblading uses a fine hand tool to create individual hair-like strokes. Powder brows use a cosmetic tattoo machine to build up soft, shaded colour across the brow, similar to brow powder or pomade.',
-  },
-  {
-    question: 'Which lasts longer, microblading or powder brows?',
-    answer:
-      'At Brows on Point, microblading typically lasts 1 to 2 years and powder brows typically last 2 to 3 years, depending on your skin and aftercare.',
-  },
-  {
-    question: 'Are powder brows better for oily skin?',
-    answer:
-      'Usually, yes. Hair strokes can blur or fade faster on very oily skin, while powder brows suit most skin types, including oily and combination skin.',
-  },
-  {
-    question: 'How much do microblading and powder brows cost?',
-    answer:
-      'At Brows on Point, microblading is $275 with a $100 touch-up within 2 months, and powder brows are $300 with a $125 touch-up.',
-  },
-  {
-    question: 'Can I get a consultation before choosing?',
-    answer:
-      'Yes. A free 30-minute consultation is available if you’d like help choosing between microblading and powder brows.',
-  },
-]
-
 export default function MicrobladingVsPowderBrowsPage() {
   return (
     <BlogPostLayout
@@ -56,7 +28,6 @@ export default function MicrobladingVsPowderBrowsPage() {
           'Both need a touch-up within about 2 months',
         ],
       }}
-      faqs={faqs}
       relatedPosts={[
         { title: 'Powder Brows', href: '/powder-brows' },
         { title: 'Microblading', href: '/microblading' },

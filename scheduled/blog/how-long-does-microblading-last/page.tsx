@@ -13,29 +13,6 @@ export const metadata = createPostMetadata(slug, postMeta)
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' } as const
 
-const faqs = [
-  {
-    question: 'How long does microblading last?',
-    answer:
-      'Microblading typically lasts 1 to 2 years, depending on your skin type, sun exposure, skincare and aftercare.',
-  },
-  {
-    question: 'Why is my microblading fading after a week?',
-    answer:
-      'Some fading around 7 to 10 days is normal, because not all pigment is retained in the first session. The touch-up within 2 months fills those gaps.',
-  },
-  {
-    question: 'Does microblading fade completely?',
-    answer:
-      'Microblading is semi-permanent and fades gradually over time. Most people book a colour refresh before it fades fully.',
-  },
-  {
-    question: 'Does oily skin make microblading fade faster?',
-    answer:
-      'Yes. Very oily skin can blur hair strokes and fade them faster. Powder brows are often a better fit for oily skin.',
-  },
-]
-
 export default function HowLongDoesMicrobladingLastPage() {
   return (
     <BlogPostLayout
@@ -51,7 +28,6 @@ export default function HowLongDoesMicrobladingLastPage() {
           'Colour refreshes keep strokes crisp',
         ],
       }}
-      faqs={faqs}
       relatedPosts={[
         { title: 'Microblading', href: '/microblading' },
         {

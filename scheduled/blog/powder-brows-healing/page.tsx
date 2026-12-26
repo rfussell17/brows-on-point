@@ -13,28 +13,6 @@ export const metadata = createPostMetadata(slug, postMeta)
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' } as const
 
-const faqs = [
-  {
-    question: 'How long do powder brows take to heal?',
-    answer:
-      'The surface usually heals over the first 2 weeks, but colour keeps settling. The touch-up happens at 6 to 8 weeks, and your final result settles 3 to 4 weeks after the touch-up.',
-  },
-  {
-    question: 'Why are my powder brows so dark?',
-    answer:
-      'Powder brows look darker and bolder for the first several days. The colour softens as the skin heals and flakes.',
-  },
-  {
-    question: 'Is it normal for powder brows to fade after the first session?',
-    answer:
-      'Yes. Fading and lightening of about 25 to 50% after the first session is normal. The touch-up builds the colour back up.',
-  },
-  {
-    question: 'Can I wear makeup on my brows while they heal?',
-    answer: 'Avoid makeup on the brow area for 2 weeks while the skin heals.',
-  },
-]
-
 export default function PowderBrowsHealingPage() {
   return (
     <BlogPostLayout
@@ -50,7 +28,6 @@ export default function PowderBrowsHealingPage() {
           'Touch-up at 6 to 8 weeks, final result 3 to 4 weeks later',
         ],
       }}
-      faqs={faqs}
       relatedPosts={[
         { title: 'Powder Brows', href: '/powder-brows' },
         {
@@ -133,16 +110,17 @@ export default function PowderBrowsHealingPage() {
         lighter than you hoped at week 4, hang in there.
       </p>
 
-      <h2 id="aftercare">What helps powder brows heal well?</h2>
+      <h2 id="aftercare">What else helps powder brows heal well?</h2>
+      <p>
+        The clean-and-dry week and leaving the flakes alone matter most. Beyond
+        that:
+      </p>
       <ul>
-        <li>Follow the 7-day clean-and-dry rule</li>
         <li>Use only the aftercare product I give you</li>
         <li>Keep sun off your brows while they heal</li>
-        <li>Don’t pick, scratch or rub</li>
         <li>
           Skip chemical peels and Botox in the brow area for 30 days after
         </li>
-        <li>Come to your touch-up</li>
       </ul>
 
       <h2 id="normal-or-not">What’s normal, and what isn’t?</h2>
@@ -157,7 +135,6 @@ export default function PowderBrowsHealingPage() {
         doesn’t look or feel right to you.
       </p>
 
-      <h3>When to get healing checked</h3>
       <p>
         A 2025 review in <em>Skin Appendage Disorders</em> notes that infection
         after brow cosmetic tattooing is rare but does happen (
@@ -167,7 +144,7 @@ export default function PowderBrowsHealingPage() {
         >
           Shishak and Kuthial, 2025
         </a>
-        ). If something doesn’t look or feel right, contact me and see a doctor.
+        ). If you notice any of those signs, contact me and see a doctor.
       </p>
 
       <p>
