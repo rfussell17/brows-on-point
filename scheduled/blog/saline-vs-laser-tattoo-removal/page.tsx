@@ -13,29 +13,6 @@ export const metadata = createPostMetadata(slug, postMeta)
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' } as const
 
-const faqs = [
-  {
-    question: 'Is saline removal better than laser?',
-    answer:
-      'They work differently. Saline lifts pigment out of the skin and is often chosen for brow permanent makeup and small tattoos. Laser breaks pigment down with light energy. The right choice depends on the tattoo, the area and your skin.',
-  },
-  {
-    question: 'How many saline removal sessions will I need?',
-    answer:
-      'Most removals need more than one session. The number depends on how much pigment there is, how deep it sits and how your skin heals. Your consultation gives you an estimate.',
-  },
-  {
-    question: 'How long between saline removal sessions?',
-    answer:
-      'Full healing takes about 6 to 8 weeks. Wait until then before another saline session or new permanent makeup in the same area.',
-  },
-  {
-    question: 'Does Brows on Point offer laser removal?',
-    answer:
-      'No. Brows on Point offers saline removal only, and can explain how it compares with laser if you’re deciding.',
-  },
-]
-
 export default function SalineVsLaserTattooRemovalPage() {
   return (
     <BlogPostLayout
@@ -51,7 +28,6 @@ export default function SalineVsLaserTattooRemovalPage() {
           'Allow 6 to 8 weeks of healing between sessions',
         ],
       }}
-      faqs={faqs}
       relatedPosts={[
         {
           title: 'Saline Tattoo and PMU Removal',
@@ -192,7 +168,10 @@ export default function SalineVsLaserTattooRemovalPage() {
               Protect it from direct sun with a hat, sunglasses or mineral
               sunscreen
             </li>
-            <li>Wait for full healing before another session</li>
+            <li>
+              Wait for full healing, about 6 to 8 weeks, before another session
+              or new permanent makeup in the same area
+            </li>
           </ul>
         </li>
       </ul>

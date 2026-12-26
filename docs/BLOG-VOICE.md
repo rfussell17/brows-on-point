@@ -44,4 +44,4 @@ Pieces in `src/components/blog/article.tsx`:
 
 Layout: one ~44rem column for everything (text, photos and tables the same width). Plain lists carry extra indent.
 
-Keep the rest of the post standard in `docs/CONTENT-PIPELINE.md` (direct answer up top, question H2s, 2+ inline sources, one exact-anchor CTA, FAQ).
+Keep the rest of the post standard in `docs/CONTENT-PIPELINE.md` (direct answer up top, question H2s, 2+ inline sources, one exact-anchor CTA, and a FAQ only if it adds something new).

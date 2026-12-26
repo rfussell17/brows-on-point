@@ -13,29 +13,6 @@ export const metadata = createPostMetadata(slug, postMeta)
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' } as const
 
-const faqs = [
-  {
-    question: 'How long does teeth whitening last?',
-    answer:
-      'Results aren’t permanent. Health Canada says whitening results may last up to six months, and Brows on Point’s in-studio whitening lists results of up to 6 months.',
-  },
-  {
-    question: 'Will whitening work on my crowns or veneers?',
-    answer:
-      'No. Whitening only works on natural teeth, not crowns, veneers, caps, fillings or dentures.',
-  },
-  {
-    question: 'What should I avoid after teeth whitening?',
-    answer:
-      'Avoid dark, staining foods and drinks such as coffee, tea, red wine and berries for 48 hours afterwards.',
-  },
-  {
-    question: 'Should I see a dentist before teeth whitening?',
-    answer:
-      'A recent dental checkup is a good idea, especially if you have cavities, gum problems, sensitivity or dental work on your front teeth.',
-  },
-]
-
 export default function HowLongDoesTeethWhiteningLastPage() {
   return (
     <BlogPostLayout
@@ -51,7 +28,6 @@ export default function HowLongDoesTeethWhiteningLastPage() {
           'Avoid staining foods for 48 hours after',
         ],
       }}
-      faqs={faqs}
       relatedPosts={[
         { title: 'Teeth Whitening', href: '/teeth-whitening' },
         { title: 'Are Tooth Gems Safe?', href: '/blog/are-tooth-gems-safe' },

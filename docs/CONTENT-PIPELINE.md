@@ -25,7 +25,8 @@ Refresh the Audit tab, AI prompt log (Ahrefs Brand Radar report `01a2914a-c07e-7
 - Cite at least 2 reputable sources (Health Canada, peer-reviewed or professional bodies), linked inline.
 - The author box and visible dates come from `BlogPostLayout`.
 - One CTA, to the owner service page, using the exact-match anchor (for example "microblading in West Kelowna" pointing to `/microblading`).
-- Include a FAQ (`faqs` prop). FAQ schema is emitted only because the FAQ is visible on the page.
+- No FAQ by default. Add one (`faqs` prop) only when there are real client questions the post doesn't already answer. Never restate an H2, the TL;DR, a table or a list. If only one question is left over, answer it in the body instead. FAQ schema is emitted only when a FAQ is visible on the page.
+- Say each thing once in the body. The TL;DR is the only part that repeats the post.
 - No `Kelowna` or `near me` in titles or H1s. One local sentence plus the CTA only, so posts don't compete with service pages.
 - Facts only from the Facts Master. Anything unverified gets an `{/* VERIFY: ... */}` comment and an Open Questions row, and stays out of the copy.
 - No promised outcomes, no client stories without consent, no therapeutic claims for whitening, and no medical eligibility statements beyond Jamie's questionnaire answers.

@@ -13,29 +13,6 @@ export const metadata = createPostMetadata(slug, postMeta)
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' } as const
 
-const faqs = [
-  {
-    question: 'Do tooth gems damage your teeth?',
-    answer:
-      'A professionally applied tooth gem is bonded to the surface without drilling. Risks come mainly from plaque collecting around the gem and from DIY glues or improper removal, so good hygiene and dentist removal matter.',
-  },
-  {
-    question: 'How long do tooth gems last?',
-    answer:
-      'At Brows on Point, tooth gems typically last 6 to 24 months with proper care. How long a gem stays on varies from person to person.',
-  },
-  {
-    question: 'How are tooth gems removed?',
-    answer:
-      'If you want a gem removed for good, have a dentist take it off so the remaining adhesive is polished away without damaging your enamel.',
-  },
-  {
-    question: 'Can I eat after getting a tooth gem?',
-    answer:
-      'Don’t eat or drink for at least 60 minutes so the adhesive cures, then stick to soft foods for the first 24 hours.',
-  },
-]
-
 export default function AreToothGemsSafePage() {
   return (
     <BlogPostLayout
@@ -51,7 +28,6 @@ export default function AreToothGemsSafePage() {
           'Have a dentist remove it for good',
         ],
       }}
-      faqs={faqs}
       relatedPosts={[{ title: 'Swarovski Tooth Gems', href: '/tooth-gems' }]}
     >
       <p>
