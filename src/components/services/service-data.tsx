@@ -587,7 +587,7 @@ export const powderBrowsServiceData: ServiceData = {
   title: 'Powder Brows',
   h1: 'Powder Brows in Kelowna & West Kelowna',
   description:
-    'Powder brows use a shading technique to build up soft, filled-in colour across your whole brow, like brow makeup that never comes off. At Brows on Point, powder eyebrows are a good fit if you already fill your brows in daily and want that look without the routine.',
+    'Powder brows use a shading technique to build up soft, filled-in colour across your whole brow, much like the look of brow powder. Results last 2 to 3 years. At Brows on Point, powder eyebrows are a good fit if you already fill your brows in daily and want that look without the routine.',
   galleryImages: [
     '/services/permanent-makeup/permanent-makeup-powder-brows-before-after-01.jpg',
     '/services/permanent-makeup/permanent-makeup-powder-brows-before-after-02.jpg',
@@ -811,11 +811,11 @@ export const permanentEyelinerServiceData: ServiceData = {
   avoidHeading: 'Who Should Avoid Permanent Eyeliner',
   avoidService: 'permanent eyeliner',
   shortDescription:
-    'Permanent eyeliner: upper lash line enhancement or lower eyeliner.',
+    'Permanent eyeliner: upper lash line enhancement, lower eyeliner, or both.',
   title: 'Permanent Eyeliner',
   h1: 'Permanent Eyeliner in Kelowna & West Kelowna',
   description:
-    'Brows on Point offers a subtle upper lash line enhancement or a lower eyeliner tattoo.',
+    'Brows on Point offers a subtle upper lash line enhancement, a lower eyeliner tattoo, or both together.',
   galleryImages: [
     '/services/permanent-makeup/permanent-makeup-eyeliner-before-after-01.jpg',
   ],
@@ -823,8 +823,8 @@ export const permanentEyelinerServiceData: ServiceData = {
     '/services/permanent-makeup/permanent-makeup-eyeliner-closeup-01.jpg',
   duration: '1.5-2 hours',
   results: '2-3 years',
-  // Jamie, 2026-12-19: currently $199 (may rise to $230 in spring). C002.
-  price: '$199',
+  // F026: upper $199 (may rise to $230 in spring), lower $120, both $320.
+  price: 'From $120',
   serviceOptionsHeading: 'Choose Your Eyeliner',
   about: (
     <>
@@ -845,6 +845,11 @@ export const permanentEyelinerServiceData: ServiceData = {
       name: 'Lower Eyeliner',
       price: '$120',
       description: <>Defined liner along the lower lash line on its own.</>,
+    },
+    {
+      name: 'Upper and Lower',
+      price: '$320',
+      description: <>Both lash lines in one appointment.</>,
     },
   ],
   process: (
@@ -1028,7 +1033,7 @@ export const teethWhiteningServiceData: ServiceData = {
   thumbnail: '/services/smile/smile-teeth-whitening-basic-before-after-01.jpg',
   duration: '40-60 minutes',
   results: 'Up to 6 months',
-  price: '$99',
+  price: 'From $99',
   serviceOptionsHeading: 'Choose Your Whitening',
   about: (
     <>
