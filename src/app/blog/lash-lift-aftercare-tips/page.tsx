@@ -79,7 +79,8 @@ export default function LashLiftAftercareTipsPage() {
 
       <h2 id="washing">How do I wash my face without wetting my lashes?</h2>
       <p>
-        Clean around your eyes with a damp cloth instead of splashing, and keep your face out of the shower spray. It’s only for two days.
+        Clean around your eyes with a damp cloth instead of splashing, and keep
+        your face out of the shower spray. It’s only for two days.
       </p>
 
       <h2 id="after-48-hours">What can I do after 48 hours?</h2>

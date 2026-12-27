@@ -64,7 +64,7 @@ export default function AreToothGemsSafePage() {
         photos={[
           {
             src: '/services/smile/smile-tooth-gem-closeup-01.jpg',
-            caption: 'A single Swarovski crystal, bonded with no drilling.',
+            caption: 'Swarovski crystals, bonded with no drilling.',
           },
           {
             src: '/services/smile/smile-tooth-gem-closeup-05.jpg',
@@ -90,9 +90,8 @@ export default function AreToothGemsSafePage() {
 
       <h2 id="diy">Are DIY tooth gem kits safe?</h2>
       <p>
-        This is where most problems start. University of Utah Health warns that
-        materials used in DIY kits, such as super glue or nail glue, should be
-        avoided entirely (
+        I’d skip them. University of Utah Health warns that materials used in
+        DIY kits, such as super glue or nail glue, should be avoided entirely (
         <a
           href="https://healthcare.utah.edu/healthfeed/2023/05/tooth-gems-are-they-safe-your-teeth"
           {...ext}

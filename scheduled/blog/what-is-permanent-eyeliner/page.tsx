@@ -64,20 +64,15 @@ export default function WhatIsPermanentEyelinerPage() {
       </p>
       <CompareTable
         caption="Permanent eyeliner options at Brows on Point"
-        columns={['Option', 'Where it goes', 'The look', 'Price']}
+        columns={['Option', 'The look', 'Price']}
         rows={[
           [
             'Upper Lash Line Enhancement',
-            'Tattooed along and between your upper lashes',
+
             'Thicker-looking lashes and more defined eyes, with no obvious line of makeup',
             '$199',
           ],
-          [
-            'Lower Eyeliner',
-            'Along the lower lash line, on its own',
-            'More definition under the eye',
-            '$120',
-          ],
+          ['Lower Eyeliner', 'More definition under the eye', '$120'],
         ]}
       />
       <p>

@@ -91,7 +91,7 @@ export default function MicrobladingAftercarePage() {
       <PhotoPair
         photos={[
           {
-            src: '/services/permanent-makeup/permanent-makeup-microblading-closeup-01.jpg',
+            src: '/blog/jamie/microblading-brows-fresh-01.jpg',
             caption: 'Fresh microblading: darker and crisper at first.',
           },
           {

@@ -16,7 +16,7 @@ import Image from 'next/image'
 export const metadata: Metadata = {
   title: 'About Jamie & Brows on Point',
   description:
-    'Learn about Brows on Point, a West Kelowna beauty studio specializing in lash lifts, teeth whitening, permanent makeup, and more since 2016.',
+    'Meet Jamie of Brows on Point. Lash lifts are the specialty, with natural-looking brows and permanent makeup, for Kelowna and West Kelowna since 2016.',
   alternates: { canonical: '/about' },
   openGraph: ogMeta(
     '/og/about-og_brows-on-point.jpg',
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 }
 
 const stats = [
-  { label: 'Serving West Kelowna', value: '10 Years' },
+  { label: 'Serving Kelowna & West Kelowna', value: '10 Years' },
   { label: 'Certified', value: '9x' },
   { label: 'Happy Clients', value: '1500+' },
 ]
@@ -89,7 +89,7 @@ export default function AboutPage() {
                     My approach to permanent makeup artistry emphasizes
                     natural-looking results that enhance your unique features.
                     Whether it&apos;s creating soft, feathered brows through
-                    microblading..or designing subtle permanent eyeliner, every
+                    microblading or designing subtle permanent eyeliner, every
                     treatment is tailored to complement your natural beauty
                     while ensuring lasting results.
                   </p>

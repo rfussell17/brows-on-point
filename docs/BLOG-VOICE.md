@@ -15,8 +15,9 @@ Every Brows on Point post is written as Jamie, in the first person, the way she'
 ## Phrases that fit
 
 - "Here's the honest answer:"
-- "This is the question I get asked the most."
+
 - "In my studio, ..." / "When you come in, I ..."
+- "Lash lifts are my specialty, ..." (lash posts only, once)
 - "This part is absolutely normal."
 - "My rule of thumb is ..."
 - "If you're on the fence, ..."
@@ -24,8 +25,8 @@ Every Brows on Point post is written as Jamie, in the first person, the way she'
 
 ## Never
 
-- Invent experiences, client stories, numbers of clients, or quotes from clients. No "I've done 1,000 brows" unless Jamie has said it.
-- Promise results ("you will", "guaranteed", "permanent", "painless"). Use "typically", "most clients", "can".
+- Invent experiences, client stories, numbers of clients, or quotes from clients. No "I've done 1,000 brows", "most of my clients say..." or "the question I hear most" unless Jamie has said it. Say "typically" or cite a source instead.
+- Promise results ("you will", "guaranteed", "permanent", "painless"). Use "typically", "most people" (with a source), "can".
 - Put a quote in a PullQuote that someone didn't say. Pull quotes are a line from the post itself, or a short quote from a cited source with its name.
 - Medical eligibility beyond Jamie's questionnaire answers. Whitening gets no therapeutic claims.
 - Slang, emoji, misspellings, or "hun"/"babe" style address.
@@ -45,3 +46,14 @@ Pieces in `src/components/blog/article.tsx`:
 Layout: one ~44rem column for everything (text, photos and tables the same width). Plain lists carry extra indent.
 
 Keep the rest of the post standard in `docs/CONTENT-PIPELINE.md` (direct answer up top, question H2s, 2+ inline sources, one exact-anchor CTA, and a FAQ only if it adds something new).
+
+## Consistency rules (2026-12-27)
+
+- **Kelowna first.** The closing link says "[service] in Kelowna" (people search it about 14 times more than "West Kelowna"). The sentence before it says the studio is in West Kelowna, just across the bridge from Kelowna, and also sees clients from Peachland and Lake Country. Keep Kelowna out of post titles.
+- **Ranges** use "to" in posts: "6 to 12 weeks", "Days 3 to 10".
+- **Names:** Keratin, BOMB and Korean Lash Lift and Tint. All three typically last 6 to 12 weeks, so never say one lasts longest. BOMB is "my signature", not "exclusive".
+- **Touch-ups** are always booked and priced separately. Never say one is included.
+- **Lash lifts are Jamie's specialty.** Lash posts say so once.
+- **Safety:** no "low risk", "safe" or "no damage" in our own voice. Quote the source, including the part that isn't flattering.
+- **Links:** use `PostLink` (`src/components/blog/post-link.tsx`) for a post that may not be published yet. It shows plain text until that post is live. `relatedPosts` hides unpublished posts by itself. When you add a post, also add its slug to `src/lib/service-guides.ts` so the service page links to it.
+- **Editing a live post:** set `updated` in `src/lib/blog-posts.ts`.

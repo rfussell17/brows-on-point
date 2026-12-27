@@ -29,7 +29,7 @@ export const BOOKING_CTA = {
   title: 'Book your appointment today',
   subtitle:
     'Lash lifts, brows, permanent makeup and teeth whitening in West Kelowna, by Jamie since 2016.',
-  buttonText: 'Book your Appointment',
+  buttonText: 'Book Your Appointment',
   buttonHref: ACUITY_URL,
 }
 

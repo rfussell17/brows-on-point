@@ -19,9 +19,9 @@ import {
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Contact Brows on Point, West Kelowna',
+  title: 'Contact & Booking in Kelowna & West Kelowna',
   description:
-    'Contact Brows on Point in West Kelowna to book an appointment or have any questions about the services I offer.',
+    'Book online or ask Jamie a question about lashes, brows, permanent makeup or teeth whitening. West Kelowna studio, just across the bridge from Kelowna.',
   alternates: { canonical: '/contact' },
   openGraph: ogMeta(
     '/og/contact-og_brows-on-point.jpg',
@@ -44,8 +44,9 @@ export default function ContactPage() {
           <div className="mx-auto max-w-2xl text-center">
             <h1 className="text-display text-light">Contact Brows on Point</h1>
             <p className="mt-6 text-lead text-gray-100">
-              Serving West Kelowna. The fastest way to book with me is to book
-              directly online. For anything else, see below.
+              My studio is in West Kelowna, just across the bridge from Kelowna.
+              The fastest way to book with me is online. For anything else, send
+              me a message below.
             </p>
           </div>
         </Container>
@@ -57,11 +58,11 @@ export default function ContactPage() {
       >
         <Container>
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-heading text-light">Contact Us</h2>
+            <h2 className="text-heading text-light">Contact Me</h2>
             <p className="mt-6 text-lead text-gray-100">
-              I always love to hear from my clients, and potential clients. Feel
-              free to get in touch today to learn more about Brows on Point -
-              Kelowna, and what we have to offer!
+              I always love to hear from clients, new and returning. Not sure
+              which service suits you? Send me a note and I&apos;ll help you
+              choose.
             </p>
           </div>
           <ContactForm />
@@ -117,7 +118,7 @@ export default function ContactPage() {
               href={ACUITY_URL}
               className="inline-flex rounded-md bg-accent px-4 py-2.5 text-body font-semibold text-accent-ink shadow-sm hover:bg-accent-hover"
             >
-              Book an Appointment
+              Book Your Appointment
             </Link>
           </div>
         </Container>

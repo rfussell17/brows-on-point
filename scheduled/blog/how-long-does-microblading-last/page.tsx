@@ -78,8 +78,8 @@ export default function HowLongDoesMicrobladingLastPage() {
       <PhotoPair
         photos={[
           {
-            src: '/services/permanent-makeup/permanent-makeup-microblading-closeup-01.jpg',
-            caption: 'Fresh hair strokes, right after the appointment.',
+            src: '/blog/jamie/microblading-brows-fresh-01.jpg',
+            caption: 'Fresh microblading: darker and crisper at first.',
           },
           {
             src: '/services/permanent-makeup/permanent-makeup-microblading-healed-01.jpg',

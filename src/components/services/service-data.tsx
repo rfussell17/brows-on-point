@@ -41,8 +41,6 @@ export interface ServiceData {
   cardTitle?: string
   /** One client quote for this service, by author name in src/lib/testimonials.ts. */
   testimonialName?: string
-  /** The "What is X" post this page links to once it's published. */
-  blogSlug?: string
   testimonial?: {
     component: ComponentType<any>
     props?: Record<string, any>
@@ -131,7 +129,6 @@ export const lashServiceData: ServiceData = {
   cardDescription:
     'Keratin, BOMB, or Korean lash lift and tint: lifted, darker lashes with no extensions.',
   testimonialName: 'Kassandra D',
-  blogSlug: 'what-is-a-lash-lift-and-tint',
   slug: 'lash-lift-and-tint',
   avoidHeading: 'Who Should Avoid a Lash Lift and Tint',
   avoidService: 'a lash lift and tint',
@@ -338,7 +335,6 @@ export const lashAndBrowTintingServiceData: ServiceData = {
   cardDescription:
     'Semi-permanent tint for lashes, brows, or both: a fast way to skip the daily mascara.',
   testimonialName: 'Janine D',
-  blogSlug: 'what-is-lash-tinting',
   cardTitle: 'Lash & Brow Tinting',
   slug: 'lash-tinting',
   avoidHeading: 'Who Should Avoid Lash Tinting',
@@ -355,7 +351,7 @@ export const lashAndBrowTintingServiceData: ServiceData = {
   serviceOptionsHeading: 'Choose Your Tint',
   about: (
     <>
-      Lash tinting is a fast, low-fuss way to darken your natural lashes without
+      Lash tinting is a quick, simple way to darken your natural lashes without
       the daily fuss of mascara.
     </>
   ),
@@ -418,7 +414,6 @@ export const microbladingServiceData: ServiceData = {
   cardDescription:
     'Natural, hair-stroke semi-permanent brows for sparse or over-tweezed eyebrows.',
   testimonialName: 'Delanie C',
-  blogSlug: 'what-is-microblading',
   slug: 'microblading',
   avoidHeading: 'Who Should Avoid Microblading',
   avoidService: 'microblading',
@@ -444,11 +439,10 @@ export const microbladingServiceData: ServiceData = {
     '/services/permanent-makeup/permanent-makeup-microblading-closeup-01.jpg',
   about: (
     <>
-      Using a fine hand tool to deposit pigment with thin, hair-like strokes
-      that follow your natural hair growth pattern. The result is brows that
-      give the look of real hair, not makeup. It&apos;s a good fit if your brows
-      are sparse, uneven, or were over-tweezed at some point and never quite
-      grew back.
+      I use a fine hand tool to place pigment in thin, hair-like strokes that
+      follow your natural hair growth pattern, for brows that look like real
+      hair, not makeup. It&apos;s a good fit if your brows are sparse, uneven,
+      or were over-tweezed at some point and never quite grew back.
     </>
   ),
   bookingLabel: 'Book Your Appointment',
@@ -515,9 +509,9 @@ export const microbladingServiceData: ServiceData = {
 
 export const browTintWaxShapeData: ServiceData = {
   category: 'Brow Services',
-  cardDescription: 'Semi-permanent tint and shape.',
+  cardDescription:
+    'A semi-permanent tint to darken your brows, plus shaping with a fine blade, in one appointment.',
   testimonialName: 'Elyse L',
-  blogSlug: 'what-is-brow-tinting-and-shaping',
   cardTitle: 'Eyebrow Tinting & Shaping',
   slug: 'brow-tint-and-shape',
   shortDescription:
@@ -577,9 +571,8 @@ export const browTintWaxShapeData: ServiceData = {
 export const powderBrowsServiceData: ServiceData = {
   category: 'Permanent Makeup',
   cardDescription:
-    "A soft, pixelated brow…or more defined and fuller result…I've got what you're after! With results lasting for 2-3 years.",
+    "A soft, pixelated brow or a more defined, fuller result: I've got what you're after! Results last 2-3 years.",
   testimonialName: 'Y. Tobar',
-  blogSlug: 'what-are-powder-brows',
   slug: 'powder-brows',
   avoidHeading: 'Who Should Avoid Powder Brows',
   avoidService: 'powder brows',
@@ -602,12 +595,12 @@ export const powderBrowsServiceData: ServiceData = {
     '/services/permanent-makeup/permanent-makeup-powder-brows-before-after-01.jpg',
   about: (
     <>
-      Powder brow using a tattoo machine that is specifically designed for the
-      delicate features of the face. We build colour with airy layers of
-      pixelated pigment, blended into an even and filled-in finish. Similar to
-      the look of a brow powder or pomade. It suits most all skin types,
-      including the most oily skin. Every appointment starts with a consultation
-      on shape and colour before I begin.
+      For powder brows I use a tattoo machine that is specifically designed for
+      the delicate features of the face. I build colour with airy layers of
+      pixelated pigment, blended into an even, filled-in finish, similar to the
+      look of a brow powder or pomade. It suits most skin types, including oily
+      skin. Every appointment starts with a consultation on shape and colour
+      before I begin.
     </>
   ),
   bookingLabel: 'Book Your Appointment',
@@ -672,7 +665,6 @@ export const salineRemovalServiceData: ServiceData = {
   cardDescription:
     'A gentler, saline-based alternative to laser removal for PMU.\n\nI also offer Emergency PMU Removal (for permanent makeup that you want removed asap, that was done less than 72 hours ago) 98-99% success rate of full removal if done within 24 hours.',
   testimonialName: 'Nicola G',
-  blogSlug: 'what-is-saline-tattoo-removal',
   cardTitle: 'Saline Tattoo & PMU Removal',
   slug: 'saline-tattoo-removal',
   avoidHeading: 'Who Should Avoid Saline Tattoo Removal',
@@ -702,7 +694,7 @@ export const salineRemovalServiceData: ServiceData = {
       difference before you book either.
     </>
   ),
-  bookingLabel: 'Book Appointment',
+  bookingLabel: 'Book Your Appointment',
   benefits: (
     <div className="mx-auto max-w-2xl px-6">
       <ul className="list-disc space-y-2 pl-6">
@@ -805,9 +797,8 @@ export const salineRemovalServiceData: ServiceData = {
 export const permanentEyelinerServiceData: ServiceData = {
   category: 'Permanent Makeup',
   cardDescription:
-    'Subtle lash line enhancement tattooed eyeliner. Make those eyes pop!',
+    'Subtle eyeliner tattooed along your lash line. Make those eyes pop!',
   testimonialName: 'Jenny K',
-  blogSlug: 'what-is-permanent-eyeliner',
   slug: 'permanent-eyeliner',
   avoidHeading: 'Who Should Avoid Permanent Eyeliner',
   avoidService: 'permanent eyeliner',
@@ -829,18 +820,17 @@ export const permanentEyelinerServiceData: ServiceData = {
   serviceOptionsHeading: 'Choose Your Eyeliner',
   about: (
     <>
-      Permanent eyeliner is a delicate lash line tattooed liner. Liner stays put
-      through swimming, workouts, and every day in between. By tattooing a thin
-      line in where the lashes are growing, creates a soft and subtle liner for
-      everyday wear.
+      Permanent eyeliner is a delicate liner tattooed along your lash line. I
+      place a thin line right where the lashes grow, for a soft, subtle look
+      that stays put through swimming, workouts, and every day in between.
     </>
   ),
-  bookingLabel: 'Book Appointment',
+  bookingLabel: 'Book Your Appointment',
   serviceOptions: [
     {
       name: 'Upper Lash Line Enhancement',
       price: '$199',
-      description: <>Subtle tattooed along the upper lash line</>,
+      description: <>A subtle line tattooed along the upper lash line.</>,
     },
     {
       name: 'Lower Eyeliner',
@@ -892,7 +882,6 @@ export const toothGemsServiceData: ServiceData = {
   cardDescription:
     'Genuine Swarovski crystal tooth gems, professionally applied. Lasting 6-24 months with proper care.',
   testimonialName: 'Cheryl T',
-  blogSlug: 'what-are-tooth-gems',
   slug: 'tooth-gems',
   shortDescription:
     'Swarovski tooth gems: genuine crystal, professionally applied, starting at $40.',
@@ -916,11 +905,11 @@ export const toothGemsServiceData: ServiceData = {
       A tooth gem is a small piece of genuine Swarovski crystal bonded straight
       onto your tooth&apos;s surface with a dental-grade adhesive. It&apos;s
       fully reversible and doesn&apos;t require any drilling. Choose a classic
-      round crystal (in many various colours and sizes), Iridescent or
-      Opal…placed wherever you&apos;d like a bit of sparkle to your smile.
+      round crystal (in lots of colours and sizes), iridescent or opal, placed
+      wherever you&apos;d like a bit of sparkle to your smile.
     </>
   ),
-  bookingLabel: 'Book Appointment',
+  bookingLabel: 'Book Your Appointment',
   benefits: (
     <div className="mx-auto max-w-2xl px-6">
       <ul className="list-disc space-y-2 pl-6">
@@ -1010,7 +999,6 @@ export const teethWhiteningServiceData: ServiceData = {
   cardDescription:
     'Professional in-studio teeth whitening, plus hybrid options for those slightly sensitive.',
   testimonialName: 'Tina H',
-  blogSlug: 'what-is-professional-teeth-whitening',
   slug: 'teeth-whitening',
   avoidHeading: 'Who Should Avoid Professional Teeth Whitening',
   avoidService: 'professional teeth whitening',
@@ -1043,7 +1031,7 @@ export const teethWhiteningServiceData: ServiceData = {
       also offer a 24k gold whitening option built for the most sensitive teeth.
     </>
   ),
-  bookingLabel: 'Book Appointment',
+  bookingLabel: 'Book Your Appointment',
   avoidIntro: (
     <p>
       Please don&apos;t book professional teeth whitening if any of these apply
@@ -1121,7 +1109,6 @@ export const sensitiveTeethWhiteningServiceData: ServiceData = {
   cardDescription:
     'A gentler whitening option built for clients with the most sensitive teeth.',
   testimonialName: 'Shanise S',
-  blogSlug: 'what-is-24k-gold-teeth-whitening',
   cardTitle: '24K Gold Whitening',
   slug: 'sensitive-teeth-whitening',
   avoidHeading: 'Who Should Avoid 24K Gold Teeth Whitening',
@@ -1153,7 +1140,7 @@ export const sensitiveTeethWhiteningServiceData: ServiceData = {
       most sensitive of teeth.
     </>
   ),
-  bookingLabel: 'Book Appointment',
+  bookingLabel: 'Book Your Appointment',
   benefits: (
     <div className="mx-auto max-w-2xl px-6">
       <ul className="list-disc space-y-2 pl-6">
@@ -1195,7 +1182,6 @@ export const rfSkinTighteningData: ServiceData = {
   cardDescription:
     'Non-invasive radiofrequency skin tightening for the face, neck, and jowls — a single session or a 3-session package, depending on your goals.',
   testimonialName: 'Carly M',
-  blogSlug: 'what-is-rf-skin-tightening',
   slug: 'skin-tightening',
   avoidHeading: 'Who Should Avoid RF Skin Tightening',
   avoidService: 'RF skin tightening',
@@ -1221,7 +1207,7 @@ export const rfSkinTighteningData: ServiceData = {
       any downtime.
     </>
   ),
-  bookingLabel: 'Book Appointment',
+  bookingLabel: 'Book Your Appointment',
   benefits: (
     <div className="mx-auto max-w-2xl px-6">
       <ul className="list-disc space-y-2 pl-6">
