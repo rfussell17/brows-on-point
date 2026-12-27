@@ -37,11 +37,9 @@ export default function PowderBrowsHealingPage() {
       ]}
     >
       <p>
-        Healing is the part of powder brows that surprises people the most, so I
-        always talk you through it before you leave my chair. Your brows will
-        look very different at day 3, day 14 and week 6, and almost all of it is
-        absolutely normal. Here’s what to expect, week by week, so you don’t
-        panic at the mirror.
+        Your brows will look very different at day 3, day 14 and week 6, and
+        almost all of it is absolutely normal. Here’s what to expect, week by
+        week, so you don’t panic at the mirror.
       </p>
 
       <PhotoPair
@@ -61,7 +59,7 @@ export default function PowderBrowsHealingPage() {
       <Timeline
         steps={[
           {
-            when: 'Days 1–7',
+            when: 'Days 1 to 7',
             title: 'Dark and bold',
             body: (
               <>
@@ -84,17 +82,17 @@ export default function PowderBrowsHealingPage() {
             body: 'As the skin heals, it flakes, and the brows can look patchy. Let the flakes come away on their own, because picking can pull pigment out with them. Keep makeup off your brows for the full 2 weeks.',
           },
           {
-            when: 'Weeks 3–6',
+            when: 'Weeks 3 to 6',
             title: 'Lighter than you expected',
             body: 'Once the flakes are gone, the colour often looks much lighter, sometimes almost gone in places. Then it gradually comes back up as the skin settles.',
           },
           {
-            when: 'Weeks 6–8',
+            when: 'Weeks 6 to 8',
             title: 'Your touch-up',
             body: 'We go over everything again, refining the shape and building the colour back up.',
           },
           {
-            when: '3–4 weeks later',
+            when: '3 to 4 weeks later',
             title: 'Your final result',
             body: 'The touch-up heals the same way, usually more quickly, and your brows settle into their final look.',
           },
@@ -105,9 +103,9 @@ export default function PowderBrowsHealingPage() {
       <p>
         Yes! Fading and lightening of 25 to 50% after your first session is
         absolutely normal. Skin holds pigment differently in different spots,
-        and some of it comes away as you heal. That’s exactly why every powder
-        brow appointment includes a 6 to 8 week touch-up. If your brows look
-        lighter than you hoped at week 4, hang in there.
+        and some of it comes away as you heal. That’s exactly why we plan a
+        touch-up at 6 to 8 weeks. It’s a separate appointment, and it’s $125. If
+        your brows look lighter than you hoped at week 4, hang in there.
       </p>
 
       <h2 id="aftercare">What else helps powder brows heal well?</h2>
@@ -148,8 +146,8 @@ export default function PowderBrowsHealingPage() {
       </p>
 
       <p>
-        Hygiene in the studio matters too. Interior Health advises checking that
-        equipment is sterilized and that the studio has been inspected (
+        Hygiene matters too. Interior Health advises checking that equipment is
+        sterilized and that the studio has been inspected (
         <a
           href="https://infotel.ca/newsitem/caution-advised-when-getting-cosmetic-tattoos-interior-health/it36990"
           {...ext}
@@ -161,10 +159,9 @@ export default function PowderBrowsHealingPage() {
 
       <h2 id="book">Thinking about powder brows?</h2>
       <p>
-        My brow and permanent makeup studio is in West Kelowna, and I see
-        clients from Kelowna, Peachland and Lake Country too. For pricing and
-        the touch-up, see{' '}
-        <Link href="/powder-brows">powder brows in West Kelowna</Link>.
+        My studio is in West Kelowna, just across the bridge from Kelowna, and I
+        see clients from Peachland and Lake Country too. For pricing and the
+        touch-up, see <Link href="/powder-brows">powder brows in Kelowna</Link>.
       </p>
     </BlogPostLayout>
   )

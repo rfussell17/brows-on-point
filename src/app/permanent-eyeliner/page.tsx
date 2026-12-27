@@ -6,7 +6,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'Permanent Eyeliner in Kelowna & West Kelowna',
   description:
-    'Permanent eyeliner in Kelowna at Brows on Point: a subtle tattooed upper lash line for $199, or lower liner on its own for $120. Book online today.',
+    'Permanent eyeliner in Kelowna at Brows on Point: a subtle tattooed upper lash line for $199, lower for $120, or both for $320. Book online today.',
   alternates: { canonical: '/permanent-eyeliner' },
   openGraph: ogMeta(
     '/og/permanent-eyeliner-og_brows-on-point.jpg',

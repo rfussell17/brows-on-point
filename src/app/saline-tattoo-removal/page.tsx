@@ -6,7 +6,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'Saline PMU Removal in Kelowna & West Kelowna',
   description:
-    'Saline tattoo and eyebrow PMU removal in Kelowna at Brows on Point, a gentle alternative to laser removal. Sessions from $150. Book your consult today.',
+    'Saline tattoo and eyebrow PMU removal in Kelowna at Brows on Point, a laser-free, saline-based option. Sessions from $150. Book your consult today.',
   alternates: { canonical: '/saline-tattoo-removal' },
   openGraph: ogMeta(
     '/og/saline-tattoo-and-pmu-removal-og_brows-on-point.jpg',

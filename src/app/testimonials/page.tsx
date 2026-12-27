@@ -39,9 +39,8 @@ export default function TestimonialsPage() {
             <div className="mx-auto max-w-2xl text-center">
               <h1 className="text-display text-light">Testimonials</h1>
               <p className="mt-8 text-lead text-gray-100">
-                I&apos;ve had the privilege of taking care of hundreds of
-                clients in the Okanagan since 2016. Here is what some of them
-                have said.
+                I&apos;ve had the privilege of taking care of clients in the
+                Okanagan since 2016. Here is what some of them have said.
               </p>
             </div>
           </Container>

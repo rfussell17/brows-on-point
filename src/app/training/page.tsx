@@ -15,7 +15,7 @@ import {
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Lash Lift & Teeth Whitening Training',
+  title: 'Lash Lift & Teeth Whitening Training in Kelowna',
   description:
     'Train with Brows on Point in West Kelowna. Hands-on lash lift and teeth whitening training courses for aspiring beauty professionals.',
   alternates: { canonical: '/training' },
@@ -58,8 +58,8 @@ export default function TrainingPage() {
               Lash Lift & Teeth Whitening Training
             </h1>
             <p className="mt-6 text-lead text-gray-100">
-              Brows on Point offers hands-on training in two techniques: lash
-              lift, and teeth whitening.
+              I offer hands-on training in two techniques: lash lifts and teeth
+              whitening.
             </p>
           </div>
         </Container>

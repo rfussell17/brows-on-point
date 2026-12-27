@@ -34,14 +34,18 @@ export default function LashLiftVsLashExtensionsPage() {
           title: 'How Long Does a Lash Lift Last?',
           href: '/blog/how-long-does-a-lash-lift-last',
         },
+        {
+          title: 'Keratin vs BOMB vs Korean Lash Lift',
+          href: '/blog/keratin-lash-lift',
+        },
       ]}
     >
       <p>
         Lash lifts and lash extensions promise the same thing: lashes that look
         great without mascara. They get there in very different ways, with very
-        different upkeep. I only do lifts in my studio, and I’ll be upfront
-        about why, but extensions are the right call for some people. Here’s how
-        to choose.
+        different upkeep. Lash lifts are my specialty and I don’t offer
+        extensions, so I’ll be upfront: extensions are still the right call for
+        some people. Here’s how to choose.
       </p>
 
       <h2 id="difference">
@@ -77,18 +81,14 @@ export default function LashLiftVsLashExtensionsPage() {
           [
             'Daily routine',
             'Back to normal after 48 hours',
-            'Most people change how they wash, sleep and remove makeup',
+            'Gentle washing and regular fills',
           ],
           [
             'Main risks',
             'Allergic reaction, overprocessing if repeated too often',
             'Adhesive reactions, eye irritation, lash loss from weight',
           ],
-          [
-            'At Brows on Point',
-            'Keratin $80, BOMB $75, Korean $85',
-            'Not offered',
-          ],
+          ['At Brows on Point', 'From $75, tint included', 'Not offered'],
         ]}
       />
 
@@ -144,14 +144,14 @@ export default function LashLiftVsLashExtensionsPage() {
         </a>
         ). For lash lifts, Cleveland Clinic lists allergic reactions and
         overprocessing from too-frequent treatments as the main risks, and
-        recommends a trained professional rather than a DIY kit (
+        recommends against doing one yourself at home (
         <a
           href="https://health.clevelandclinic.org/are-lash-lifts-safe"
           {...ext}
         >
           Cleveland Clinic
         </a>
-        ). That’s why I leave at least 4 weeks between lifts.
+        ). I leave at least 4 weeks between lifts for that reason.
       </p>
 
       <h3>Before any lash appointment</h3>
@@ -166,9 +166,11 @@ export default function LashLiftVsLashExtensionsPage() {
 
       <h2 id="cost">Which costs less over time?</h2>
       <p>
-        A lash lift is a single appointment every 6 to 12 weeks, starting at $75
-        in my studio for the BOMB lift. Extensions usually mean a full set plus
-        fills every few weeks, so the yearly cost tends to be higher.
+        A lash lift is one appointment every 6 to 12 weeks. In my studio the
+        BOMB lift is $75, Keratin is $80 and Korean is $85, always with the tint
+        included. With extensions you pay for a full set and then for fills
+        every few weeks. When you compare quotes, add up a few months of fills,
+        not just the first set.
       </p>
 
       <h2 id="who-suits">Who is a lash lift best for?</h2>
@@ -188,13 +190,10 @@ export default function LashLiftVsLashExtensionsPage() {
 
       <h2 id="book">Want to try a lift?</h2>
       <p>
-        My lash and brow studio is in West Kelowna, and I see clients from
-        Kelowna, Peachland and Lake Country too. To compare the three lift
-        options, see{' '}
-        <Link href="/lash-lift-and-tint">
-          lash lift and tint in West Kelowna
-        </Link>
-        .
+        My studio is in West Kelowna, just across the bridge from Kelowna, and I
+        see clients from Peachland and Lake Country too. To compare the three
+        lift options, see{' '}
+        <Link href="/lash-lift-and-tint">lash lift and tint in Kelowna</Link>.
       </p>
     </BlogPostLayout>
   )

@@ -13,7 +13,7 @@ import {
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Gallery',
+  title: 'Before & After Gallery in Kelowna',
   description:
     'Before and after photos of lash lifts, brows, permanent makeup, teeth whitening and tooth gems at Brows on Point in West Kelowna.',
   alternates: { canonical: '/gallery' },

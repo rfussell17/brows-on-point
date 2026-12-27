@@ -14,9 +14,9 @@ import {
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Blog',
+  title: 'Lash, Brow & Permanent Makeup Blog',
   description:
-    'Lash, brow, and skin care tips from Brows on Point in West Kelowna — aftercare advice, treatment comparisons, and answers to what clients ask most.',
+    'Straight answers from Jamie on lash lifts, microblading, powder brows, permanent eyeliner and teeth whitening: how long they last, aftercare and comparisons.',
   alternates: { canonical: '/blog' },
   openGraph: ogMeta('/og/blog-og_brows-on-point.jpg', 'Blog', '/blog'),
 }
@@ -40,8 +40,9 @@ export default function BlogPage() {
           <div className="mx-auto max-w-2xl text-center">
             <h1 className="text-display text-light">Blog</h1>
             <p className="mt-8 text-lead text-gray-100">
-              Aftercare tips, treatment comparisons, and answers to what clients
-              ask most, from the studio at Brows on Point.
+              How long things last, what healing looks like, and how to choose.
+              Straight answers from my studio, so you know what to expect before
+              you book.
             </p>
           </div>
         </Container>
@@ -53,7 +54,7 @@ export default function BlogPage() {
             <BlogFilter posts={posts} categories={categories} />
           ) : (
             <p className="text-center text-body text-light/70">
-              No posts yet — check back soon.
+              No posts yet. Check back soon.
             </p>
           )}
         </Container>

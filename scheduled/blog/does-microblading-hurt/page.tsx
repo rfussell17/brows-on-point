@@ -2,6 +2,7 @@
 // (docs/BLOG-VOICE.md). Facts from the Facts Master and the live service pages.
 import { Photo, Timeline } from '@/components/blog/article'
 import { BlogPostLayout } from '@/components/blog/blog-post-layout'
+import { PostLink } from '@/components/blog/post-link'
 import { Link } from '@/components/link'
 import { createPostMetadata } from '@/lib/blog-metadata'
 import { blogPosts } from '@/lib/blog-posts'
@@ -25,7 +26,7 @@ export default function DoesMicrobladingHurtPage() {
           'Topical numbing is applied before strokes begin',
           'Most people feel pressure and scratching',
           'Caffeine and alcohol can increase sensitivity',
-          'Tenderness afterwards usually settles quickly',
+          'Tenderness for about a day afterwards is common',
         ],
       }}
       relatedPosts={[
@@ -38,14 +39,17 @@ export default function DoesMicrobladingHurtPage() {
           title: 'How Long Does Microblading Last?',
           href: '/blog/how-long-does-microblading-last',
         },
+        {
+          title: 'Microblading Aftercare, Day by Day',
+          href: '/blog/microblading-aftercare',
+        },
       ]}
     >
       <p>
-        It’s one of the first questions I get about microblading, and it makes
-        total sense: it is a cosmetic tattoo. Here’s the honest answer: most of
-        my clients find it far more comfortable than they expected. Let me walk
-        you through what it actually feels like, and how to make it easier on
-        yourself.
+        It makes total sense to ask: microblading is a cosmetic tattoo. Here’s
+        the honest answer: you’ll feel something, but numbing takes the edge
+        off, and most people describe pressure rather than sharp pain. Let me
+        walk you through each step, and how to make it easier on yourself.
       </p>
 
       <h2 id="does-it-hurt">Does microblading hurt?</h2>
@@ -59,10 +63,16 @@ export default function DoesMicrobladingHurtPage() {
         >
           Shishak and Kuthial, 2025
         </a>
-        ). With numbing in place, most people describe the feeling as pressure
-        and a light scratching, “cat scratch” sensation rather than sharp pain.
-        Everyone’s sensitivity is different, so tell me how you’re doing and
-        we’ll go at your pace.
+        ). With numbing in place, Healthline reports that most people feel only
+        minor pressure or discomfort (
+        <a
+          href="https://www.healthline.com/health/does-microblading-hurt"
+          {...ext}
+        >
+          Healthline
+        </a>
+        ). I reapply the numbing as we go. Everyone’s pain threshold is
+        different, so tell me how you’re doing and we’ll go at your pace.
       </p>
       <p>
         It isn’t the same as getting a regular tattoo, either. I use a hand tool
@@ -86,7 +96,7 @@ export default function DoesMicrobladingHurtPage() {
           {
             when: 'Step 3',
             title: 'Hair strokes',
-            body: 'Pressure and a scratching feeling. The tails or the very front of the brow can feel a bit more sensitive.',
+            body: 'Pressure and a light scratching feeling. You may hear the strokes too, a faint scratching sound close to your ears. That part is absolutely normal.',
           },
           {
             when: 'Step 4',
@@ -141,10 +151,20 @@ export default function DoesMicrobladingHurtPage() {
 
       <h2 id="after">How do brows feel afterwards?</h2>
       <p>
-        Some redness and tenderness right after the appointment is common, and
-        usually settles within a day or two. As your brows heal over the next
-        week or so, they may feel tight or itchy. That’s absolutely normal. Just
-        don’t pick or scratch, and follow the aftercare I give you.
+        Some redness is common, and the area can feel tender for about a day (
+        <a
+          href="https://www.healthline.com/health/does-microblading-hurt"
+          {...ext}
+        >
+          Healthline
+        </a>
+        ). As your brows heal over the next week or so, they may feel tight or
+        itchy. That’s absolutely normal. Just don’t pick or scratch, and follow
+        the{' '}
+        <PostLink slug="microblading-aftercare">
+          microblading aftercare
+        </PostLink>{' '}
+        I give you.
       </p>
 
       <h2 id="safety">What should I check before booking?</h2>
@@ -163,10 +183,10 @@ export default function DoesMicrobladingHurtPage() {
 
       <h2 id="book">Ready when you are</h2>
       <p>
-        My brow and permanent makeup studio is in West Kelowna, and I see
-        clients from Kelowna, Peachland and Lake Country too. For pricing and
-        how appointments work, see{' '}
-        <Link href="/microblading">microblading in West Kelowna</Link>.
+        My studio is in West Kelowna, just across the bridge from Kelowna, and I
+        see clients from Peachland and Lake Country too. For pricing and how
+        appointments work, see{' '}
+        <Link href="/microblading">microblading in Kelowna</Link>.
       </p>
     </BlogPostLayout>
   )

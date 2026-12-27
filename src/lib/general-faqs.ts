@@ -6,9 +6,9 @@ export const generalFAQs = [
       'Lash lifts and tint, brow tinting and shaping, permanent makeup, teeth whitening, tooth gems, and RF skin tightening — all from one studio in West Kelowna. Each treatment is customized to you.',
   },
   {
-    question: 'Is permanent makeup safe at Brows on Point?',
+    question: 'How do you keep permanent makeup hygienic?',
     answer:
-      'Yes. Every procedure follows strict public health guidelines, with single-use sterile needles, applicators, supplies and thorough sanitation between every client.',
+      'Every procedure follows public health guidelines, with single-use sterile needles, applicators, supplies and thorough sanitation between every client. Any tattooed treatment carries some risk, so I go over your health history and answer your questions before we start.',
   },
   {
     question: 'What is the minimum age for services at Brows on Point?',
@@ -18,7 +18,7 @@ export const generalFAQs = [
   {
     question: 'Do permanent makeup services hurt?',
     answer:
-      'It depends on the treatment, and your pain threshold. Needle-based services like permanent makeup use a topical anesthetic for comfort. The numbing is also applied multiple times throughout the treatment, so you are comfortable throughout.',
+      'It depends on the treatment, and your pain threshold. Needle-based services like permanent makeup use a topical anesthetic for comfort. The numbing is also applied multiple times throughout the treatment to help keep you comfortable.',
   },
   {
     question: 'Does Brows on Point provide aftercare instructions?',

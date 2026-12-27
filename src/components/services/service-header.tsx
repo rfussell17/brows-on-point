@@ -47,7 +47,7 @@ export default function ServiceHome({
   bookingUrl = ACUITY_URL,
   learnMoreUrl = '/services',
   learnMoreLabel = 'All Services',
-  bookingLabel = 'Book your Appointment',
+  bookingLabel = 'Book Your Appointment',
 }: ServiceHomeProps) {
   const values: Record<(typeof stats)[number]['key'], string | ReactNode> = {
     duration,

@@ -32,12 +32,12 @@ export default function LashLiftHome({
               </p>
 
               <p className="mt-6 text-body text-gray-100">
-                Did you know? Brows on Point is essentially the &ldquo;OG&rdquo;
-                for lash lifts in the Okanagan area!
+                Did you know? I&apos;ve been working on lashes in the Okanagan
+                since 2016!
               </p>
 
               <p className="mt-6 text-body text-gray-100">
-                I offer 3 options: my exclusive BOMB Lift for a dramatic effect,
+                I offer 3 options: my signature BOMB Lift for a dramatic effect,
                 the Keratin Lift for a natural look, or the Korean Lash Lift for
                 a softer, more relaxed curl. All 3 provide long-lasting results.
                 Post-care products are available for purchase, to nourish and
@@ -48,7 +48,7 @@ export default function LashLiftHome({
                   href={ACUITY_URL}
                   className="inline-flex rounded-md bg-accent px-3.5 py-2.5 text-body font-semibold text-accent-ink shadow-sm hover:bg-accent-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light"
                 >
-                  Book your Appointment
+                  Book Your Appointment
                 </Link>
 
                 <Link
