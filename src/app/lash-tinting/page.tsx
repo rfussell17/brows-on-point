@@ -4,7 +4,7 @@ import { ogMeta } from '@/lib/site'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Lash & Brow Tinting in West Kelowna & Kelowna',
+  title: 'Lash & Brow Tinting in Kelowna & West Kelowna',
   description:
     'Lash tinting in Kelowna from $25 at Brows on Point in West Kelowna. Darker lashes without daily mascara fuss. Book your tint online today.',
   alternates: { canonical: '/lash-tinting' },

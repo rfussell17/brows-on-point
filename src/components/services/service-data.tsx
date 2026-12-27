@@ -3,7 +3,7 @@ import type { ComponentType, ReactNode } from 'react'
 export interface ServiceData {
   thumbnail?: string
   title: string
-  /** Page H1 when it should differ from title (location-first, from the Keyword Owner Map). */
+  /** Page H1 when it should differ from title (Kelowna first: people search it about 14x more than West Kelowna, see CONTENT-AUDIT.md section 3). */
   h1?: string
   description: string
   galleryImages?: string[]
@@ -138,7 +138,7 @@ export const lashServiceData: ServiceData = {
   shortDescription:
     'Three lash lift options — Keratin, BOMB, and Korean Lash Lift and Tint — for lifted, darker lashes with no extensions.',
   title: 'Lash Lift and Tint',
-  h1: 'Lash Lift and Tint in West Kelowna',
+  h1: 'Lash Lift and Tint in Kelowna & West Kelowna',
   description:
     'A lash lift and tint lifts and darkens your natural lashes from root to tip, for a wide-awake look with no extensions and no daily curling. At Brows on Point, you can choose from three techniques: Keratin, BOMB, and Korean, depending on the curl and finish you want.',
   galleryImages: [
@@ -345,7 +345,7 @@ export const lashAndBrowTintingServiceData: ServiceData = {
   avoidService: 'lash tinting',
   shortDescription: 'Eyelash tinting: darker lashes without daily mascara.',
   title: 'Lash Tinting',
-  h1: 'Lash and Brow Tinting in West Kelowna',
+  h1: 'Lash and Brow Tinting in Kelowna & West Kelowna',
   description:
     'An eyelash tint uses a semi-permanent dye to darken your natural lashes, so they show up without mascara. At Brows on Point, you can book an eyelash tint on its own, or pair it with a brow tint in the same appointment.',
   galleryImages: [],
@@ -425,7 +425,7 @@ export const microbladingServiceData: ServiceData = {
   shortDescription:
     'Microblading: natural-looking hair-stroke brows for sparse or over-tweezed eyebrows.',
   title: 'Microblading',
-  h1: 'Microblading in West Kelowna',
+  h1: 'Microblading in Kelowna & West Kelowna',
   description:
     'Microblading is a semi-permanent tattoo technique that draws individual, hair-like strokes into your brows, filling in sparse patches or reshaping a brow that over-tweezing left behind. Every microblading appointment starts with a full brow mapping session, so the shape is agreed before any pigment goes in.',
   galleryImages: [
@@ -523,7 +523,7 @@ export const browTintWaxShapeData: ServiceData = {
   shortDescription:
     'Eyebrow tint and shape: tinting and shaping together in one appointment.',
   title: 'Brow Tinting & Shaping',
-  h1: 'Eyebrow Tinting and Shaping in West Kelowna',
+  h1: 'Eyebrow Tinting and Shaping in Kelowna & West Kelowna',
   description:
     'An eyebrow tint darkens and defines your natural brow hair with a semi-permanent dye, and shaping with a fine blade cleans up the line at the same time, so your brows look fuller and more defined in one $25 appointment.',
   price: '$25',
@@ -586,7 +586,7 @@ export const powderBrowsServiceData: ServiceData = {
   shortDescription:
     'Powder brows: a soft, filled-in brow that holds its shape day to day.',
   title: 'Powder Brows',
-  h1: 'Powder Brows in West Kelowna',
+  h1: 'Powder Brows in Kelowna & West Kelowna',
   description:
     'Powder brows use a shading technique to build up soft, filled-in colour across your whole brow, like brow makeup that never comes off. At Brows on Point, powder eyebrows are a good fit if you already fill your brows in daily and want that look without the routine.',
   galleryImages: [
@@ -680,7 +680,7 @@ export const salineRemovalServiceData: ServiceData = {
   shortDescription:
     'Saline tattoo and PMU removal: a gentler alternative to laser removal.',
   title: 'Saline Tattoo & PMU Removal',
-  h1: 'Saline Tattoo and PMU Removal in West Kelowna',
+  h1: 'Saline Tattoo and PMU Removal in Kelowna & West Kelowna',
   description:
     "Saline removal draws unwanted permanent makeup or a small tattoo out of the skin using a saline solution, rather than breaking it down with a laser. Brows on Point offers saline eyebrow tattoo and microblading removal. I don't offer laser removal, but I'm happy to explain how saline compares if you're deciding between the two.",
   galleryImages: [
@@ -814,7 +814,7 @@ export const permanentEyelinerServiceData: ServiceData = {
   shortDescription:
     'Permanent eyeliner: upper lash line enhancement or lower eyeliner.',
   title: 'Permanent Eyeliner',
-  h1: 'Permanent Eyeliner in West Kelowna',
+  h1: 'Permanent Eyeliner in Kelowna & West Kelowna',
   description:
     'Brows on Point offers a subtle upper lash line enhancement or a lower eyeliner tattoo.',
   galleryImages: [
@@ -892,7 +892,7 @@ export const toothGemsServiceData: ServiceData = {
   shortDescription:
     'Swarovski tooth gems: genuine crystal, professionally applied, starting at $40.',
   title: 'Swarovski Tooth Gems',
-  h1: 'Swarovski Tooth Gems in West Kelowna',
+  h1: 'Swarovski Tooth Gems in Kelowna & West Kelowna',
   description:
     'Tooth gems are a genuine Swarovski crystal applied directly to your tooth with dental-grade adhesive: no drilling, no damage to your enamel. At Brows on Point, a single tooth gem starts at $40, with options to add more or choose a shape like a butterfly tooth gem.',
   galleryImages: [
@@ -1012,7 +1012,7 @@ export const teethWhiteningServiceData: ServiceData = {
   shortDescription:
     'Professional teeth whitening: Basic and Ultra sessions, plus a 24k gold option.',
   title: 'Teeth Whitening',
-  h1: 'Teeth Whitening in West Kelowna',
+  h1: 'Teeth Whitening in Kelowna & West Kelowna',
   description:
     'Brows on Point offers professional, in-office teeth whitening with a Basic and an Ultra session length, plus a 24k gold option for sensitive teeth.',
   galleryImages: [
@@ -1124,7 +1124,7 @@ export const sensitiveTeethWhiteningServiceData: ServiceData = {
   shortDescription:
     '24k gold teeth whitening, built for clients with sensitive teeth.',
   title: '24K Gold Whitening for Sensitive Teeth',
-  h1: '24K Gold Teeth Whitening in West Kelowna',
+  h1: '24K Gold Teeth Whitening in Kelowna & West Kelowna',
   description:
     "If regular whitening leaves your teeth feeling sensitive, Brows on Point's 24k gold whitening option is designed with sensitive teeth in mind: the same in-office professional whitening, in a gentler formula.",
   galleryImages: [
@@ -1198,7 +1198,7 @@ export const rfSkinTighteningData: ServiceData = {
     'RF skin tightening: a non-invasive treatment for face, neck, and body using a 40k ultrasonic machine.',
   cardTitle: 'Skin Tightening',
   title: 'Skin Tightening Treatment',
-  h1: 'RF Skin Tightening in West Kelowna',
+  h1: 'RF Skin Tightening in Kelowna & West Kelowna',
   description:
     'RF skin tightening uses radiofrequency energy to gently heat the deeper layers of skin, encouraging your body to produce more collagen so skin looks firmer over time. At Brows on Point in West Kelowna, treatment is done with a 40k ultrasonic RF machine that combines skin tightening with ultrasonic exfoliation in one session.',
   galleryImages: [

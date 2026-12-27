@@ -4,7 +4,7 @@ import { ogMeta } from '@/lib/site'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: '24K Gold Teeth Whitening in West Kelowna',
+  title: '24K Gold Teeth Whitening in Kelowna',
   description:
     '24k gold teeth whitening at Brows on Point in West Kelowna: an in-studio cosmetic whitening session, serving Kelowna and the Westside. Book online.',
   alternates: { canonical: '/sensitive-teeth-whitening' },
