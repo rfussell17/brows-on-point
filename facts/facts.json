@@ -22,7 +22,7 @@
     {
       "values": ["25-50", "25", "50"],
       "meaning": "Powder brow fading after the first session",
-      "fact": "F045"
+      "fact": "F055"
     }
   ],
   "services": {
@@ -79,9 +79,9 @@
       "lasts": ["1-2 years"],
       "prices": [
         {
-          "label": "Microblading (first visit, touch-up, first-year total, colour boost)",
+          "label": "Microblading (first visit, touch-up, first-year total, colour boosts)",
           "match": "microblading",
-          "amounts": [275, 100, 375, 170],
+          "amounts": [275, 100, 375, 170, 225],
           "fact": "F022"
         }
       ]
@@ -91,9 +91,9 @@
       "lasts": ["2-3 years"],
       "prices": [
         {
-          "label": "Powder brows (first visit, touch-up, first-year total)",
+          "label": "Powder brows (first visit, touch-up, first-year total, colour boost)",
           "match": "powder (eye)?brows?",
-          "amounts": [300, 125, 425],
+          "amounts": [300, 125, 425, 225],
           "fact": "F024"
         }
       ]
@@ -103,9 +103,9 @@
       "lasts": ["2-3 years"],
       "prices": [
         {
-          "label": "Upper lash line (first visit, touch-up)",
+          "label": "Upper lash line (first visit, touch-up, yearly refresher)",
           "match": "upper",
-          "amounts": [199, 135],
+          "amounts": [199, 135, 150],
           "fact": "F026"
         },
         {
