@@ -11,10 +11,14 @@
  * The scheduled folder is kept and marked with PUBLISHED so nothing is ever
  * deleted and a post can't publish twice.
  *
+ * Every due post is checked against facts/ first. A post with a wrong or risky
+ * claim is held back, and the run is marked as failed so someone looks at it.
+ *
  * Run: node scripts/publish-scheduled.mjs [--dry-run]
  */
 import fs from 'node:fs'
 import path from 'node:path'
+import { checkPost, report } from './check-claims.mjs'
 
 const root = process.cwd()
 const scheduledDir = path.join(root, 'scheduled/blog')
@@ -42,6 +46,7 @@ function entryFor(slug, meta) {
 if (!fs.existsSync(scheduledDir)) process.exit(0)
 let registrySrc = fs.readFileSync(registry, 'utf8')
 const published = []
+const blocked = []
 
 for (const slug of fs.readdirSync(scheduledDir).sort()) {
   const dir = path.join(scheduledDir, slug)
@@ -65,6 +70,12 @@ for (const slug of fs.readdirSync(scheduledDir).sort()) {
     console.warn(`skip ${slug}: already exists on the site`)
     continue
   }
+  const problems = checkPost(slug)
+  if (problems.length) {
+    report(problems)
+    blocked.push(slug)
+    continue
+  }
   published.push(slug)
   if (dryRun) continue
   fs.mkdirSync(target, { recursive: true })
@@ -80,3 +91,11 @@ console.log(
     ? `${dryRun ? 'Would publish' : 'Published'}: ${published.join(', ')}`
     : 'Nothing due.',
 )
+if (blocked.length) {
+  console.error(`Held back, claims to fix: ${blocked.join(', ')}`)
+  if (process.env.GITHUB_OUTPUT)
+    fs.appendFileSync(
+      process.env.GITHUB_OUTPUT,
+      `blocked=${blocked.join(',')}\n`,
+    )
+}

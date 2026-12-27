@@ -189,6 +189,8 @@ export function extractUnits(source, file) {
     }
     const s = stringOf(node)
     if (s !== null) {
+      // A bare '$80' in a table is checked with its headings in addTable.
+      if (/^\$\d+$/.test(s) && ts.isArrayLiteralExpression(node.parent)) return
       if (!NOT_COPY.test(s) && /[\s$\d]/.test(s)) add(s, node, ctx)
       return
     }
@@ -251,7 +253,9 @@ export function checkText(text, context = []) {
       )
       for (const m of text.matchAll(re)) {
         const amount = Number(m.groups.amount)
-        const between = m[0].slice(1).toLowerCase()
+        // Look back to the last punctuation too, so 'Upper and lower $320' reads as one option.
+        const before = text.slice(0, m.index).match(/[^$.;,:]*$/)[0]
+        const between = (before + m[0]).toLowerCase()
         const other = prices.some(
           (q) =>
             q !== p &&

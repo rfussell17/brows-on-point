@@ -16,7 +16,7 @@
     {
       "id": "guarantee",
       "pattern": "guarantee|100 ?%|always works|\\b(risk|pain)[- ]?free\\b|no (risks?|side effects)|zero (risk|downtime|pain)|(completely|perfectly|totally|absolutely|100%) safe",
-      "unless": "(not|n.t|never|no) (a |be )?guarantee",
+      "unless": "\\b(not|never|no|\\w+n.t)\\b[^.?!]{0,25}guarantee",
       "why": "A promised result or promised safety can't be backed up.",
       "say": "Use 'typically' or 'can', and name the real risk."
     },
