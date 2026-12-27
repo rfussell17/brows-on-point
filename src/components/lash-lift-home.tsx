@@ -32,8 +32,8 @@ export default function LashLiftHome({
               </p>
 
               <p className="mt-6 text-body text-gray-100">
-                Did you know? Brows on Point is essentially the &ldquo;OG&rdquo;
-                for lash lifts in the Okanagan area!
+                Did you know? I&apos;ve been working on lashes in the Okanagan
+                since 2016!
               </p>
 
               <p className="mt-6 text-body text-gray-100">

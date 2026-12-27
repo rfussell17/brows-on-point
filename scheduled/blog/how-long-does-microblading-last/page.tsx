@@ -54,17 +54,16 @@ export default function HowLongDoesMicrobladingLastPage() {
 
       <h2 id="how-long">Why do some brows last longer than others?</h2>
       <p>
-        Where you land depends on your skin, your habits, your aftercare and the
-        pigment. A 2025 review in <em>Skin Appendage Disorders</em> describes
-        microblading as lasting up to about 3 years, depending on the pigment
-        used (
+        Where you land in that range depends on your skin, your habits and your
+        aftercare. The pigment matters too, according to a 2025 review in{' '}
+        <em>Skin Appendage Disorders</em> (
         <a
           href="https://karger.com/sad/article-split/11/4/355/919746/Eyebrow-Microblading-Science-Art-and-Complications"
           {...ext}
         >
           Shishak and Kuthial, 2025
         </a>
-        ). I’d rather you plan on 1 to 2 years and be pleasantly surprised.
+        ).
       </p>
       <p>
         If the longest wear matters most to you, powder brows typically last 2

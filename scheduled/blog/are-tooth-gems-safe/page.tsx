@@ -39,8 +39,8 @@ export default function AreToothGemsSafePage() {
       <p>
         Tooth gems are such a fun, easy way to add a little sparkle to your
         smile, and “are they safe for my teeth?” is a fair question to ask
-        before you book. Here’s the honest answer: no gem is risk-free. A
-        Cleveland Clinic dentist says the risk of harm is low when a
+        before you book. Here’s the honest answer: every gem comes with some
+        risk. A Cleveland Clinic dentist says the risk of harm is low when a
         professional applies it, but that it can still damage your teeth (
         <a
           href="https://health.clevelandclinic.org/are-tooth-gems-safe"
