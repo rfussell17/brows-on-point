@@ -2,6 +2,7 @@
 // (docs/BLOG-VOICE.md). Facts from the Facts Master and the live service pages.
 import { CompareTable, PhotoPair } from '@/components/blog/article'
 import { BlogPostLayout } from '@/components/blog/blog-post-layout'
+import { PostLink } from '@/components/blog/post-link'
 import { Link } from '@/components/link'
 import { createPostMetadata } from '@/lib/blog-metadata'
 import { blogPosts } from '@/lib/blog-posts'
@@ -38,36 +39,46 @@ export default function HowLongDoesMicrobladingLastPage() {
           title: 'Microblading vs Powder Brows',
           href: '/blog/microblading-vs-powder-brows',
         },
+        {
+          title: 'Microblading Aftercare, Day by Day',
+          href: '/blog/microblading-aftercare',
+        },
       ]}
     >
       <p>
-        “How long will these last?” is usually the second question I hear about
-        microblading, right after “does it hurt?” Here’s the honest answer:
-        microblading typically lasts <strong>1 to 2 years</strong>. It’s
+        Here’s the honest answer: microblading typically lasts{' '}
+        <strong>1 to 2 years</strong> before it needs a colour refresh. It’s
         semi-permanent by design, and that’s part of the appeal. Your brows can
         change with your face and your taste over time.
       </p>
 
-      <h2 id="how-long">How long does microblading last?</h2>
+      <h2 id="how-long">Why do some brows last longer than others?</h2>
       <p>
-        Most of my clients get 1 to 2 years before their brows need a colour
-        refresh. A 2025 review in <em>Skin Appendage Disorders</em> describes
-        microblading as lasting up to about 3 years, depending on the pigment
-        used (
+        Where you land in that range depends on your skin, your habits and your
+        aftercare. The pigment matters too, according to a 2025 review in{' '}
+        <em>Skin Appendage Disorders</em> (
         <a
           href="https://karger.com/sad/article-split/11/4/355/919746/Eyebrow-Microblading-Science-Art-and-Complications"
           {...ext}
         >
           Shishak and Kuthial, 2025
         </a>
-        ). Where you land depends on your skin, your habits and your aftercare.
+        ).
+      </p>
+      <p>
+        If the longest wear matters most to you, powder brows typically last 2
+        to 3 years. I compare the two in{' '}
+        <PostLink slug="microblading-vs-powder-brows">
+          microblading vs powder brows
+        </PostLink>
+        .
       </p>
 
       <PhotoPair
         photos={[
           {
-            src: '/services/permanent-makeup/permanent-makeup-microblading-closeup-01.jpg',
-            caption: 'Fresh hair strokes, right after the appointment.',
+            src: '/blog/jamie/microblading-brows-fresh-01.jpg',
+            caption: 'Fresh microblading: darker and crisper at first.',
           },
           {
             src: '/services/permanent-makeup/permanent-makeup-microblading-healed-01.jpg',
@@ -88,18 +99,18 @@ export default function HowLongDoesMicrobladingLastPage() {
         Why does it look lighter after the first week or two?
       </h2>
       <p>
-        This one surprises a lot of people, so I always warn you ahead of time.
-        Pigment retention is incomplete after a first microblading session, and
-        a fair amount of fading around days 7 to 10 is normal, which is why a
-        follow-up session is usually needed (
+        Don’t panic, this is part of the process. Pigment retention is
+        incomplete after a first microblading session, and a fair amount of
+        fading around days 7 to 10 is normal, which is why a follow-up session
+        is usually needed (
         <a
           href="https://karger.com/sad/article-split/11/4/355/919746/Eyebrow-Microblading-Science-Art-and-Complications"
           {...ext}
         >
           Shishak and Kuthial, 2025
         </a>
-        ). In my studio, your touch-up happens within 2 months of the first
-        appointment.
+        ). In my studio, that touch-up is $100 and happens within 2 months of
+        your first appointment.
       </p>
 
       <ul>
@@ -108,16 +119,12 @@ export default function HowLongDoesMicrobladingLastPage() {
           darker than your final result.
         </li>
         <li>
-          <strong>Days 3–10: Light flaking and fading.</strong> The brows can
+          <strong>Days 3 to 10: Light flaking and fading.</strong> The brows can
           look patchy or lighter as the skin heals. This is absolutely normal.
         </li>
         <li>
           <strong>Within 2 months: Your touch-up.</strong> We fill any strokes
           that didn’t hold evenly and fine-tune the shape.
-        </li>
-        <li>
-          <strong>1–2 years: Colour refresh.</strong> Once the strokes look
-          noticeably softer, a refresh brings them back.
         </li>
       </ul>
 
@@ -149,12 +156,12 @@ export default function HowLongDoesMicrobladingLastPage() {
           [
             'Aftercare',
             'Water, sweat or picking while healing can pull pigment out early',
-            'Follow the 7-day rules below',
+            'Follow the healing rules below',
           ],
         ]}
       />
 
-      <h3>My rules for making it last</h3>
+      <h3>My rules for the healing weeks</h3>
       <ul>
         <li>Keep the area clean and dry for 7 days after your appointment</li>
         <li>
@@ -163,23 +170,28 @@ export default function HowLongDoesMicrobladingLastPage() {
         </li>
         <li>Skip swimming, saunas and heavy sweating while it heals</li>
         <li>Keep direct sun off your brows while they heal</li>
-        <li>Keep retinol and exfoliants away from your brows once healed</li>
-        <li>Don’t skip the touch-up within 2 months</li>
       </ul>
+      <p>
+        For the full routine, see my{' '}
+        <PostLink slug="microblading-aftercare">
+          day-by-day microblading aftercare guide
+        </PostLink>
+        .
+      </p>
 
       <h2 id="refresh">When should I book a colour refresh?</h2>
       <p>
-        Once your brows look noticeably softer, usually somewhere in that 1 to 2
-        year window, a colour refresh keeps the strokes crisp. Take it from me:
-        booking before they fade completely is simpler than starting over.
+        Once your brows look noticeably softer, a colour refresh brings the
+        strokes back. Take it from me: booking before they fade completely is
+        simpler than starting over.
       </p>
 
       <h2 id="book">Thinking about microblading?</h2>
       <p>
-        My brow and permanent makeup studio is in West Kelowna, and I see
-        clients from Kelowna, Peachland and Lake Country too. For pricing, the
+        My studio is in West Kelowna, just across the bridge from Kelowna, and I
+        see clients from Peachland and Lake Country too. For pricing, the
         touch-up and how appointments work, see{' '}
-        <Link href="/microblading">microblading in West Kelowna</Link>.
+        <Link href="/microblading">microblading in Kelowna</Link>.
       </p>
     </BlogPostLayout>
   )

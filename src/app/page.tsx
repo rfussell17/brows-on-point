@@ -63,7 +63,7 @@ export default function Home() {
       </main>
 
       <LogoGrid
-        title="I only use the best products"
+        title="Brands I use in the studio"
         logos={logos}
         bgVariant={logoGridVariant}
       />

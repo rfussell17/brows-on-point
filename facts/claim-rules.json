@@ -1,0 +1,144 @@
+{
+  "_readme": "Wording that must not be published. Each rule mirrors a row on the 'Never say' tab of the Facts Master. Patterns are case-insensitive and run on visible copy only, not on code, comments or client reviews.",
+  "rules": [
+    {
+      "id": "never-fades",
+      "pattern": "never (comes?|wash(es)?) off|never fades?|(doesn.t|won.t) (wash|come) off|lasts? (forever|a lifetime|for life)",
+      "why": "Everything Jamie does fades. Powder brows last 2 to 3 years (Robin, 2026-12-27).",
+      "say": "Give the real range, such as 'lasts 2 to 3 years'."
+    },
+    {
+      "id": "permanent-result",
+      "pattern": "permanent (results?|solution|fix|whitening)|permanently (white|whiten|remove|lift|firm)",
+      "why": "No result here is permanent.",
+      "say": "Give the confirmed range from the facts sheet."
+    },
+    {
+      "id": "guarantee",
+      "pattern": "guarantee|100 ?%|always works|\\b(risk|pain)[- ]?free\\b|no (risks?|side effects)|zero (risk|downtime|pain)|(completely|perfectly|totally|absolutely|100%) safe",
+      "unless": "\\b(not|never|no|\\w+n.t)\\b[^.?!]{0,25}guarantee",
+      "why": "A promised result or promised safety can't be backed up.",
+      "say": "Use 'typically' or 'can', and name the real risk."
+    },
+    {
+      "id": "painless",
+      "pattern": "\\bpainless|(doesn.t|won.t|don.t|does not|will not) hurt\\b|no pain\\b|comfortable throughout",
+      "why": "Comfort varies from person to person.",
+      "say": "Topical numbing is used, and most people describe pressure rather than sharp pain."
+    },
+    {
+      "id": "enamel-safe",
+      "pattern": "(\\bno\\b|without|won.t|doesn.t|never)[^.?!]{0,25}(damag|harm)[^.?!]{0,25}(enamel|teeth|tooth)|enamel[- ]safe|safe for (your |the )?(teeth|enamel)",
+      "questionsOk": true,
+      "why": "Cleveland Clinic lists enamel damage as a possible risk of tooth gems.",
+      "say": "Bonded with dental-grade adhesive, no drilling. Have a dentist remove it."
+    },
+    {
+      "id": "fully-reversible",
+      "pattern": "(fully|completely|totally|100%) reversible",
+      "why": "Removal can affect enamel or skin, so this can't be promised.",
+      "say": "'No drilling, and a dentist can remove it.'"
+    },
+    {
+      "id": "sensitive-teeth",
+      "pattern": "(for|with|on|of)( clients with| your)?( the)?( most| slightly)? sensitive( of)? (teeth|smiles?)|sensitive[- ]teeth whitening|sensitivity?[- ](friendly|free)|slightly sensitive|(reduces?|prevents?|without|less|no) (tooth |teeth )?sensitivity",
+      "why": "Health Canada treats sensitivity protection as a therapeutic claim, which cosmetic whitening can't make.",
+      "say": "'Made without hydrogen peroxide or carbamide peroxide.'"
+    },
+    {
+      "id": "gentler-whitening",
+      "pattern": "gentl(e|er|est)\\b[^.?!]{0,40}(whiten|gold)|(whiten|gold)\\w*[^.?!]{0,60}\\bgentl(e|er|est)\\b",
+      "services": ["teeth-whitening", "sensitive-teeth-whitening"],
+      "why": "Suggests sensitivity protection, and there's no test behind it.",
+      "say": "'Made without hydrogen peroxide or carbamide peroxide.'"
+    },
+    {
+      "id": "whitening-promise",
+      "pattern": "\\d+ ?(-|–|to)? ?\\d* shades? (whiter|lighter|brighter)|stronger[^.?!]{0,40}(at[- ]home|strips|drugstore)",
+      "why": "No shade result is confirmed, and the gel's strength isn't confirmed yet (monthly question 8).",
+      "say": "'Visible results in a single appointment', with up to 6 months."
+    },
+    {
+      "id": "collagen",
+      "pattern": "(stimulat|boost|produc|increas|encourag|rebuild|build)\\w*[^.?!]{0,40}collagen|collagen[- ](production|growth|boost|stimulat)\\w*|elasticity|cellular level|(tissue|cell) (repair|regenerat)\\w*",
+      "why": "Claims about what happens inside the skin are therapeutic claims under the Health Canada and Ad Standards guidelines.",
+      "say": "'Skin looks and feels firmer over a course of treatments.'"
+    },
+    {
+      "id": "body-claims",
+      "pattern": "fat (loss|reduction|burning|melting)|(melts?|burns?|dissolves?|reduces?) (body )?fat|weight loss|slimming|\\bdetox|inch(es)? (off|lost|loss)|(removes?|erases?|eliminates?) (wrinkles|cellulite|scars)",
+      "why": "Weight, fat and detox claims are therapeutic. This matters for the body services starting in February.",
+      "say": "Describe the appointment, not a body change."
+    },
+    {
+      "id": "medical-claims",
+      "pattern": "\\b(cures?|heals?|treats?) (acne|scars?|eczema|psoriasis|rosacea|infections?|hair loss)|medical[- ]grade|clinically (proven|tested)|(Health Canada|FDA|Interior Health|dentist|dermatologist|doctor)[- ](approved|certified|recommended|licen[sc]ed)|\\blicen[sc]ed\\b",
+      "why": "Nothing on file supports a medical claim, licence or endorsement.",
+      "say": "Leave it out unless the facts sheet has the proof."
+    },
+    {
+      "id": "lash-growth",
+      "pattern": "(stimulat|support|promot|boost|encourag|increas|improv)\\w*[^.?!]{0,30}\\b(lash|hair|brow)\\w* growth|(grows?|regrows?) (longer|thicker|your) (lash|brow|hair)\\w*",
+      "why": "Lash growth is a therapeutic claim in Canada.",
+      "say": "'Infused with keratin protein' or 'the look of longer, fuller lashes'."
+    },
+    {
+      "id": "removal-rate",
+      "pattern": "success rate|(full|complete|total) removal|removes? (all|every|100)|works? (well )?(for|on) (all|any|every)\\b",
+      "services": ["saline-tattoo-removal"],
+      "why": "Two pages gave different rates and neither has a source (monthly question 12).",
+      "say": "'The sooner you come in, the better. Most removals take more than one session.'"
+    },
+    {
+      "id": "better-than-laser",
+      "pattern": "(gentl|safe|better|less pain)\\w*[^.?!]{0,30}(than|to|alternative)[^.?!]{0,15}laser",
+      "why": "There's no evidence on file for a comparison with laser.",
+      "say": "'A laser-free, saline-based option.'"
+    },
+    {
+      "id": "no-downtime",
+      "pattern": "(?<!little to )\\bno downtime|without (any )?downtime",
+      "services": [
+        "skin-tightening",
+        "microblading",
+        "powder-brows",
+        "permanent-eyeliner",
+        "saline-tattoo-removal"
+      ],
+      "unlessServices": ["brow-tint-and-shape"],
+      "why": "Redness or healing time is possible with these services.",
+      "say": "'Little to no downtime' for skin tightening. Give the healing time for tattooed services."
+    },
+    {
+      "id": "superlative",
+      "pattern": "\\b(the|kelowna.s|okanagan.s) (best|top|leading|#1|number one|most experienced) (lash|brow|studio|artist|salon|products?|in)\\b|\\bOG\\b|\\bonly studio\\b|exclusive",
+      "why": "Can't be proven.",
+      "say": "Use the confirmed facts: since 2016, 4.9 on Google, 10 certifications."
+    },
+    {
+      "id": "invented-experience",
+      "pattern": "most of my clients|[\\d,]+\\+? ?(happy |satisfied )?clients|(hundreds|thousands) of (happy )?clients|I.ve (done|treated|seen) (over|more than|hundreds|thousands|\\d)",
+      "why": "Jamie hasn't given client numbers or outcomes we can publish.",
+      "say": "'Typically', or cite a source."
+    },
+    {
+      "id": "specials",
+      "pattern": "\\b\\d+ ?% off|\\bon sale\\b|limited[- ]time|\\bpromo(tion)?\\b|special (offer|price|pricing)|discount|bring a friend",
+      "why": "Specials live on the booking page only (Robin, 2026-12-27).",
+      "say": "Give the regular price."
+    },
+    {
+      "id": "wrong-name",
+      "pattern": "fussell|browsonpointcourtenay|\\bJaimie\\b",
+      "why": "The owner is Jamie Dulyk, and the Courtenay email is retired.",
+      "say": "Jamie Dulyk."
+    },
+    {
+      "id": "not-offered",
+      "pattern": "\\b(I|we|studio) (also )?(offer|do|provide)s? [^.?!]{0,30}(threading|waxing|lamination|nano brow|ombr|lip blush|laser|lash extensions|permanent makeup training)|book (your |a )?(threading|waxing|lamination|nano|ombr|lip blush|extensions)",
+      "unless": "(don.t|do not|not) (offer|do|provide)",
+      "why": "Jamie doesn't offer this.",
+      "say": "'I don't offer...' and point to what Jamie does do."
+    }
+  ]
+}

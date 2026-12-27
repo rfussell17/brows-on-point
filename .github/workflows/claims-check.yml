@@ -1,0 +1,23 @@
+name: Claims check
+
+# Compares site copy and queued posts with facts/ on every pull request.
+on:
+  pull_request:
+  push:
+    branches: [seo, main]
+
+permissions:
+  contents: read
+
+jobs:
+  claims:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run test:claims
+      - run: npm run check:claims

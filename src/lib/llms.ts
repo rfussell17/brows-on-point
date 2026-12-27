@@ -10,7 +10,10 @@ import { ACUITY_URL, SITE_URL } from '@/lib/site'
 const text = (v: unknown) => (typeof v === 'string' ? v : undefined)
 
 function serviceLine(s: ServiceData) {
-  const price = text(s.price)
+  const options = (s.serviceOptions ?? [])
+    .filter((o) => text(o.price))
+    .map((o) => `${o.name} ${o.price}`)
+  const price = options.length > 1 ? options.join(', ') : text(s.price)
   return `- [${s.title}](${SITE_URL}/${s.slug}): ${s.description}${price ? ` Price: ${price}.` : ''}`
 }
 
@@ -25,6 +28,10 @@ function header() {
     `- Phone: ${BUSINESS.phone}`,
     `- Email: ${BUSINESS.email}`,
     `- Book online: ${ACUITY_URL}`,
+    `- Hours: ${BUSINESS.hours}`,
+    `- Google Business Profile: ${BUSINESS.profiles.google}`,
+    `- Instagram: ${BUSINESS.profiles.instagram}`,
+    `- Facebook: ${BUSINESS.profiles.facebook}`,
     `- Google rating: ${BUSINESS.rating.value} from ${BUSINESS.rating.count} reviews`,
     `- In business since ${BUSINESS.foundingYear}. Owner and artist: ${BUSINESS.owner}.`,
     `- Not offered: ${BUSINESS.notOffered.join(', ')}.`,

@@ -59,27 +59,27 @@ export default function WhatIsPermanentEyelinerPage() {
 
       <h2 id="options">Which eyeliner option is right for me?</h2>
       <p>
-        I offer two options, and you can book them together if you want both.
+        I offer two options, and you can book them together for $320 if you want
+        both.
       </p>
       <CompareTable
         caption="Permanent eyeliner options at Brows on Point"
-        columns={['Option', 'Where it goes', 'The look']}
+        columns={['Option', 'The look', 'Price']}
         rows={[
           [
             'Upper Lash Line Enhancement',
-            'Tattooed along and between your upper lashes',
+
             'Thicker-looking lashes and more defined eyes, with no obvious line of makeup',
+            '$199',
           ],
-          [
-            'Lower Eyeliner',
-            'Along the lower lash line, on its own',
-            'More definition under the eye',
-          ],
+          ['Lower Eyeliner', 'More definition under the eye', '$120'],
         ]}
       />
       <p>
         If you’re on the fence, start with the upper lash line. It’s the most
-        natural version, and you can always add the lower line later.
+        natural version, and you can always add the lower line later. A $50
+        booking fee secures your appointment, and your touch-up is booked and
+        priced separately.
       </p>
 
       <h2 id="how-it-works">How does a permanent eyeliner appointment work?</h2>
@@ -89,8 +89,8 @@ export default function WhatIsPermanentEyelinerPage() {
           want and how thick the line should be.
         </li>
         <li>
-          <strong>Step 2: Numbing.</strong> I apply a topical anesthetic. Most
-          people feel pressure and some sensitivity rather than sharp pain.
+          <strong>Step 2: Numbing.</strong> I apply a topical anesthetic.
+          Everyone’s sensitivity is different, so tell me if you need a break.
         </li>
         <li>
           <strong>Step 3: Pigment along the lash line.</strong> I work slowly
@@ -176,13 +176,10 @@ export default function WhatIsPermanentEyelinerPage() {
 
       <h2 id="book">Ready to book?</h2>
       <p>
-        I offer upper lash line enhancement and lower eyeliner in my West
-        Kelowna studio, for clients across Kelowna, Peachland and Lake Country.
-        For options and pricing, see{' '}
-        <Link href="/permanent-eyeliner">
-          permanent eyeliner in West Kelowna
-        </Link>
-        .
+        My studio is in West Kelowna, just across the bridge from Kelowna, and I
+        see clients from Peachland and Lake Country too. To compare the two
+        options and book, see{' '}
+        <Link href="/permanent-eyeliner">permanent eyeliner in Kelowna</Link>.
       </p>
     </BlogPostLayout>
   )

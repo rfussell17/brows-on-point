@@ -13,15 +13,15 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     template: '%s | Brows on Point',
-    default: 'Brows on Point | Brows, Lashes & Permanent Makeup in Kelowna',
+    default: 'Brows on Point | Lash Lifts, Brows & Permanent Makeup in Kelowna',
   },
   description:
-    'Brows on Point is a West Kelowna studio serving Kelowna for brow tinting, lash lifts, microblading, powder brows, permanent makeup and teeth whitening.',
+    'Brows on Point is a West Kelowna studio serving Kelowna for lash lifts, brow tinting, microblading, powder brows, permanent eyeliner and teeth whitening.',
   openGraph: {
     ...ogMeta('/og/brows-on-point-og.jpg', 'Brows on Point'),
-    title: 'Brows on Point | Brows, Lashes & Permanent Makeup in Kelowna',
+    title: 'Brows on Point | Lash Lifts, Brows & Permanent Makeup in Kelowna',
     description:
-      'Brows on Point is a West Kelowna studio serving Kelowna for brow tinting, lash lifts, microblading, powder brows, permanent makeup and teeth whitening.',
+      'Brows on Point is a West Kelowna studio serving Kelowna for lash lifts, brow tinting, microblading, powder brows, permanent eyeliner and teeth whitening.',
   },
   twitter: {
     card: 'summary_large_image',

@@ -12,7 +12,7 @@ export function createPostMetadata(
   slug: string,
   postMeta: BlogPostMeta,
 ): Metadata {
-  const { title, description, date, keywords = [], ogImage } = postMeta
+  const { title, description, date, updated, keywords = [], ogImage } = postMeta
   const image = `${SITE_URL}${ogImage ?? '/og/brows-on-point-og.jpg'}`
 
   return {
@@ -27,7 +27,7 @@ export function createPostMetadata(
       description,
       siteName: 'Brows on Point',
       publishedTime: date,
-      modifiedTime: date,
+      modifiedTime: updated ?? date,
       images: [{ url: image, width: 1200, height: 630, alt: title }],
     },
     twitter: {

@@ -4,7 +4,10 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/check-claims.mjs --site",
     "build": "next build",
+    "check:claims": "node scripts/check-claims.mjs",
+    "test:claims": "node --test scripts/check-claims.test.mjs",
     "start": "next start",
     "lint": "next lint"
   },

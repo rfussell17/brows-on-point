@@ -53,7 +53,7 @@ export default function SalineVsLaserTattooRemovalPage() {
         Saline removal uses a needled machine to work a saline solution into the
         treated area. The saline draws pigment up and out of the skin, and it
         comes away with the scab as the area heals. No laser equipment is
-        involved, and it works on all PMU and small tattoos.
+        involved. I use it for permanent makeup and small tattoos.
       </p>
 
       <Photo
@@ -103,18 +103,16 @@ export default function SalineVsLaserTattooRemovalPage() {
       <h2 id="brows">Which is better for eyebrow permanent makeup?</h2>
       <p>
         Saline is often chosen for brow permanent makeup, microblading and small
-        tattoos, because it works on any pigment colour and involves no laser
-        near the eyes. Laser can be a better fit for large tattoos elsewhere on
-        the body. A consultation is the best way to find out which suits your
-        situation.
+        tattoos, partly because it involves no laser near the eyes. Laser can be
+        a better fit for large tattoos elsewhere on the body. A consultation is
+        the best way to find out which suits your situation.
       </p>
 
       <h2 id="emergency">What if my permanent makeup is brand new?</h2>
       <p>
         If you’ve just had permanent makeup done and you’re unhappy with it,
-        don’t wait. Emergency removal, done less than 72 hours after fresh PMU,
-        can have up to a 98% removal success rate after one session. The sooner
-        you reach out, the better.
+        don’t wait for it to heal. I offer emergency removal for fresh permanent
+        makeup, and timing matters, so contact me the same day if you can.
       </p>
 
       <h2 id="sessions">How many sessions does each take?</h2>
@@ -136,7 +134,7 @@ export default function SalineVsLaserTattooRemovalPage() {
       <h2 id="healing">What does healing look like after saline removal?</h2>
       <ul>
         <li>
-          <strong>Days 1–3: Keep it dry so a scab forms.</strong>{' '}
+          <strong>Days 1 to 3: Keep it dry so a scab forms.</strong>{' '}
           <ul>
             <li>
               Blot with a clean paper towel every 30 to 60 minutes for the first
@@ -147,7 +145,7 @@ export default function SalineVsLaserTattooRemovalPage() {
           </ul>
         </li>
         <li>
-          <strong>Days 4–14: Hands off the scab.</strong>{' '}
+          <strong>Days 4 to 14: Hands off the scab.</strong>{' '}
           <ul>
             <li>Let it fall off on its own, usually within 7 to 14 days</li>
             <li>Avoid heavy workouts, saunas, hot tubs and long hot showers</li>
@@ -158,7 +156,7 @@ export default function SalineVsLaserTattooRemovalPage() {
           </ul>
         </li>
         <li>
-          <strong>Weeks 2–8: Soothe and protect.</strong>{' '}
+          <strong>Weeks 2 to 8: Soothe and protect.</strong>{' '}
           <ul>
             <li>
               Apply vitamin E oil or your recommended healing gel to the fresh
@@ -193,11 +191,11 @@ export default function SalineVsLaserTattooRemovalPage() {
 
       <h2 id="book">Thinking about removal?</h2>
       <p>
-        I offer saline removal for permanent makeup and small tattoos in my West
-        Kelowna studio, for clients across Kelowna, Peachland and Lake Country.
-        For the process and pricing, see{' '}
+        My studio is in West Kelowna, just across the bridge from Kelowna, and I
+        see clients from Peachland and Lake Country too. For the process and
+        pricing, see{' '}
         <Link href="/saline-tattoo-removal">
-          saline tattoo removal in West Kelowna
+          saline tattoo removal in Kelowna
         </Link>
         .
       </p>

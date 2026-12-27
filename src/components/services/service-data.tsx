@@ -41,8 +41,6 @@ export interface ServiceData {
   cardTitle?: string
   /** One client quote for this service, by author name in src/lib/testimonials.ts. */
   testimonialName?: string
-  /** The "What is X" post this page links to once it's published. */
-  blogSlug?: string
   testimonial?: {
     component: ComponentType<any>
     props?: Record<string, any>
@@ -131,7 +129,6 @@ export const lashServiceData: ServiceData = {
   cardDescription:
     'Keratin, BOMB, or Korean lash lift and tint: lifted, darker lashes with no extensions.',
   testimonialName: 'Kassandra D',
-  blogSlug: 'what-is-a-lash-lift-and-tint',
   slug: 'lash-lift-and-tint',
   avoidHeading: 'Who Should Avoid a Lash Lift and Tint',
   avoidService: 'a lash lift and tint',
@@ -172,9 +169,8 @@ export const lashServiceData: ServiceData = {
       price: '$80',
       description: (
         <>
-          Infused with keratin protein to support healthy new lash growth. A
-          natural curl and a beautiful result, with results lasting up to 12
-          weeks.
+          Infused with keratin protein. A natural curl and a beautiful result,
+          with results lasting up to 12 weeks.
         </>
       ),
     },
@@ -338,7 +334,6 @@ export const lashAndBrowTintingServiceData: ServiceData = {
   cardDescription:
     'Semi-permanent tint for lashes, brows, or both: a fast way to skip the daily mascara.',
   testimonialName: 'Janine D',
-  blogSlug: 'what-is-lash-tinting',
   cardTitle: 'Lash & Brow Tinting',
   slug: 'lash-tinting',
   avoidHeading: 'Who Should Avoid Lash Tinting',
@@ -355,7 +350,7 @@ export const lashAndBrowTintingServiceData: ServiceData = {
   serviceOptionsHeading: 'Choose Your Tint',
   about: (
     <>
-      Lash tinting is a fast, low-fuss way to darken your natural lashes without
+      Lash tinting is a quick, simple way to darken your natural lashes without
       the daily fuss of mascara.
     </>
   ),
@@ -418,7 +413,6 @@ export const microbladingServiceData: ServiceData = {
   cardDescription:
     'Natural, hair-stroke semi-permanent brows for sparse or over-tweezed eyebrows.',
   testimonialName: 'Delanie C',
-  blogSlug: 'what-is-microblading',
   slug: 'microblading',
   avoidHeading: 'Who Should Avoid Microblading',
   avoidService: 'microblading',
@@ -444,11 +438,10 @@ export const microbladingServiceData: ServiceData = {
     '/services/permanent-makeup/permanent-makeup-microblading-closeup-01.jpg',
   about: (
     <>
-      Using a fine hand tool to deposit pigment with thin, hair-like strokes
-      that follow your natural hair growth pattern. The result is brows that
-      give the look of real hair, not makeup. It&apos;s a good fit if your brows
-      are sparse, uneven, or were over-tweezed at some point and never quite
-      grew back.
+      I use a fine hand tool to place pigment in thin, hair-like strokes that
+      follow your natural hair growth pattern, for brows that look like real
+      hair, not makeup. It&apos;s a good fit if your brows are sparse, uneven,
+      or were over-tweezed at some point and never quite grew back.
     </>
   ),
   bookingLabel: 'Book Your Appointment',
@@ -515,9 +508,9 @@ export const microbladingServiceData: ServiceData = {
 
 export const browTintWaxShapeData: ServiceData = {
   category: 'Brow Services',
-  cardDescription: 'Semi-permanent tint and shape.',
+  cardDescription:
+    'A semi-permanent tint to darken your brows, plus shaping with a fine blade, in one appointment.',
   testimonialName: 'Elyse L',
-  blogSlug: 'what-is-brow-tinting-and-shaping',
   cardTitle: 'Eyebrow Tinting & Shaping',
   slug: 'brow-tint-and-shape',
   shortDescription:
@@ -577,9 +570,8 @@ export const browTintWaxShapeData: ServiceData = {
 export const powderBrowsServiceData: ServiceData = {
   category: 'Permanent Makeup',
   cardDescription:
-    "A soft, pixelated brow…or more defined and fuller result…I've got what you're after! With results lasting for 2-3 years.",
+    "A soft, pixelated brow or a more defined, fuller result: I've got what you're after! Results last 2-3 years.",
   testimonialName: 'Y. Tobar',
-  blogSlug: 'what-are-powder-brows',
   slug: 'powder-brows',
   avoidHeading: 'Who Should Avoid Powder Brows',
   avoidService: 'powder brows',
@@ -588,7 +580,7 @@ export const powderBrowsServiceData: ServiceData = {
   title: 'Powder Brows',
   h1: 'Powder Brows in Kelowna & West Kelowna',
   description:
-    'Powder brows use a shading technique to build up soft, filled-in colour across your whole brow, like brow makeup that never comes off. At Brows on Point, powder eyebrows are a good fit if you already fill your brows in daily and want that look without the routine.',
+    'Powder brows use a shading technique to build up soft, filled-in colour across your whole brow, much like the look of brow powder. Results last 2 to 3 years. At Brows on Point, powder eyebrows are a good fit if you already fill your brows in daily and want that look without the routine.',
   galleryImages: [
     '/services/permanent-makeup/permanent-makeup-powder-brows-before-after-01.jpg',
     '/services/permanent-makeup/permanent-makeup-powder-brows-before-after-02.jpg',
@@ -602,12 +594,12 @@ export const powderBrowsServiceData: ServiceData = {
     '/services/permanent-makeup/permanent-makeup-powder-brows-before-after-01.jpg',
   about: (
     <>
-      Powder brow using a tattoo machine that is specifically designed for the
-      delicate features of the face. We build colour with airy layers of
-      pixelated pigment, blended into an even and filled-in finish. Similar to
-      the look of a brow powder or pomade. It suits most all skin types,
-      including the most oily skin. Every appointment starts with a consultation
-      on shape and colour before I begin.
+      For powder brows I use a tattoo machine that is specifically designed for
+      the delicate features of the face. I build colour with airy layers of
+      pixelated pigment, blended into an even, filled-in finish, similar to the
+      look of a brow powder or pomade. It suits most skin types, including oily
+      skin. Every appointment starts with a consultation on shape and colour
+      before I begin.
     </>
   ),
   bookingLabel: 'Book Your Appointment',
@@ -670,15 +662,14 @@ export const powderBrowsServiceData: ServiceData = {
 export const salineRemovalServiceData: ServiceData = {
   category: 'Permanent Makeup',
   cardDescription:
-    'A gentler, saline-based alternative to laser removal for PMU.\n\nI also offer Emergency PMU Removal (for permanent makeup that you want removed asap, that was done less than 72 hours ago) 98-99% success rate of full removal if done within 24 hours.',
+    'A laser-free, saline-based option for removing PMU.\n\nI also offer Emergency PMU Removal, for permanent makeup done less than 72 hours ago that you want removed asap. The sooner you come in, the better.',
   testimonialName: 'Nicola G',
-  blogSlug: 'what-is-saline-tattoo-removal',
   cardTitle: 'Saline Tattoo & PMU Removal',
   slug: 'saline-tattoo-removal',
   avoidHeading: 'Who Should Avoid Saline Tattoo Removal',
   avoidService: 'saline tattoo removal',
   shortDescription:
-    'Saline tattoo and PMU removal: a gentler alternative to laser removal.',
+    'Saline tattoo and PMU removal: a laser-free option for permanent makeup and small tattoos.',
   title: 'Saline Tattoo & PMU Removal',
   h1: 'Saline Tattoo and PMU Removal in Kelowna & West Kelowna',
   description:
@@ -690,23 +681,23 @@ export const salineRemovalServiceData: ServiceData = {
     '/services/permanent-makeup/permanent-makeup-removal-saline-before-after-01.jpg',
   duration: '90 minutes',
   results:
-    'Often requires more than one session (unless Emergency Removal, done less than 72 hours after fresh PMU, which can have up to 98% removal success rate after one session)',
+    'Often requires more than one session. Emergency Removal is for PMU done less than 72 hours ago, and the sooner you come in, the better',
   price: '$150',
   about: (
     <>
       If you&apos;re comparing laser eyebrow tattoo removal to other options,
-      here&apos;s the upfront answer: Saline removal lifts deep, stubborn
-      pigment out of the skin using a saline solution, and works well for all
-      PMU and small tattoos. It&apos;s a different process than laser, which
-      breaks pigment down with light energy. It&apos;s worth knowing the
-      difference before you book either.
+      here&apos;s the upfront answer: Saline removal lifts pigment out of the
+      skin using a saline solution, and I use it for PMU and small tattoos.
+      It&apos;s a different process than laser, which breaks pigment down with
+      light energy. It&apos;s worth knowing the difference before you book
+      either.
     </>
   ),
-  bookingLabel: 'Book Appointment',
+  bookingLabel: 'Book Your Appointment',
   benefits: (
     <div className="mx-auto max-w-2xl px-6">
       <ul className="list-disc space-y-2 pl-6">
-        <li>A gentler alternative to laser for PMU and small tattoos</li>
+        <li>An option for both PMU and small tattoos</li>
         <li>No laser equipment involved</li>
       </ul>
     </div>
@@ -805,18 +796,17 @@ export const salineRemovalServiceData: ServiceData = {
 export const permanentEyelinerServiceData: ServiceData = {
   category: 'Permanent Makeup',
   cardDescription:
-    'Subtle lash line enhancement tattooed eyeliner. Make those eyes pop!',
+    'Subtle eyeliner tattooed along your lash line. Make those eyes pop!',
   testimonialName: 'Jenny K',
-  blogSlug: 'what-is-permanent-eyeliner',
   slug: 'permanent-eyeliner',
   avoidHeading: 'Who Should Avoid Permanent Eyeliner',
   avoidService: 'permanent eyeliner',
   shortDescription:
-    'Permanent eyeliner: upper lash line enhancement or lower eyeliner.',
+    'Permanent eyeliner: upper lash line enhancement, lower eyeliner, or both.',
   title: 'Permanent Eyeliner',
   h1: 'Permanent Eyeliner in Kelowna & West Kelowna',
   description:
-    'Brows on Point offers a subtle upper lash line enhancement or a lower eyeliner tattoo.',
+    'Brows on Point offers a subtle upper lash line enhancement, a lower eyeliner tattoo, or both together.',
   galleryImages: [
     '/services/permanent-makeup/permanent-makeup-eyeliner-before-after-01.jpg',
   ],
@@ -824,28 +814,32 @@ export const permanentEyelinerServiceData: ServiceData = {
     '/services/permanent-makeup/permanent-makeup-eyeliner-closeup-01.jpg',
   duration: '1.5-2 hours',
   results: '2-3 years',
-  // Jamie, 2026-12-19: currently $199 (may rise to $230 in spring). C002.
-  price: '$199',
+  // F026: upper $199 (may rise to $230 in spring), lower $120, both $320.
+  price: 'From $120',
   serviceOptionsHeading: 'Choose Your Eyeliner',
   about: (
     <>
-      Permanent eyeliner is a delicate lash line tattooed liner. Liner stays put
-      through swimming, workouts, and every day in between. By tattooing a thin
-      line in where the lashes are growing, creates a soft and subtle liner for
-      everyday wear.
+      Permanent eyeliner is a delicate liner tattooed along your lash line. I
+      place a thin line right where the lashes grow, for a soft, subtle look
+      that stays put through swimming, workouts, and every day in between.
     </>
   ),
-  bookingLabel: 'Book Appointment',
+  bookingLabel: 'Book Your Appointment',
   serviceOptions: [
     {
       name: 'Upper Lash Line Enhancement',
       price: '$199',
-      description: <>Subtle tattooed along the upper lash line</>,
+      description: <>A subtle line tattooed along the upper lash line.</>,
     },
     {
       name: 'Lower Eyeliner',
       price: '$120',
       description: <>Defined liner along the lower lash line on its own.</>,
+    },
+    {
+      name: 'Upper and Lower',
+      price: '$320',
+      description: <>Both lash lines in one appointment.</>,
     },
   ],
   process: (
@@ -887,14 +881,13 @@ export const toothGemsServiceData: ServiceData = {
   cardDescription:
     'Genuine Swarovski crystal tooth gems, professionally applied. Lasting 6-24 months with proper care.',
   testimonialName: 'Cheryl T',
-  blogSlug: 'what-are-tooth-gems',
   slug: 'tooth-gems',
   shortDescription:
     'Swarovski tooth gems: genuine crystal, professionally applied, starting at $40.',
   title: 'Swarovski Tooth Gems',
   h1: 'Swarovski Tooth Gems in Kelowna & West Kelowna',
   description:
-    'Tooth gems are a genuine Swarovski crystal applied directly to your tooth with dental-grade adhesive: no drilling, no damage to your enamel. At Brows on Point, a single tooth gem starts at $40, with options to add more or choose a shape like a butterfly tooth gem.',
+    'Tooth gems are a genuine Swarovski crystal applied directly to your tooth with dental-grade adhesive, with no drilling. At Brows on Point, a single tooth gem starts at $40, with options to add more or choose a shape like a butterfly tooth gem.',
   galleryImages: [
     '/services/smile/smile-tooth-gem-closeup-01.jpg',
     '/services/smile/smile-tooth-gem-closeup-02.jpg',
@@ -909,18 +902,18 @@ export const toothGemsServiceData: ServiceData = {
   about: (
     <>
       A tooth gem is a small piece of genuine Swarovski crystal bonded straight
-      onto your tooth&apos;s surface with a dental-grade adhesive. It&apos;s
-      fully reversible and doesn&apos;t require any drilling. Choose a classic
-      round crystal (in many various colours and sizes), Iridescent or
-      Opal…placed wherever you&apos;d like a bit of sparkle to your smile.
+      onto your tooth&apos;s surface with a dental-grade adhesive. There&apos;s
+      no drilling, and a dentist can remove it if you change your mind. Choose a
+      classic round crystal (in lots of colours and sizes), iridescent or opal,
+      placed wherever you&apos;d like a bit of sparkle to your smile.
     </>
   ),
-  bookingLabel: 'Book Appointment',
+  bookingLabel: 'Book Your Appointment',
   benefits: (
     <div className="mx-auto max-w-2xl px-6">
       <ul className="list-disc space-y-2 pl-6">
         <li>Genuine Swarovski crystal</li>
-        <li>No drilling, fully reversible</li>
+        <li>No drilling, and a dentist can remove it</li>
         <li>Quick appointment, immediate results</li>
       </ul>
     </div>
@@ -992,8 +985,9 @@ export const toothGemsServiceData: ServiceData = {
           and I can replace it
         </li>
         <li>
-          If you ever want a gem removed for good, have a dentist take it off so
-          the remaining adhesive is polished away without damaging your enamel
+          If you ever want a gem removed for good, have a dentist take it off
+          and polish away the remaining adhesive. Prying it off yourself can
+          damage your enamel
         </li>
       </ul>
     </div>
@@ -1003,9 +997,8 @@ export const toothGemsServiceData: ServiceData = {
 export const teethWhiteningServiceData: ServiceData = {
   category: 'Smile Services',
   cardDescription:
-    'Professional in-studio teeth whitening, plus hybrid options for those slightly sensitive.',
+    'Professional in-studio teeth whitening, with Basic, Ultra and 24k gold options.',
   testimonialName: 'Tina H',
-  blogSlug: 'what-is-professional-teeth-whitening',
   slug: 'teeth-whitening',
   avoidHeading: 'Who Should Avoid Professional Teeth Whitening',
   avoidService: 'professional teeth whitening',
@@ -1014,7 +1007,7 @@ export const teethWhiteningServiceData: ServiceData = {
   title: 'Teeth Whitening',
   h1: 'Teeth Whitening in Kelowna & West Kelowna',
   description:
-    'Brows on Point offers professional, in-office teeth whitening with a Basic and an Ultra session length, plus a 24k gold option for sensitive teeth.',
+    'Brows on Point offers professional, in-office teeth whitening with a Basic and an Ultra session length, plus a 24k gold option made without hydrogen peroxide or carbamide peroxide.',
   galleryImages: [
     '/services/smile/smile-teeth-whitening-basic-before-after-01.jpg',
     '/services/smile/smile-teeth-whitening-ultra-before-after-01.jpg',
@@ -1028,17 +1021,17 @@ export const teethWhiteningServiceData: ServiceData = {
   thumbnail: '/services/smile/smile-teeth-whitening-basic-before-after-01.jpg',
   duration: '40-60 minutes',
   results: 'Up to 6 months',
-  price: '$99',
+  price: 'From $99',
   serviceOptionsHeading: 'Choose Your Whitening',
   about: (
     <>
-      Professional, cosmetic teeth whitening uses a stronger whitening agent
-      than at-home strips, so results show up in one session instead of weeks of
-      daily treatments. Basic and Ultra sessions differ in treatment time, and I
-      also offer a 24k gold whitening option built for the most sensitive teeth.
+      Professional, cosmetic teeth whitening in my studio, with results you can
+      see after one appointment. Basic and Ultra sessions differ in treatment
+      time, and I also offer a 24k gold whitening option made without hydrogen
+      peroxide or carbamide peroxide.
     </>
   ),
-  bookingLabel: 'Book Appointment',
+  bookingLabel: 'Book Your Appointment',
   avoidIntro: (
     <p>
       Please don&apos;t book professional teeth whitening if any of these apply
@@ -1061,9 +1054,10 @@ export const teethWhiteningServiceData: ServiceData = {
       price: '$99',
       description: (
         <>
-          A gentler gold-infused option, built for sensitive teeth. See my{' '}
+          A gold-infused option made without hydrogen peroxide or carbamide
+          peroxide. See my{' '}
           <Link href="/sensitive-teeth-whitening" className="underline">
-            sensitive teeth whitening page
+            24k gold whitening page
           </Link>{' '}
           for details.
         </>
@@ -1114,19 +1108,18 @@ export const teethWhiteningServiceData: ServiceData = {
 export const sensitiveTeethWhiteningServiceData: ServiceData = {
   category: 'Smile Services',
   cardDescription:
-    'A gentler whitening option built for clients with the most sensitive teeth.',
+    'A gold-infused whitening option made without hydrogen peroxide or carbamide peroxide.',
   testimonialName: 'Shanise S',
-  blogSlug: 'what-is-24k-gold-teeth-whitening',
   cardTitle: '24K Gold Whitening',
   slug: 'sensitive-teeth-whitening',
   avoidHeading: 'Who Should Avoid 24K Gold Teeth Whitening',
   avoidService: '24k gold teeth whitening',
   shortDescription:
-    '24k gold teeth whitening, built for clients with sensitive teeth.',
-  title: '24K Gold Whitening for Sensitive Teeth',
+    '24k gold teeth whitening, made without hydrogen peroxide or carbamide peroxide.',
+  title: '24K Gold Teeth Whitening',
   h1: '24K Gold Teeth Whitening in Kelowna & West Kelowna',
   description:
-    "If regular whitening leaves your teeth feeling sensitive, Brows on Point's 24k gold whitening option is designed with sensitive teeth in mind: the same in-office professional whitening, in a gentler formula.",
+    "Brows on Point's 24k gold teeth whitening is an in-studio cosmetic whitening option with a gold-infused formula, made without hydrogen peroxide or carbamide peroxide.",
   galleryImages: [
     '/services/smile/smile-teeth-whitening-before-after-01.jpg',
     '/services/smile/smile-teeth-whitening-basic-before-after-04.jpg',
@@ -1140,19 +1133,17 @@ export const sensitiveTeethWhiteningServiceData: ServiceData = {
   price: '$99',
   about: (
     <>
-      {/* OWNER: "sensitive teeth" wording is a therapeutic-style claim that
-          Health Canada doesn't allow for cosmetic whitening (Open Question 13). */}
-      My 24k gold whitening option answers the most common question about
-      sensitive-teeth whitening: it uses the same professional, in-office
-      process as my Basic and Ultra sessions, formulated to be gentler on the
-      most sensitive of teeth.
+      My 24k gold whitening follows the same in-studio process as my Basic and
+      Ultra sessions, with a gold-infused formula made without hydrogen peroxide
+      or carbamide peroxide. If your teeth are sensitive, tell me before you
+      book and check with your dentist first.
     </>
   ),
-  bookingLabel: 'Book Appointment',
+  bookingLabel: 'Book Your Appointment',
   benefits: (
     <div className="mx-auto max-w-2xl px-6">
       <ul className="list-disc space-y-2 pl-6">
-        <li>Built for clients with sensitive teeth</li>
+        <li>Made without hydrogen peroxide or carbamide peroxide</li>
         <li>Visible results in a single appointment</li>
       </ul>
     </div>
@@ -1179,7 +1170,7 @@ export const sensitiveTeethWhiteningServiceData: ServiceData = {
     <div className="mx-auto max-w-2xl px-6">
       <ul className="list-disc space-y-2 pl-6">
         <li>Avoid staining foods and drinks for 48 hours</li>
-        <li>Use a sensitivity-friendly toothpaste to maintain results</li>
+        <li>Use a whitening-safe toothpaste to maintain results</li>
       </ul>
     </div>
   ),
@@ -1190,17 +1181,16 @@ export const rfSkinTighteningData: ServiceData = {
   cardDescription:
     'Non-invasive radiofrequency skin tightening for the face, neck, and jowls — a single session or a 3-session package, depending on your goals.',
   testimonialName: 'Carly M',
-  blogSlug: 'what-is-rf-skin-tightening',
   slug: 'skin-tightening',
   avoidHeading: 'Who Should Avoid RF Skin Tightening',
   avoidService: 'RF skin tightening',
   shortDescription:
-    'RF skin tightening: a non-invasive treatment for face, neck, and body using a 40k ultrasonic machine.',
+    'RF skin tightening: a non-invasive treatment for the face, neck and jowls using a 40k ultrasonic machine.',
   cardTitle: 'Skin Tightening',
   title: 'Skin Tightening Treatment',
   h1: 'RF Skin Tightening in Kelowna & West Kelowna',
   description:
-    'RF skin tightening uses radiofrequency energy to gently heat the deeper layers of skin, encouraging your body to produce more collagen so skin looks firmer over time. At Brows on Point in West Kelowna, treatment is done with a 40k ultrasonic RF machine that combines skin tightening with ultrasonic exfoliation in one session.',
+    'RF skin tightening uses radiofrequency energy to gently heat the deeper layers of skin, so skin looks and feels firmer over a course of treatments. At Brows on Point in West Kelowna, treatment is done with a 40k ultrasonic RF machine that combines skin tightening with ultrasonic exfoliation in one session.',
   galleryImages: [
     '/services/skin-tightening/skin-tightening-treatment-closeup-01.jpg',
   ],
@@ -1212,19 +1202,18 @@ export const rfSkinTighteningData: ServiceData = {
   about: (
     <>
       Radio frequency skin tightening, also called an RF facial, is a
-      non-invasive technique to firm and lift the skin&apos;s texture without
-      any downtime.
+      non-invasive technique for skin that looks firmer and smoother, with
+      little to no downtime.
     </>
   ),
-  bookingLabel: 'Book Appointment',
+  bookingLabel: 'Book Your Appointment',
   benefits: (
     <div className="mx-auto max-w-2xl px-6">
       <ul className="list-disc space-y-2 pl-6">
         <li>Visibly firmer-looking skin over a course of treatments</li>
-        <li>Stimulates natural collagen production</li>
         <li>Deep ultrasonic exfoliation and cleansing in the same session</li>
         <li>Improves overall skin tone and texture</li>
-        <li>Non-invasive, no downtime</li>
+        <li>Non-invasive, little to no downtime</li>
       </ul>
     </div>
   ),

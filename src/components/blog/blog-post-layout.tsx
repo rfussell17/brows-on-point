@@ -6,6 +6,7 @@ import { FaqPageJsonLd } from '@/components/json-ld/faq-page'
 import { Link } from '@/components/link'
 import GoogleReviewsBanner from '@/components/media/google-reviews-banner'
 import { calcReadTime, formatPostDate, type BlogPostMeta } from '@/lib/blog'
+import { blogPosts } from '@/lib/blog-posts'
 import {
   BOOKING_CTA,
   GOOGLE_RATING,
@@ -33,8 +34,13 @@ export function BlogPostLayout({
   faqs,
   relatedPosts,
 }: BlogPostLayoutProps) {
-  const { title, description, date, category, ogImage } = postMeta
+  const { title, description, date, updated, category, ogImage } = postMeta
   const readTime = calcReadTime(slug)
+  // Queued posts can be listed here early; they show once they're published.
+  const visibleRelatedPosts = relatedPosts?.filter(
+    ({ href }) =>
+      !href.startsWith('/blog/') || blogPosts[href.slice('/blog/'.length)],
+  )
 
   return (
     <div className="blog-page">
@@ -42,6 +48,7 @@ export function BlogPostLayout({
         title={title}
         description={description}
         date={date}
+        updated={updated}
         slug={slug}
         ogImage={ogImage}
         category={category}
@@ -74,10 +81,19 @@ export function BlogPostLayout({
                 {title}
               </h1>
               <p className="mt-4 text-lead text-primary-500">{description}</p>
-              <div className="mt-6 flex items-center gap-3 border-t border-cream-200 pt-6 text-small text-primary-500">
+              <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-cream-200 pt-6 text-small text-primary-500">
                 <span className="font-medium text-primary">Jamie Dulyk</span>
                 <span aria-hidden="true">·</span>
                 <time dateTime={date}>{formatPostDate(date)}</time>
+                {updated && (
+                  <>
+                    <span aria-hidden="true">·</span>
+                    <span>
+                      Updated{' '}
+                      <time dateTime={updated}>{formatPostDate(updated)}</time>
+                    </span>
+                  </>
+                )}
                 <span aria-hidden="true">·</span>
                 <span>{readTime}</span>
               </div>
@@ -117,13 +133,13 @@ export function BlogPostLayout({
               </section>
             )}
 
-            {relatedPosts && relatedPosts.length > 0 && (
+            {visibleRelatedPosts && visibleRelatedPosts.length > 0 && (
               <section className="mt-16 rounded-2xl bg-cream-100 p-6 ring-1 ring-cream-200">
                 <div className="text-small font-semibold uppercase tracking-wide text-secondary-700">
                   Keep reading
                 </div>
                 <ul className="mt-4 space-y-2">
-                  {relatedPosts.map((post) => (
+                  {visibleRelatedPosts.map((post) => (
                     <li key={post.href}>
                       <Link
                         href={post.href}
