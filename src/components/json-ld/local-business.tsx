@@ -19,25 +19,8 @@ import {
   PERSON_ID,
   WEBSITE_ID,
 } from '@/lib/business'
-import { parsePrice } from '@/lib/schema'
+import { buildOffers } from '@/lib/schema'
 import { BUSINESS_ID, SITE_URL } from '@/lib/site'
-
-// Q40 — Monday–Saturday 9am–9pm, closed Sunday.
-const OPENING_HOURS = [
-  {
-    '@type': 'OpeningHoursSpecification',
-    dayOfWeek: [
-      'Monday',
-      'Tuesday',
-      'Wednesday',
-      'Thursday',
-      'Friday',
-      'Saturday',
-    ],
-    opens: '09:00',
-    closes: '21:00',
-  },
-]
 
 /**
  * Street-level coordinates for 3344 Sundance Drive, West Kelowna, BC —
@@ -55,9 +38,8 @@ const GEO = {
 /**
  * Every bookable service, for the sitewide OfferCatalog — built from the
  * same service-data.tsx objects each service page already renders, so prices
- * shown here can never drift from what's on the page. Multi-tier services
- * (e.g. Lash Lift's Keratin/BOMB/Korean options) use their lowest listed
- * price, matching the "From $X" framing already used on those pages.
+ * shown here can never drift from what's on the page. Services with several
+ * options (e.g. upper, lower or both eyeliner) show their full price range.
  */
 const ALL_SERVICES: ServiceData[] = [
   lashServiceData,
@@ -74,29 +56,18 @@ const ALL_SERVICES: ServiceData[] = [
   rfSkinTighteningData,
 ]
 
-function cheapestPrice(data: ServiceData): number | null {
-  if (data.serviceOptions) {
-    const values = data.serviceOptions
-      .map((o) => (typeof o.price === 'string' ? parsePrice(o.price) : null))
-      .filter((v): v is number => v !== null)
-    return values.length > 0 ? Math.min(...values) : null
-  }
-  return typeof data.price === 'string' ? parsePrice(data.price) : null
-}
-
 const OFFER_CATALOG = {
   '@type': 'OfferCatalog',
   name: 'Services',
   itemListElement: ALL_SERVICES.map((service) => {
-    const price = cheapestPrice(service)
     return {
       '@type': 'Offer',
+      ...buildOffers(service),
       itemOffered: {
         '@type': 'Service',
         name: service.title,
         url: `${SITE_URL}/${service.slug}`,
       },
-      ...(price !== null && { price, priceCurrency: 'CAD' }),
     }
   }),
 }
@@ -137,8 +108,9 @@ export function LocalBusinessJsonLd() {
     areaServed: AREA_SERVED_SCHEMA,
     priceRange: '$$',
     paymentAccepted: [...BUSINESS.paymentAccepted],
-    openingHoursSpecification: OPENING_HOURS,
-    sameAs: [...BUSINESS.sameAs],
+    // No openingHoursSpecification on purpose: hours vary (see BUSINESS.hours).
+    hasMap: BUSINESS.profiles.google,
+    sameAs: Object.values(BUSINESS.profiles),
     hasOfferCatalog: OFFER_CATALOG,
   }
 

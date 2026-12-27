@@ -40,7 +40,19 @@ export const BUSINESS = {
   ],
   paymentAccepted: ['Cash', 'Debit Card', 'Credit Card', 'E-transfer'], // F018
   rating: { value: GOOGLE_RATING, count: GOOGLE_REVIEW_COUNT }, // F010
-  sameAs: ['https://www.facebook.com/Browsonpointkelowna'],
+  /**
+   * Jamie's hours change from day to day (Jamie 2026-12-19, Robin 2026-12-27),
+   * and the Google profile is set to "Open with no main hours" (F008). Say so
+   * everywhere; never publish fixed opening times.
+   */
+  hours:
+    'By appointment. Hours vary from day to day, and the booking page shows the times that are open.',
+  /** Public profiles, checked 2026-12-27. Instagram is the one the Facebook page links to. */
+  profiles: {
+    facebook: 'https://www.facebook.com/Browsonpointkelowna',
+    instagram: 'https://www.instagram.com/browsonpoint_kelowna/',
+    google: 'https://www.google.com/maps?cid=3823344004946005325',
+  },
   /** Said plainly so search engines and AI answers stop guessing (F033). */
   notOffered: [
     'eyebrow threading',

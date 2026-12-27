@@ -4,6 +4,7 @@ import { Footer } from '@/components/footer'
 import { BreadcrumbJsonLd } from '@/components/json-ld/breadcrumb'
 import { Link } from '@/components/link'
 import GoogleReviewsBanner from '@/components/media/google-reviews-banner'
+import { BUSINESS } from '@/lib/business'
 import {
   ACUITY_URL,
   BOOKING_CTA,
@@ -73,8 +74,7 @@ export default function ContactPage() {
             <div>
               <h2 className="text-lead text-light">Hours</h2>
               <div className="mt-2 text-body text-gray-100">
-                <p>Monday–Saturday: 9am–9pm</p>
-                <p>Sunday: Closed</p>
+                <p>{BUSINESS.hours}</p>
               </div>
             </div>
 
