@@ -26,9 +26,12 @@ export const metadata: Metadata = {
 }
 
 const stats = [
-  { label: 'Serving West Kelowna', value: '10 Years' },
-  { label: 'Certified', value: '9x' },
-  { label: 'Happy Clients', value: '1500+' },
+  { label: 'Serving West Kelowna', value: 'Since 2016' },
+  { label: 'Certifications', value: '10' },
+  {
+    label: `From ${GOOGLE_REVIEW_COUNT} Google reviews`,
+    value: `${GOOGLE_RATING} stars`,
+  },
 ]
 
 const certifications = [
@@ -90,8 +93,8 @@ export default function AboutPage() {
                     natural-looking results that enhance your unique features.
                     Whether it&apos;s creating soft, feathered brows through
                     microblading..or designing subtle permanent eyeliner, every
-                    treatment is tailored to complement your natural beauty
-                    while ensuring lasting results.
+                    treatment is tailored to complement your natural beauty and
+                    to fade softly over time.
                   </p>
                 </div>
               </div>

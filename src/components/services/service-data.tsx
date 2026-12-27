@@ -172,9 +172,8 @@ export const lashServiceData: ServiceData = {
       price: '$80',
       description: (
         <>
-          Infused with keratin protein to support healthy new lash growth. A
-          natural curl and a beautiful result, with results lasting up to 12
-          weeks.
+          Infused with keratin protein. A natural curl and a beautiful result,
+          with results lasting up to 12 weeks.
         </>
       ),
     },
@@ -670,7 +669,7 @@ export const powderBrowsServiceData: ServiceData = {
 export const salineRemovalServiceData: ServiceData = {
   category: 'Permanent Makeup',
   cardDescription:
-    'A gentler, saline-based alternative to laser removal for PMU.\n\nI also offer Emergency PMU Removal (for permanent makeup that you want removed asap, that was done less than 72 hours ago) 98-99% success rate of full removal if done within 24 hours.',
+    'A laser-free, saline-based option for removing PMU.\n\nI also offer Emergency PMU Removal, for permanent makeup done less than 72 hours ago that you want removed asap. The sooner you come in, the better.',
   testimonialName: 'Nicola G',
   blogSlug: 'what-is-saline-tattoo-removal',
   cardTitle: 'Saline Tattoo & PMU Removal',
@@ -678,7 +677,7 @@ export const salineRemovalServiceData: ServiceData = {
   avoidHeading: 'Who Should Avoid Saline Tattoo Removal',
   avoidService: 'saline tattoo removal',
   shortDescription:
-    'Saline tattoo and PMU removal: a gentler alternative to laser removal.',
+    'Saline tattoo and PMU removal: a laser-free option for permanent makeup and small tattoos.',
   title: 'Saline Tattoo & PMU Removal',
   h1: 'Saline Tattoo and PMU Removal in Kelowna & West Kelowna',
   description:
@@ -690,23 +689,23 @@ export const salineRemovalServiceData: ServiceData = {
     '/services/permanent-makeup/permanent-makeup-removal-saline-before-after-01.jpg',
   duration: '90 minutes',
   results:
-    'Often requires more than one session (unless Emergency Removal, done less than 72 hours after fresh PMU, which can have up to 98% removal success rate after one session)',
+    'Often requires more than one session. Emergency Removal is for PMU done less than 72 hours ago, and the sooner you come in, the better',
   price: '$150',
   about: (
     <>
       If you&apos;re comparing laser eyebrow tattoo removal to other options,
-      here&apos;s the upfront answer: Saline removal lifts deep, stubborn
-      pigment out of the skin using a saline solution, and works well for all
-      PMU and small tattoos. It&apos;s a different process than laser, which
-      breaks pigment down with light energy. It&apos;s worth knowing the
-      difference before you book either.
+      here&apos;s the upfront answer: Saline removal lifts pigment out of the
+      skin using a saline solution, and I use it for PMU and small tattoos.
+      It&apos;s a different process than laser, which breaks pigment down with
+      light energy. It&apos;s worth knowing the difference before you book
+      either.
     </>
   ),
   bookingLabel: 'Book Appointment',
   benefits: (
     <div className="mx-auto max-w-2xl px-6">
       <ul className="list-disc space-y-2 pl-6">
-        <li>A gentler alternative to laser for PMU and small tattoos</li>
+        <li>An option for both PMU and small tattoos</li>
         <li>No laser equipment involved</li>
       </ul>
     </div>
@@ -894,7 +893,7 @@ export const toothGemsServiceData: ServiceData = {
   title: 'Swarovski Tooth Gems',
   h1: 'Swarovski Tooth Gems in Kelowna & West Kelowna',
   description:
-    'Tooth gems are a genuine Swarovski crystal applied directly to your tooth with dental-grade adhesive: no drilling, no damage to your enamel. At Brows on Point, a single tooth gem starts at $40, with options to add more or choose a shape like a butterfly tooth gem.',
+    'Tooth gems are a genuine Swarovski crystal applied directly to your tooth with dental-grade adhesive, with no drilling. At Brows on Point, a single tooth gem starts at $40, with options to add more or choose a shape like a butterfly tooth gem.',
   galleryImages: [
     '/services/smile/smile-tooth-gem-closeup-01.jpg',
     '/services/smile/smile-tooth-gem-closeup-02.jpg',
@@ -909,9 +908,9 @@ export const toothGemsServiceData: ServiceData = {
   about: (
     <>
       A tooth gem is a small piece of genuine Swarovski crystal bonded straight
-      onto your tooth&apos;s surface with a dental-grade adhesive. It&apos;s
-      fully reversible and doesn&apos;t require any drilling. Choose a classic
-      round crystal (in many various colours and sizes), Iridescent or
+      onto your tooth&apos;s surface with a dental-grade adhesive. There&apos;s
+      no drilling, and a dentist can remove it if you change your mind. Choose a
+      classic round crystal (in many various colours and sizes), Iridescent or
       Opal…placed wherever you&apos;d like a bit of sparkle to your smile.
     </>
   ),
@@ -920,7 +919,7 @@ export const toothGemsServiceData: ServiceData = {
     <div className="mx-auto max-w-2xl px-6">
       <ul className="list-disc space-y-2 pl-6">
         <li>Genuine Swarovski crystal</li>
-        <li>No drilling, fully reversible</li>
+        <li>No drilling, and a dentist can remove it</li>
         <li>Quick appointment, immediate results</li>
       </ul>
     </div>
@@ -992,8 +991,9 @@ export const toothGemsServiceData: ServiceData = {
           and I can replace it
         </li>
         <li>
-          If you ever want a gem removed for good, have a dentist take it off so
-          the remaining adhesive is polished away without damaging your enamel
+          If you ever want a gem removed for good, have a dentist take it off
+          and polish away the remaining adhesive. Prying it off yourself can
+          damage your enamel
         </li>
       </ul>
     </div>
@@ -1003,7 +1003,7 @@ export const toothGemsServiceData: ServiceData = {
 export const teethWhiteningServiceData: ServiceData = {
   category: 'Smile Services',
   cardDescription:
-    'Professional in-studio teeth whitening, plus hybrid options for those slightly sensitive.',
+    'Professional in-studio teeth whitening, with Basic, Ultra and 24k gold options.',
   testimonialName: 'Tina H',
   blogSlug: 'what-is-professional-teeth-whitening',
   slug: 'teeth-whitening',
@@ -1014,7 +1014,7 @@ export const teethWhiteningServiceData: ServiceData = {
   title: 'Teeth Whitening',
   h1: 'Teeth Whitening in Kelowna & West Kelowna',
   description:
-    'Brows on Point offers professional, in-office teeth whitening with a Basic and an Ultra session length, plus a 24k gold option for sensitive teeth.',
+    'Brows on Point offers professional, in-office teeth whitening with a Basic and an Ultra session length, plus a 24k gold option made without hydrogen peroxide or carbamide peroxide.',
   galleryImages: [
     '/services/smile/smile-teeth-whitening-basic-before-after-01.jpg',
     '/services/smile/smile-teeth-whitening-ultra-before-after-01.jpg',
@@ -1032,10 +1032,10 @@ export const teethWhiteningServiceData: ServiceData = {
   serviceOptionsHeading: 'Choose Your Whitening',
   about: (
     <>
-      Professional, cosmetic teeth whitening uses a stronger whitening agent
-      than at-home strips, so results show up in one session instead of weeks of
-      daily treatments. Basic and Ultra sessions differ in treatment time, and I
-      also offer a 24k gold whitening option built for the most sensitive teeth.
+      Professional, cosmetic teeth whitening in my studio, with results you can
+      see after one appointment. Basic and Ultra sessions differ in treatment
+      time, and I also offer a 24k gold whitening option made without hydrogen
+      peroxide or carbamide peroxide.
     </>
   ),
   bookingLabel: 'Book Appointment',
@@ -1061,9 +1061,10 @@ export const teethWhiteningServiceData: ServiceData = {
       price: '$99',
       description: (
         <>
-          A gentler gold-infused option, built for sensitive teeth. See my{' '}
+          A gold-infused option made without hydrogen peroxide or carbamide
+          peroxide. See my{' '}
           <Link href="/sensitive-teeth-whitening" className="underline">
-            sensitive teeth whitening page
+            24k gold whitening page
           </Link>{' '}
           for details.
         </>
@@ -1114,7 +1115,7 @@ export const teethWhiteningServiceData: ServiceData = {
 export const sensitiveTeethWhiteningServiceData: ServiceData = {
   category: 'Smile Services',
   cardDescription:
-    'A gentler whitening option built for clients with the most sensitive teeth.',
+    'A gold-infused whitening option made without hydrogen peroxide or carbamide peroxide.',
   testimonialName: 'Shanise S',
   blogSlug: 'what-is-24k-gold-teeth-whitening',
   cardTitle: '24K Gold Whitening',
@@ -1122,11 +1123,11 @@ export const sensitiveTeethWhiteningServiceData: ServiceData = {
   avoidHeading: 'Who Should Avoid 24K Gold Teeth Whitening',
   avoidService: '24k gold teeth whitening',
   shortDescription:
-    '24k gold teeth whitening, built for clients with sensitive teeth.',
-  title: '24K Gold Whitening for Sensitive Teeth',
+    '24k gold teeth whitening, made without hydrogen peroxide or carbamide peroxide.',
+  title: '24K Gold Teeth Whitening',
   h1: '24K Gold Teeth Whitening in Kelowna & West Kelowna',
   description:
-    "If regular whitening leaves your teeth feeling sensitive, Brows on Point's 24k gold whitening option is designed with sensitive teeth in mind: the same in-office professional whitening, in a gentler formula.",
+    "Brows on Point's 24k gold teeth whitening is an in-studio cosmetic whitening option with a gold-infused formula, made without hydrogen peroxide or carbamide peroxide.",
   galleryImages: [
     '/services/smile/smile-teeth-whitening-before-after-01.jpg',
     '/services/smile/smile-teeth-whitening-basic-before-after-04.jpg',
@@ -1140,19 +1141,17 @@ export const sensitiveTeethWhiteningServiceData: ServiceData = {
   price: '$99',
   about: (
     <>
-      {/* OWNER: "sensitive teeth" wording is a therapeutic-style claim that
-          Health Canada doesn't allow for cosmetic whitening (Open Question 13). */}
-      My 24k gold whitening option answers the most common question about
-      sensitive-teeth whitening: it uses the same professional, in-office
-      process as my Basic and Ultra sessions, formulated to be gentler on the
-      most sensitive of teeth.
+      My 24k gold whitening follows the same in-studio process as my Basic and
+      Ultra sessions, with a gold-infused formula made without hydrogen peroxide
+      or carbamide peroxide. If your teeth are sensitive, tell me before you
+      book and check with your dentist first.
     </>
   ),
   bookingLabel: 'Book Appointment',
   benefits: (
     <div className="mx-auto max-w-2xl px-6">
       <ul className="list-disc space-y-2 pl-6">
-        <li>Built for clients with sensitive teeth</li>
+        <li>Made without hydrogen peroxide or carbamide peroxide</li>
         <li>Visible results in a single appointment</li>
       </ul>
     </div>
@@ -1179,7 +1178,7 @@ export const sensitiveTeethWhiteningServiceData: ServiceData = {
     <div className="mx-auto max-w-2xl px-6">
       <ul className="list-disc space-y-2 pl-6">
         <li>Avoid staining foods and drinks for 48 hours</li>
-        <li>Use a sensitivity-friendly toothpaste to maintain results</li>
+        <li>Use a whitening-safe toothpaste to maintain results</li>
       </ul>
     </div>
   ),
@@ -1195,12 +1194,12 @@ export const rfSkinTighteningData: ServiceData = {
   avoidHeading: 'Who Should Avoid RF Skin Tightening',
   avoidService: 'RF skin tightening',
   shortDescription:
-    'RF skin tightening: a non-invasive treatment for face, neck, and body using a 40k ultrasonic machine.',
+    'RF skin tightening: a non-invasive treatment for the face, neck and jowls using a 40k ultrasonic machine.',
   cardTitle: 'Skin Tightening',
   title: 'Skin Tightening Treatment',
   h1: 'RF Skin Tightening in Kelowna & West Kelowna',
   description:
-    'RF skin tightening uses radiofrequency energy to gently heat the deeper layers of skin, encouraging your body to produce more collagen so skin looks firmer over time. At Brows on Point in West Kelowna, treatment is done with a 40k ultrasonic RF machine that combines skin tightening with ultrasonic exfoliation in one session.',
+    'RF skin tightening uses radiofrequency energy to gently heat the deeper layers of skin, so skin looks and feels firmer over a course of treatments. At Brows on Point in West Kelowna, treatment is done with a 40k ultrasonic RF machine that combines skin tightening with ultrasonic exfoliation in one session.',
   galleryImages: [
     '/services/skin-tightening/skin-tightening-treatment-closeup-01.jpg',
   ],
@@ -1212,8 +1211,8 @@ export const rfSkinTighteningData: ServiceData = {
   about: (
     <>
       Radio frequency skin tightening, also called an RF facial, is a
-      non-invasive technique to firm and lift the skin&apos;s texture without
-      any downtime.
+      non-invasive technique for skin that looks firmer and smoother, with
+      little to no downtime.
     </>
   ),
   bookingLabel: 'Book Appointment',
@@ -1221,10 +1220,9 @@ export const rfSkinTighteningData: ServiceData = {
     <div className="mx-auto max-w-2xl px-6">
       <ul className="list-disc space-y-2 pl-6">
         <li>Visibly firmer-looking skin over a course of treatments</li>
-        <li>Stimulates natural collagen production</li>
         <li>Deep ultrasonic exfoliation and cleansing in the same session</li>
         <li>Improves overall skin tone and texture</li>
-        <li>Non-invasive, no downtime</li>
+        <li>Non-invasive, little to no downtime</li>
       </ul>
     </div>
   ),

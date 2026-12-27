@@ -1,0 +1,216 @@
+{
+  "_readme": "Machine copy of the Facts Master (Google Sheet). The sheet is the master: change a fact there first, then here. scripts/check-claims.mjs fails the build when site copy disagrees with this file. See facts/README.md.",
+  "source": "https://docs.google.com/spreadsheets/d/1pcJwrOjzUuEEjF0Db5oKnm7X9Z1wOdO-s6B9HcU3_Vs/edit",
+  "updated": "2026-12-27",
+  "identity": {
+    "name": "Brows on Point",
+    "owner": "Jamie Dulyk",
+    "since": "2016",
+    "street": "3344 Sundance Drive",
+    "postalCode": "V4T 1S5",
+    "phone": "(250) 801-6864",
+    "email": "Browsonpointkelowna@gmail.com",
+    "bookingUrl": "https://app.acuityscheduling.com/schedule/80157a74",
+    "googleRating": 4.9,
+    "googleReviewCount": 144,
+    "certifications": 10
+  },
+  "generalPrices": [
+    { "label": "Permanent makeup booking fee", "amounts": [50], "fact": "F016" }
+  ],
+  "allowedPercentages": [
+    {
+      "values": ["25-50", "25", "50"],
+      "meaning": "Powder brow fading after the first session",
+      "fact": "F045"
+    }
+  ],
+  "services": {
+    "lash-lift-and-tint": {
+      "match": "lash lift|keratin|\\bbomb\\b|korean",
+      "lasts": ["6-12 weeks"],
+      "prices": [
+        {
+          "label": "Keratin",
+          "match": "keratin",
+          "amounts": [80],
+          "fact": "F019"
+        },
+        {
+          "label": "BOMB",
+          "match": "\\bbomb\\b",
+          "amounts": [75],
+          "fact": "F019"
+        },
+        {
+          "label": "Korean",
+          "match": "korean",
+          "amounts": [85],
+          "fact": "F019"
+        }
+      ]
+    },
+    "lash-tinting": {
+      "match": "(lash|eyelash) tint",
+      "lasts": ["3-6 weeks"],
+      "prices": [
+        {
+          "label": "Lash tint",
+          "match": "lash tint(ing)?",
+          "amounts": [25],
+          "fact": "F020"
+        }
+      ]
+    },
+    "brow-tint-and-shape": {
+      "match": "brow tint|eyebrow shaping|brow shaping",
+      "lasts": ["3-6 weeks"],
+      "prices": [
+        {
+          "label": "Brow tint and shape",
+          "match": "brow tint(ing)?",
+          "amounts": [25],
+          "fact": "F021"
+        }
+      ]
+    },
+    "microblading": {
+      "match": "microblading",
+      "lasts": ["1-2 years"],
+      "prices": [
+        {
+          "label": "Microblading (first visit, touch-up, first-year total, colour boost)",
+          "match": "microblading",
+          "amounts": [275, 100, 375, 170],
+          "fact": "F022"
+        }
+      ]
+    },
+    "powder-brows": {
+      "match": "powder (eye)?brow",
+      "lasts": ["2-3 years"],
+      "prices": [
+        {
+          "label": "Powder brows (first visit, touch-up, first-year total)",
+          "match": "powder (eye)?brows?",
+          "amounts": [300, 125, 425],
+          "fact": "F024"
+        }
+      ]
+    },
+    "permanent-eyeliner": {
+      "match": "eyeliner|lash line enhancement",
+      "lasts": ["2-3 years"],
+      "prices": [
+        {
+          "label": "Upper lash line (first visit, touch-up)",
+          "match": "upper",
+          "amounts": [199, 135],
+          "fact": "F026"
+        },
+        {
+          "label": "Lower eyeliner (first visit, touch-up)",
+          "match": "lower",
+          "amounts": [120, 100],
+          "fact": "F026"
+        },
+        {
+          "label": "Top and bottom together (first visit, touch-up)",
+          "match": "(top|upper) and (bottom|lower)|both",
+          "amounts": [320, 180],
+          "fact": "F026"
+        }
+      ]
+    },
+    "saline-tattoo-removal": {
+      "match": "saline|removal",
+      "lasts": [],
+      "prices": [
+        {
+          "label": "Saline removal, including emergency removal",
+          "match": "saline( tattoo)?( removal)?",
+          "amounts": [150],
+          "fact": "F027"
+        }
+      ]
+    },
+    "teeth-whitening": {
+      "match": "whitening",
+      "lasts": ["6 months"],
+      "prices": [
+        {
+          "label": "Basic",
+          "match": "\\bbasic\\b",
+          "amounts": [99],
+          "fact": "F028"
+        },
+        {
+          "label": "Ultra",
+          "match": "\\bultra\\b",
+          "amounts": [145],
+          "fact": "F028"
+        },
+        {
+          "label": "24K gold",
+          "match": "24k( gold)?",
+          "amounts": [99],
+          "fact": "F029"
+        }
+      ]
+    },
+    "sensitive-teeth-whitening": {
+      "match": "24k",
+      "lasts": ["6 months"],
+      "prices": [
+        {
+          "label": "24K gold",
+          "match": "24k( gold)?",
+          "amounts": [99],
+          "fact": "F029"
+        }
+      ]
+    },
+    "tooth-gems": {
+      "match": "\\bgems?\\b",
+      "lasts": ["6-24 months"],
+      "prices": [
+        {
+          "label": "First gem, 2nd and 3rd, 4th onward",
+          "match": "(tooth )?gems?",
+          "amounts": [40, 20, 5],
+          "fact": "F030"
+        }
+      ]
+    },
+    "skin-tightening": {
+      "match": "skin tightening|radio ?frequency|\\bRF\\b",
+      "lasts": [],
+      "prices": [
+        {
+          "label": "Single session, package of 3",
+          "match": "skin tightening",
+          "amounts": [75, 190],
+          "fact": "F031"
+        }
+      ]
+    },
+    "training": {
+      "match": "training|course",
+      "lasts": [],
+      "prices": [
+        {
+          "label": "Lash lift training",
+          "match": "lash lift training",
+          "amounts": [500],
+          "fact": "F032"
+        },
+        {
+          "label": "Teeth whitening training",
+          "match": "whitening training",
+          "amounts": [550],
+          "fact": "F032"
+        }
+      ]
+    }
+  }
+}

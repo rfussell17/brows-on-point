@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/sensitive-teeth-whitening' },
   openGraph: ogMeta(
     '/og/sensitive-teeth-whitening-og_brows-on-point.jpg',
-    '24K Gold Whitening for Sensitive Teeth',
+    '24K Gold Teeth Whitening',
     '/sensitive-teeth-whitening',
   ),
 }
