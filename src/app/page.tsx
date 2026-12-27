@@ -19,10 +19,11 @@ import {
 import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: {
-    absolute: 'Brows on Point | Lash, Brow & PMU Studio in West Kelowna',
+    absolute:
+      'Brows on Point | Lash Lifts, Brows & Permanent Makeup in Kelowna',
   },
   description:
-    'West Kelowna studio for brow tinting, lash lifts, microblading, powder brows, permanent eyeliner, tooth gems, RF skin tightening and teeth whitening.',
+    'Lash lifts, brow tinting, microblading, powder brows, permanent eyeliner and teeth whitening for Kelowna, by Jamie at her West Kelowna studio. Book online.',
   alternates: { canonical: '/' },
   openGraph: ogMeta('/og/brows-on-point-og.jpg', 'Brows on Point', '/'),
 }

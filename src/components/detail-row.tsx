@@ -1,39 +1,77 @@
+import {
+  browTintWaxShapeData,
+  lashAndBrowTintingServiceData,
+  lashServiceData,
+  microbladingServiceData,
+  permanentEyelinerServiceData,
+  powderBrowsServiceData,
+  rfSkinTighteningData,
+  salineRemovalServiceData,
+  sensitiveTeethWhiteningServiceData,
+  teethWhiteningServiceData,
+  toothGemsServiceData,
+  type ServiceData,
+} from '@/components/services/service-data'
 import Link from 'next/link'
 
-const services = [
+/**
+ * One short section per main service, each linking to its own page. Prices come
+ * from the service data so they can't drift; `price` overrides only the ones
+ * that are too long to show here.
+ */
+const services: Array<{
+  service: ServiceData
+  name: string
+  price?: string
+  description: string
+}> = [
   {
-    name: 'Lashes',
-    description: [
-      'Achieve a flawless, lifted and lasting lash result with my lash lift and tint services!',
-      'By lifting and curling the lashes from the bottom up, giving the lashes a longer appearance without the need of damaging lash curlers or daily mascara!',
-      'Perfect for clients looking to boost their natural lashes without damaging extensions.',
-    ],
-    href: '/services',
+    service: lashServiceData,
+    name: 'Lash Lift and Tint',
+    description:
+      'My specialty. I lift and curl your natural lashes from the root, then tint them darker, with no extensions and no daily curling. Choose Keratin for a natural curl, my signature BOMB lift for more drama, or Korean for a softer, more relaxed curl. The tint is always included, and results last 6-12 weeks.',
   },
   {
-    name: 'Brows',
-    description: [
-      'Get beautifully shaped and tinted brows, or go semi-permanent with microblading and powder brows.',
-      'Whether it’s a subtle enhancement or a bold statement, I ensure you will have one less thing to worry about in your morning routine.',
-      'Get up and go!',
-    ],
-    href: '/services',
+    service: browTintWaxShapeData,
+    name: 'Eyebrow Tinting and Shaping',
+    description:
+      'A tint darkens and defines your own brow hair, and I shape the line with a fine blade in the same appointment. There are no needles and no downtime, and the tint holds for 3-6 weeks. It’s an easy way to try a fuller brow before you think about permanent makeup.',
   },
   {
-    name: 'Permanent Makeup',
-    description: [
-      'Make your daily get-ready routine a little easier! Depending on the service, results can last 1-3 years!',
-      'Achieve a natural/soft result, or something bold/defined that saves you time every day.',
-    ],
-    href: '/services',
+    service: microbladingServiceData,
+    name: 'Microblading',
+    description:
+      'I use a fine hand tool to draw hair-like strokes that follow your natural growth. It suits brows that are sparse, uneven or over-tweezed. We map and agree on the shape before any pigment goes in, and results last 1-2 years.',
   },
   {
-    name: 'Smile Services',
-    description: [
-      'Brighten your smile with teeth whitening, or add a bit of sparkle with genuine Swarovski tooth gems.',
-    ],
-    href: '/services',
+    service: powderBrowsServiceData,
+    name: 'Powder Brows',
+    description:
+      'Soft, shaded colour across the whole brow, a lot like brow powder or pomade that’s already on when you wake up. It works well on oily and combination skin, and it’s a good fit if you fill your brows in every day. Results last 2-3 years.',
   },
+  {
+    service: permanentEyelinerServiceData,
+    name: 'Permanent Eyeliner',
+    // The lower liner on its own costs less than the $199 in the service data.
+    price: 'Upper $199, lower $120',
+    description:
+      'A thin line tattooed right where your lashes grow, for soft, subtle definition that stays put through swimming and workouts. Choose an upper lash line enhancement or a lower eyeliner. Results last 2-3 years.',
+  },
+  {
+    service: teethWhiteningServiceData,
+    name: 'Teeth Whitening',
+    price: 'From $99',
+    description:
+      'In-studio cosmetic whitening, with results you can see after one session. Choose a Basic or longer Ultra session, or ask me about the 24K gold option. Results last up to 6 months.',
+  },
+]
+
+const moreServices: Array<{ service: ServiceData; name: string }> = [
+  { service: lashAndBrowTintingServiceData, name: 'Lash tinting' },
+  { service: toothGemsServiceData, name: 'Swarovski tooth gems' },
+  { service: sensitiveTeethWhiteningServiceData, name: '24K gold whitening' },
+  { service: salineRemovalServiceData, name: 'Saline tattoo and PMU removal' },
+  { service: rfSkinTighteningData, name: 'RF skin tightening' },
 ]
 
 interface DetailRowProps {
@@ -51,31 +89,52 @@ const DetailRow: React.FC<DetailRowProps> = ({ bgVariant = 'primary' }) => {
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-4xl lg:mx-0">
           <h2 className="text-heading text-light">Less to Do in the Morning</h2>
-          <p className="mt-6 text-gray-100">
+          <p className="mt-6 text-body text-gray-100">
             Most of what I do has one goal: you wake up already looking put
-            together. That could be a lash lift that lasts 6-12 weeks, or
-            permanent makeup that lasts 1-3 years. Here’s a closer look:
+            together. Clients come to me from Kelowna, West Kelowna, Peachland
+            and Lake Country for lashes, brows and permanent makeup. Here’s a
+            closer look:
           </p>
         </div>
-        <div className="mx-auto mt-16 max-w-xl sm:mt-20 lg:mt-24 lg:max-w-none">
-          <dl className="grid max-w-xl grid-cols-1 gap-x-12 gap-y-16 lg:max-w-none lg:grid-cols-2">
-            {services.map((service) => (
-              <div key={service.name} className="flex flex-col">
-                <dt className="rounded-xl bg-primary-800 px-2 py-2 text-center text-body font-semibold text-light ring-1 ring-secondary-700">
-                  {service.name}
-                </dt>
-                <dd className="mt-4 flex flex-auto flex-col text-body text-gray-100">
-                  <p className="flex-auto">{service.description.join(' ')}</p>
-                  <p className="mt-4">
-                    <Link href={service.href} className="text-body text-light">
-                      <strong>View {service.name}</strong>
-                      <span aria-hidden="true"> →</span>
-                    </Link>
-                  </p>
-                </dd>
-              </div>
+        <div className="mx-auto mt-16 grid max-w-xl grid-cols-1 gap-x-12 gap-y-14 lg:mx-0 lg:max-w-none lg:grid-cols-2">
+          {services.map(({ service, name, price, description }) => (
+            <section
+              key={service.slug}
+              className="flex flex-col border-t border-secondary-700 pt-6"
+            >
+              <h3 className="text-lead font-semibold text-light">{name}</h3>
+              <p className="mt-1 text-body text-secondary-300">
+                {price ?? service.price}
+              </p>
+              <p className="mt-4 flex-auto text-body text-gray-100">
+                {description}
+              </p>
+              <p className="mt-4">
+                <Link
+                  href={`/${service.slug}`}
+                  className="text-body font-semibold text-light"
+                >
+                  More about {name.toLowerCase()}
+                  <span aria-hidden="true"> →</span>
+                </Link>
+              </p>
+            </section>
+          ))}
+        </div>
+        <div className="mx-auto mt-16 max-w-xl lg:mx-0 lg:max-w-none">
+          <h3 className="text-lead font-semibold text-light">I also offer</h3>
+          <ul className="mt-4 flex flex-col gap-x-8 gap-y-3 sm:flex-row sm:flex-wrap">
+            {moreServices.map(({ service, name }) => (
+              <li key={service.slug}>
+                <Link
+                  href={`/${service.slug}`}
+                  className="text-body text-light underline decoration-secondary-500 underline-offset-4"
+                >
+                  {name}
+                </Link>
+              </li>
             ))}
-          </dl>
+          </ul>
         </div>
       </div>
     </div>

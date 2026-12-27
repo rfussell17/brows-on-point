@@ -29,7 +29,7 @@ const Hero: React.FC<HeroProps> = ({ bgVariant = 'light' }) => {
           <div className="relative px-6 py-16 sm:py-20 lg:px-8 lg:py-0 lg:pr-0">
             <div className="mx-auto max-w-2xl lg:mx-0 lg:max-w-xl">
               <h1 className="sr-only">
-                Brows on Point: Lash, Brow &amp; Permanent Makeup Studio in West
+                Lash Lifts, Brows &amp; Permanent Makeup in Kelowna and West
                 Kelowna
               </h1>
               {isDark ? (
@@ -61,8 +61,9 @@ const Hero: React.FC<HeroProps> = ({ bgVariant = 'light' }) => {
                 Lash lifts are my specialty: Keratin, Korean or my signature
                 BOMB lift. I also do brow tinting, microblading, powder brows,
                 permanent eyeliner and teeth whitening at my West Kelowna
-                studio. I&apos;ll walk you through every step, so you feel
-                comfortable from start to finish.
+                studio, just across the bridge from Kelowna. I&apos;ll walk you
+                through every step, so you feel comfortable from start to
+                finish.
               </p>
               <Link
                 href={GOOGLE_REVIEWS_URL}
@@ -83,7 +84,7 @@ const Hero: React.FC<HeroProps> = ({ bgVariant = 'light' }) => {
                   className={
                     isDark
                       ? 'rounded-md bg-accent px-3.5 py-2.5 text-body font-semibold text-accent-ink shadow-sm hover:bg-accent-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light'
-                      : 'hover:opacity-90 rounded-md bg-primary px-3.5 py-2.5 text-body font-semibold text-light shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary'
+                      : 'rounded-md bg-primary px-3.5 py-2.5 text-body font-semibold text-light shadow-sm hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary'
                   }
                 >
                   Book Now
