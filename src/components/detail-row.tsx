@@ -52,15 +52,13 @@ const services: Array<{
   {
     service: permanentEyelinerServiceData,
     name: 'Permanent Eyeliner',
-    // The lower liner on its own costs less than the $199 in the service data.
-    price: 'Upper $199, lower $120',
+    price: 'Upper $199, lower $120, both $320',
     description:
-      'A thin line tattooed right where your lashes grow, for soft, subtle definition that stays put through swimming and workouts. Choose an upper lash line enhancement or a lower eyeliner. Results last 2-3 years.',
+      'A thin line tattooed right where your lashes grow, for soft, subtle definition that stays put through swimming and workouts. Choose an upper lash line enhancement, a lower eyeliner, or both. Results last 2-3 years.',
   },
   {
     service: teethWhiteningServiceData,
     name: 'Teeth Whitening',
-    price: 'From $99',
     description:
       'In-studio cosmetic whitening, with results you can see after one session. Choose a Basic or longer Ultra session, or ask me about the 24K gold option. Results last up to 6 months.',
   },
