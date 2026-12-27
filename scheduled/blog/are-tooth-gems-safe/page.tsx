@@ -20,7 +20,7 @@ export default function AreToothGemsSafePage() {
       postMeta={postMeta}
       tldr={{
         summary:
-          'Professionally applied tooth gems are bonded to the tooth surface with a dental adhesive, with no drilling. The main risks are plaque collecting around the gem and enamel damage from DIY glues or careless removal. Healthy teeth, good brushing and dentist removal keep the risk low.',
+          'Professionally applied tooth gems are bonded to the tooth surface with a dental adhesive, with no drilling. The main risks are plaque collecting around the gem and enamel damage from DIY glues or careless removal. Start with a healthy tooth, brush well around the gem, and have a dentist remove it.',
         points: [
           'Bonded to the surface, no drilling',
           'Skip DIY kits and household glues',
@@ -28,24 +28,36 @@ export default function AreToothGemsSafePage() {
           'Have a dentist remove it for good',
         ],
       }}
-      relatedPosts={[{ title: 'Swarovski Tooth Gems', href: '/tooth-gems' }]}
+      relatedPosts={[
+        { title: 'Swarovski Tooth Gems', href: '/tooth-gems' },
+        {
+          title: 'How Long Does Teeth Whitening Last?',
+          href: '/blog/how-long-does-teeth-whitening-last',
+        },
+      ]}
     >
       <p>
         Tooth gems are such a fun, easy way to add a little sparkle to your
         smile, and “are they safe for my teeth?” is a fair question to ask
-        before you book. Here’s the honest answer: a professionally applied gem
-        on a healthy tooth is low risk. Most problems come from DIY kits, poor
-        hygiene around the gem, or prying it off at home. Here’s what dental
-        sources say, and how I keep the risk low in my studio.
+        before you book. Here’s the honest answer: no gem is risk-free. A
+        Cleveland Clinic dentist says the risk of harm is low when a
+        professional applies it, but that it can still damage your teeth (
+        <a
+          href="https://health.clevelandclinic.org/are-tooth-gems-safe"
+          {...ext}
+        >
+          Cleveland Clinic
+        </a>
+        ). Here’s what those risks are, and what you can do about them.
       </p>
 
       <h2 id="what-are-they">What is a tooth gem?</h2>
       <p>
         A tooth gem is a small crystal bonded onto the front surface of a tooth.
         I use genuine Swarovski crystal, applied with a dental-grade adhesive
-        and set with a curing light. There’s no drilling, and the tooth isn’t
-        reshaped. Choose a classic round crystal in lots of colours and sizes,
-        iridescent or opal, placed wherever you’d like a bit of sparkle.
+        and set with a curing light. There’s no drilling. Choose a classic round
+        crystal in lots of colours and sizes, iridescent or opal, placed
+        wherever you’d like a bit of sparkle.
       </p>
 
       <PhotoPair
@@ -63,18 +75,17 @@ export default function AreToothGemsSafePage() {
 
       <h2 id="enamel">Do tooth gems damage enamel?</h2>
       <p>
-        Applying a gem doesn’t involve drilling or changing the tooth. Cleveland
-        Clinic notes that, generally, the tooth doesn’t have to be altered to
-        prepare it for a gem, but it also lists enamel damage, chipping and
-        discolouration among the possible risks (
+        They can. Cleveland Clinic notes that, generally, the tooth doesn’t have
+        to be changed to prepare it for a gem, but it also lists enamel damage,
+        chipping and discolouration among the possible risks (
         <a
           href="https://health.clevelandclinic.org/are-tooth-gems-safe"
           {...ext}
         >
           Cleveland Clinic
         </a>
-        ). Most of that risk comes from the wrong materials, poor technique, or
-        prying a gem off yourself.
+        ). Never pry a gem off yourself. Some dentists don’t recommend tooth
+        gems at all, so if you’re unsure, ask yours first.
       </p>
 
       <h2 id="diy">Are DIY tooth gem kits safe?</h2>
@@ -114,17 +125,17 @@ export default function AreToothGemsSafePage() {
       <h2 id="plaque">Can tooth gems cause cavities?</h2>
       <p>
         A gem creates a little edge where food and plaque can collect. Both
-        Cleveland Clinic and University of Utah Health flag this as the main
-        ongoing risk (
+        Cleveland Clinic and University of Utah Health warn that this can lead
+        to decay (
         <a
           href="https://healthcare.utah.edu/healthfeed/2023/05/tooth-gems-are-they-safe-your-teeth"
           {...ext}
         >
           University of Utah Health
         </a>
-        ). The fix is simple: brush gently around the gem with a soft-bristled
-        toothbrush, keep flossing the teeth next to it, and keep up with your
-        regular dental checkups.
+        ). To help prevent that, brush gently around the gem with a
+        soft-bristled toothbrush, keep flossing the teeth next to it, and keep
+        up with your regular dental checkups.
       </p>
 
       <h3>Check with your dentist first if</h3>
@@ -163,12 +174,19 @@ export default function AreToothGemsSafePage() {
         can replace it.
       </p>
 
+      <h2 id="how-long">How long do tooth gems last?</h2>
+      <p>
+        In my studio, gems typically last 6 to 24 months with proper care. It’s
+        hard to predict exactly, because your oral hygiene and your mouth’s own
+        chemistry both play a part.
+      </p>
+
       <h2 id="removal">How are tooth gems removed?</h2>
       <p>
         Gems can come off on their own over time. If you want one removed for
-        good, have a dentist take it off, so the remaining adhesive is polished
-        away without harming your enamel. Cleveland Clinic describes the same
-        approach: special tools to remove the gem and adhesive, then polishing (
+        good, have a dentist take it off, so the leftover adhesive is polished
+        away properly. Cleveland Clinic describes the same approach: special
+        tools to take off the gem, then polishing (
         <a
           href="https://health.clevelandclinic.org/are-tooth-gems-safe"
           {...ext}
@@ -180,10 +198,10 @@ export default function AreToothGemsSafePage() {
 
       <h2 id="book">Thinking about a gem?</h2>
       <p>
-        I apply Swarovski tooth gems in my West Kelowna studio, for clients
-        across Kelowna, Peachland and Lake Country. For shapes, colours and
-        pricing, see{' '}
-        <Link href="/tooth-gems">Swarovski tooth gems in West Kelowna</Link>.
+        A single gem is $40. My studio is in West Kelowna, just across the
+        bridge from Kelowna, and I see clients from Peachland and Lake Country
+        too. For colours, sizes and pricing for more than one, see{' '}
+        <Link href="/tooth-gems">Swarovski tooth gems in Kelowna</Link>.
       </p>
     </BlogPostLayout>
   )

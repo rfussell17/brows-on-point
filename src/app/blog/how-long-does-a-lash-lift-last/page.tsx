@@ -2,6 +2,7 @@
 // (docs/BLOG-VOICE.md). Facts from the Facts Master and the live service pages.
 import { CompareTable, PhotoPair } from '@/components/blog/article'
 import { BlogPostLayout } from '@/components/blog/blog-post-layout'
+import { PostLink } from '@/components/blog/post-link'
 import { Link } from '@/components/link'
 import { createPostMetadata } from '@/lib/blog-metadata'
 import { blogPosts } from '@/lib/blog-posts'
@@ -20,7 +21,7 @@ export default function HowLongDoesALashLiftLastPage() {
       postMeta={postMeta}
       tldr={{
         summary:
-          'A lash lift and tint typically lasts 6 to 12 weeks. The curl doesn’t wear off so much as grow out, because every lash sheds and is replaced on its own natural cycle. Your aftercare in the first 48 hours and the lift you choose both decide where you land in that range.',
+          'A lash lift and tint typically lasts 6 to 12 weeks. The curl doesn’t wear off so much as grow out, because every lash sheds and is replaced on its own natural cycle. Your own lash cycle and your aftercare in the first 48 hours decide where you land in that range.',
         points: [
           'Typical result: 6 to 12 weeks',
           'The lift grows out with your natural lash cycle',
@@ -31,30 +32,37 @@ export default function HowLongDoesALashLiftLastPage() {
       relatedPosts={[
         { title: 'Lash Lift and Tint', href: '/lash-lift-and-tint' },
         {
-          title: 'How to Make Your Lash Lift and Tint Last Longer',
+          title: 'Lash Lift Aftercare: How to Make Yours Last Longer',
           href: '/blog/lash-lift-aftercare-tips',
+        },
+        {
+          title: 'Keratin vs BOMB vs Korean Lash Lift',
+          href: '/blog/keratin-lash-lift',
+        },
+        {
+          title: 'Lash Lift vs Lash Extensions',
+          href: '/blog/lash-lift-vs-lash-extensions',
         },
       ]}
     >
       <p>
-        This is the question I get asked the most, usually while you’re still
-        lying on my bed with your eyes closed! Here’s the honest answer: a lash
-        lift and tint typically lasts <strong>6 to 12 weeks</strong>. Where you
-        land in that range comes down to your natural lashes, the lift you
-        choose, and what you do in the first two days after your appointment.
+        Lash lifts are my specialty, so let’s settle this one properly. Here’s
+        the honest answer: a lash lift and tint typically lasts{' '}
+        <strong>6 to 12 weeks</strong>. Where you land in that range comes down
+        mostly to your natural lash cycle and what you do in the first two days
+        after your appointment.
       </p>
 
-      <h2 id="how-long">How long does a lash lift last?</h2>
+      <h2 id="when-to-rebook">How do I know when my lift is done?</h2>
       <p>
         A lash lift doesn’t “drop” on a set date. Each lifted lash eventually
         sheds, and a new, straight lash grows in its place. Over a few weeks the
         mix of lifted and new lashes shifts, and that’s when you’ll notice it’s
-        time to rebook. Most of my clients come back somewhere between 6 and 12
-        weeks.
+        time to rebook.
       </p>
       <p>
-        So if a friend tells you hers lasted 12 weeks and yours looks ready at
-        7, that’s not a bad lift. It’s just your lashes doing their own thing.
+        So if your friend’s lift lasted 12 weeks and yours looks ready at 7,
+        that’s not a bad lift. It’s just your lashes doing their own thing.
       </p>
 
       <PhotoPair
@@ -90,17 +98,16 @@ export default function HowLongDoesALashLiftLastPage() {
           the root and tinted. This is your “I woke up like this!” moment.
         </li>
         <li>
-          <strong>Days 1–2: The curl is still setting.</strong> No water, steam,
-          heat or rubbing. This is the window that decides how long your lift
-          holds.
+          <strong>Days 1 to 2: The curl is still setting.</strong> No water,
+          steam, heat or rubbing. This window matters most.
         </li>
         <li>
-          <strong>Weeks 3–6: New lashes start to show.</strong> A few straight
-          new lashes grow in among the lifted ones. Totally normal.
+          <strong>Weeks 3 to 6: New lashes start to show.</strong> A few
+          straight new lashes grow in among the lifted ones. Totally normal.
         </li>
         <li>
-          <strong>Weeks 6–12: Time to rebook.</strong> Enough lashes have cycled
-          through that the lift looks mixed. Most clients rebook here.
+          <strong>Weeks 6 to 12: Time to rebook.</strong> Enough lashes have
+          cycled through that the lift looks mixed.
         </li>
       </ul>
 
@@ -119,8 +126,9 @@ export default function HowLongDoesALashLiftLastPage() {
 
       <h2 id="which-lift">Which lash lift lasts the longest?</h2>
       <p>
-        I offer three versions in my studio, and they each give a slightly
-        different curl. Every one of them includes a tint.
+        There’s no clear winner. All three of my lifts typically last 6 to 12
+        weeks, so choose by the curl you want. Every one of them includes a
+        tint.
       </p>
 
       <CompareTable
@@ -130,7 +138,7 @@ export default function HowLongDoesALashLiftLastPage() {
           [
             'Keratin Lash Lift and Tint',
             'A natural curl and a beautiful result',
-            'Infused with keratin protein. Results lasting up to 12 weeks.',
+            'Infused with keratin protein.',
             '$80',
           ],
           [
@@ -151,8 +159,12 @@ export default function HowLongDoesALashLiftLastPage() {
       <p>
         If you’re on the fence, tell me what you want to see in the mirror. Want
         those eyes to pop? Go BOMB. Want the softest, most “are those even
-        done?” look? Korean is your lift. Want the longest stretch between
-        appointments? Keratin.
+        done?” look? Korean is your lift. Somewhere in between? Keratin. I
+        compare them in{' '}
+        <PostLink slug="keratin-lash-lift">
+          Keratin vs BOMB vs Korean lash lifts
+        </PostLink>
+        .
       </p>
 
       <h2 id="what-affects-it">
@@ -168,9 +180,7 @@ export default function HowLongDoesALashLiftLastPage() {
           <strong>Your natural lash cycle.</strong> It’s different for everyone,
           and it sets the outer limit on how long any lift can last.
         </li>
-        <li>
-          <strong>The lift you choose.</strong> See the table above.
-        </li>
+
         <li>
           <strong>Oil-based products.</strong> Oil-based makeup removers can
           fade the tint faster, so switch to an oil-free remover.
@@ -189,9 +199,10 @@ export default function HowLongDoesALashLiftLastPage() {
         <li>Sleep on your back the first night if you can</li>
       </ul>
       <p>
-        After that, you’re free to go back to normal. For the full routine, read{' '}
+        After that, you’re free to go back to normal. For the full routine, read
+        my{' '}
         <Link href="/blog/lash-lift-aftercare-tips">
-          how to make your lash lift and tint last longer
+          lash lift aftercare guide
         </Link>
         .
       </p>
@@ -199,10 +210,9 @@ export default function HowLongDoesALashLiftLastPage() {
       <h2 id="how-often">How often can you get a lash lift?</h2>
       <p>
         My rule of thumb is to leave at least 4 weeks after a previous lash lift
-        before booking another one. Most clients rebook once the lift has grown
-        out, often between 6 and 12 weeks. Cleveland Clinic notes that constant,
-        back-to-back chemical treatments are the bigger concern for lash health,
-        and an occasional lift is the safer pattern (
+        before booking another one, and there’s no rush if yours still looks
+        good. Cleveland Clinic notes that constant, back-to-back treatments are
+        the bigger concern for lash health, not an occasional lift (
         <a
           href="https://health.clevelandclinic.org/are-lash-lifts-safe"
           {...ext}
@@ -235,13 +245,10 @@ export default function HowLongDoesALashLiftLastPage() {
 
       <h2 id="book">Ready for your next lift?</h2>
       <p>
-        My studio is in West Kelowna, and I see clients from Kelowna, Peachland
-        and Lake Country too. To compare the Keratin, BOMB and Korean options
-        and book, see{' '}
-        <Link href="/lash-lift-and-tint">
-          lash lift and tint in West Kelowna
-        </Link>
-        .
+        My studio is in West Kelowna, just across the bridge from Kelowna, and I
+        see clients from Peachland and Lake Country too. To compare the Keratin,
+        BOMB and Korean options and book, see{' '}
+        <Link href="/lash-lift-and-tint">lash lift and tint in Kelowna</Link>.
       </p>
     </BlogPostLayout>
   )

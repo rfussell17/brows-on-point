@@ -2,6 +2,7 @@
 // (docs/BLOG-VOICE.md). Facts from the Facts Master and the live service pages.
 import { CompareTable, PhotoPair } from '@/components/blog/article'
 import { BlogPostLayout } from '@/components/blog/blog-post-layout'
+import { PostLink } from '@/components/blog/post-link'
 import { Link } from '@/components/link'
 import { createPostMetadata } from '@/lib/blog-metadata'
 import { blogPosts } from '@/lib/blog-posts'
@@ -25,7 +26,7 @@ export default function MicrobladingVsPowderBrowsPage() {
           'Microblading: hair-like strokes, lasts about 1 to 2 years',
           'Powder brows: soft shading, lasts about 2 to 3 years',
           'Powder brows usually hold better on oily skin',
-          'Both need a touch-up within about 2 months',
+          'Both need a touch-up, booked separately',
         ],
       }}
       relatedPosts={[
@@ -34,6 +35,14 @@ export default function MicrobladingVsPowderBrowsPage() {
         {
           title: 'What Is Microblading? A Complete Guide',
           href: '/blog/what-is-microblading',
+        },
+        {
+          title: 'How Long Does Microblading Last?',
+          href: '/blog/how-long-does-microblading-last',
+        },
+        {
+          title: 'Powder Brows Healing: A Week-by-Week Timeline',
+          href: '/blog/powder-brows-healing',
         },
       ]}
     >
@@ -149,6 +158,15 @@ export default function MicrobladingVsPowderBrowsPage() {
         to 8 week touch-up we go over everything again, and you’ll have your
         final result 3 to 4 weeks later. Microblading also needs a touch-up
         within 2 months, because some strokes don’t hold evenly the first time.
+        I walk through each in{' '}
+        <PostLink slug="powder-brows-healing">
+          powder brows healing, week by week
+        </PostLink>{' '}
+        and{' '}
+        <PostLink slug="microblading-aftercare">
+          microblading aftercare, day by day
+        </PostLink>
+        .
       </p>
 
       <h3>What to check before booking either</h3>
@@ -200,9 +218,10 @@ export default function MicrobladingVsPowderBrowsPage() {
 
       <h2 id="book">Still deciding?</h2>
       <p>
-        I do both in my West Kelowna studio, for clients across Kelowna,
-        Peachland and Lake Country. If a soft, filled-in finish sounds like you,
-        see <Link href="/powder-brows">powder brows in West Kelowna</Link>.
+        I do both. My studio is in West Kelowna, just across the bridge from
+        Kelowna, and I see clients from Peachland and Lake Country too. If a
+        soft, filled-in finish sounds like you, see{' '}
+        <Link href="/powder-brows">powder brows in Kelowna</Link>.
       </p>
     </BlogPostLayout>
   )
