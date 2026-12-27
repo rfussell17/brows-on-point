@@ -63,4 +63,17 @@ export const blogPosts: Record<string, BlogPostMeta> = {
     ogImage: '/og/powder-brows-og_brows-on-point.jpg',
     keywords: ['microblading vs powder brows', 'powder brows', 'microblading'],
   },
+  'what-is-permanent-eyeliner': {
+    title: 'Permanent Eyeliner: What to Know Before You Book',
+    description:
+      'What permanent eyeliner is, how the appointment works, how long it lasts, healing, touch-ups and who should wait. A plain guide before you book.',
+    date: '2026-12-27',
+    category: 'Permanent Makeup',
+    ogImage: '/og/permanent-eyeliner-og_brows-on-point.jpg',
+    keywords: [
+      'permanent eyeliner',
+      'lash line enhancement',
+      'eyeliner tattoo',
+    ],
+  },
 }
