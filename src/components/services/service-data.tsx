@@ -10,6 +10,8 @@ export interface ServiceData {
   duration?: string
   results?: string | ReactNode
   price?: string | ReactNode
+  /** Shows the "touch-ups are priced separately" note under the header price. */
+  touchUpsSeparate?: boolean
   about: string | ReactNode
   /** Header booking button text; defaults to "Book your Appointment". */
   bookingLabel?: string
@@ -440,6 +442,7 @@ export const microbladingServiceData: ServiceData = {
   duration: '2-2.5 hours',
   results: '1-2 years',
   price: '$275',
+  touchUpsSeparate: true,
   thumbnail:
     '/services/permanent-makeup/permanent-makeup-microblading-closeup-01.jpg',
   about: (
@@ -598,6 +601,7 @@ export const powderBrowsServiceData: ServiceData = {
   duration: '2-2.5 hours',
   results: '2-3 years',
   price: '$300',
+  touchUpsSeparate: true,
   thumbnail:
     '/services/permanent-makeup/permanent-makeup-powder-brows-before-after-01.jpg',
   about: (
@@ -809,6 +813,7 @@ export const permanentEyelinerServiceData: ServiceData = {
   testimonialName: 'Jenny K',
   blogSlug: 'what-is-permanent-eyeliner',
   slug: 'permanent-eyeliner',
+  touchUpsSeparate: true,
   avoidHeading: 'Who Should Avoid Permanent Eyeliner',
   avoidService: 'permanent eyeliner',
   shortDescription:
