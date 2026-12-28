@@ -21,10 +21,10 @@ export default function HowLongDoesMicrobladingLastPage() {
       postMeta={postMeta}
       tldr={{
         summary:
-          'Microblading typically lasts 1 to 2 years. The pigment sits in the upper layers of the skin, so it fades gradually as your skin renews itself. Oily skin, sun exposure and some skincare ingredients speed that up, and a touch-up within 2 months helps the first result settle evenly.',
+          'Microblading typically lasts 1 to 2 years. The pigment sits in the upper layers of the skin, so it fades gradually as your skin renews itself. Oily skin, sun exposure and some skincare ingredients speed that up, and a touch-up at 6 to 8 weeks helps the first result settle evenly.',
         points: [
           'Typical result: 1 to 2 years',
-          'Touch-up within 2 months of the first session',
+          'Touch-up 6 to 8 weeks after the first session',
           'Oily skin and sun speed up fading',
           'Colour refreshes keep strokes crisp',
         ],
@@ -109,7 +109,7 @@ export default function HowLongDoesMicrobladingLastPage() {
         >
           Shishak and Kuthial, 2025
         </a>
-        ). In my studio, that touch-up is $100 and happens within 2 months of
+        ). In my studio, that touch-up is $100 and happens 6 to 8 weeks after
         your first appointment.
       </p>
 
@@ -123,8 +123,8 @@ export default function HowLongDoesMicrobladingLastPage() {
           look patchy or lighter as the skin heals. This is absolutely normal.
         </li>
         <li>
-          <strong>Within 2 months: Your touch-up.</strong> We fill any strokes
-          that didn’t hold evenly and fine-tune the shape.
+          <strong>Weeks 6 to 8: Your touch-up.</strong> We fill any strokes that
+          didn’t hold evenly and fine-tune the shape.
         </li>
       </ul>
 

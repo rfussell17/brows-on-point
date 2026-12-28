@@ -5,7 +5,13 @@ import {
 import { getPosts } from '@/lib/blog'
 import { BUSINESS } from '@/lib/business'
 import { ACUITY_URL, SITE_URL } from '@/lib/site'
-import { TOUCH_UP_NOTE, TOUCH_UPS_PATH, touchUpGroups } from '@/lib/touch-ups'
+import {
+  COLOUR_BOOST_NOTES,
+  FIRST_TOUCH_UP_NOTE,
+  TOUCH_UP_NOTE,
+  TOUCH_UPS_PATH,
+  touchUpGroups,
+} from '@/lib/touch-ups'
 
 /** Only plain-string values go into llms.txt; JSX fields are page-only. */
 const text = (v: unknown) => (typeof v === 'string' ? v : undefined)
@@ -23,6 +29,10 @@ function touchUps() {
     '## Permanent makeup touch-ups',
     '',
     `${TOUCH_UP_NOTE} Full list: ${SITE_URL}${TOUCH_UPS_PATH}`,
+    '',
+    FIRST_TOUCH_UP_NOTE,
+    '',
+    ...COLOUR_BOOST_NOTES,
     '',
     ...touchUpGroups.flatMap((g) =>
       g.items.map(

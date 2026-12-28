@@ -100,7 +100,7 @@ export default function ServiceHome({
                     href={TOUCH_UPS_PATH}
                     className="font-semibold text-light underline decoration-secondary-500 underline-offset-4"
                   >
-                    See touch-up prices
+                    How touch-ups work
                   </Link>
                 </p>
               )}

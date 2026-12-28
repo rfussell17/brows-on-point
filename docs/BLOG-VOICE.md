@@ -52,7 +52,7 @@ Keep the rest of the post standard in `docs/CONTENT-PIPELINE.md` (direct answer 
 - **Kelowna first.** The closing link says "[service] in Kelowna" (people search it about 14 times more than "West Kelowna"). The sentence before it says the studio is in West Kelowna, just across the bridge from Kelowna, and also sees clients from Peachland and Lake Country. Keep Kelowna out of post titles.
 - **Ranges** use "to" in posts: "6 to 12 weeks", "Days 3 to 10".
 - **Names:** Keratin, BOMB and Korean Lash Lift and Tint. All three typically last 6 to 12 weeks, so never say one lasts longest. BOMB is "my signature", not "exclusive".
-- **Touch-ups** are always booked and priced separately. Never say one is included.
+- **Touch-ups** are always booked and priced separately. Never say one is included. The first one is 6 to 8 weeks after the first session, and it's up to the client to book it.
 - **Lash lifts are Jamie's specialty.** Lash posts say so once.
 - **Safety:** no "low risk", "safe" or "no damage" in our own voice. Quote the source, including the part that isn't flattering.
 - **Links:** use `PostLink` (`src/components/blog/post-link.tsx`) for a post that may not be published yet. It shows plain text until that post is live. `relatedPosts` hides unpublished posts by itself. When you add a post, also add its slug to `src/lib/service-guides.ts` so the service page links to it.

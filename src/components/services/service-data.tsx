@@ -10,7 +10,7 @@ export interface ServiceData {
   duration?: string
   results?: string | ReactNode
   price?: string | ReactNode
-  /** Shows the "touch-ups are priced separately" note under the header price. */
+  /** Shows the "touch-ups are priced separately" note and this service's touch-up prices. */
   touchUpsSeparate?: boolean
   about: string | ReactNode
   /** Header booking button text; defaults to "Book your Appointment". */
@@ -491,7 +491,7 @@ export const microbladingServiceData: ServiceData = {
         <li>Avoid makeup on the brow area for 2 weeks</li>
         <li>No swimming, saunas, or excessive sweating during healing</li>
         <li>Avoid direct sunlight on the area while it heals</li>
-        <li>Attend your touch-up appointment within 2 months</li>
+        <li>Book your touch-up for 6 to 8 weeks after your first session</li>
       </ul>
     </div>
   ),
@@ -655,7 +655,7 @@ export const powderBrowsServiceData: ServiceData = {
         <li>Apply the provided aftercare product as directed</li>
         <li>Avoid makeup on the brow area for 2 weeks</li>
         <li>No swimming, saunas, or excessive sweating during healing</li>
-        <li>Attend your touch-up appointment within 2 months</li>
+        <li>Book your touch-up for 6 to 8 weeks after your first session</li>
       </ul>
     </div>
   ),
@@ -873,7 +873,7 @@ export const permanentEyelinerServiceData: ServiceData = {
         <li>Keep the area clean and dry for 7 days</li>
         <li>Avoid eye makeup for 2 weeks</li>
         <li>No swimming or saunas during healing</li>
-        <li>Attend your touch-up appointment within 2 months</li>
+        <li>Book your touch-up for 6 to 8 weeks after your first session</li>
       </ul>
     </div>
   ),

@@ -3,6 +3,7 @@ import { Footer } from '@/components/footer'
 import { BreadcrumbJsonLd } from '@/components/json-ld/breadcrumb'
 import { Link } from '@/components/link'
 import GoogleReviewsBanner from '@/components/media/google-reviews-banner'
+import { TouchUpList } from '@/components/services/touch-up-list'
 import {
   ACUITY_URL,
   BOOKING_CTA,
@@ -12,7 +13,13 @@ import {
   GOOGLE_REVIEWS_URL,
   ogMeta,
 } from '@/lib/site'
-import { TOUCH_UP_NOTE, TOUCH_UPS_PATH, touchUpGroups } from '@/lib/touch-ups'
+import {
+  COLOUR_BOOST_NOTES,
+  FIRST_TOUCH_UP_NOTE,
+  TOUCH_UP_NOTE,
+  TOUCH_UPS_PATH,
+  touchUpGroups,
+} from '@/lib/touch-ups'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -44,6 +51,9 @@ export default function TouchUpsPage() {
               <span className="whitespace-nowrap">Touch-Ups</span>
             </h1>
             <p className="mt-8 text-lead text-gray-100">{TOUCH_UP_NOTE}</p>
+            <p className="mt-4 text-body text-gray-100">
+              {FIRST_TOUCH_UP_NOTE}
+            </p>
           </div>
         </Container>
       </div>
@@ -54,24 +64,19 @@ export default function TouchUpsPage() {
             {touchUpGroups.map((group) => (
               <section key={group.heading}>
                 <h2 className="text-heading text-light">{group.heading}</h2>
-                <dl className="mt-6 divide-y divide-secondary-700 border-y border-secondary-700">
-                  {group.items.map((item) => (
-                    <div
-                      key={item.name}
-                      className="flex items-baseline justify-between gap-6 py-5"
-                    >
-                      <dt className="text-body font-semibold text-light">
-                        {item.name}
-                        {item.detail && (
-                          <span className="mt-1 block font-normal text-light/70">
-                            {item.detail}
-                          </span>
-                        )}
-                      </dt>
-                      <dd className="text-lead text-light">{item.price}</dd>
-                    </div>
-                  ))}
-                </dl>
+                <TouchUpList items={group.items} />
+                {group.heading === 'Brows' && (
+                  <div className="mt-10">
+                    <h3 className="text-lead text-light">
+                      How Colour Boosts Work
+                    </h3>
+                    {COLOUR_BOOST_NOTES.map((note) => (
+                      <p key={note} className="mt-4 text-body text-gray-100">
+                        {note}
+                      </p>
+                    ))}
+                  </div>
+                )}
               </section>
             ))}
 
