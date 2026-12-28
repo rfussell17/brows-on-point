@@ -97,7 +97,7 @@ export default function MicrobladingVsPowderBrowsPage() {
           ['Best skin', 'Normal to dry', 'Most skin types, including oily'],
           ['Typically lasts', '1 to 2 years', '2 to 3 years'],
           ['Price', '$275', '$300'],
-          ['Touch-up', '$100, within 2 months', '$125, at 6 to 8 weeks'],
+          ['Touch-up', '$100, at 6 to 8 weeks', '$125, at 6 to 8 weeks'],
         ]}
       />
 
@@ -156,9 +156,9 @@ export default function MicrobladingVsPowderBrowsPage() {
         With powder brows, fading and lightening of 25 to 50% after your first
         session is absolutely normal. That’s what the touch-up is for. At your 6
         to 8 week touch-up we go over everything again, and you’ll have your
-        final result 3 to 4 weeks later. Microblading also needs a touch-up
-        within 2 months, because some strokes don’t hold evenly the first time.
-        I walk through each in{' '}
+        final result 3 to 4 weeks later. Microblading also needs a touch-up at 6
+        to 8 weeks, because some strokes don’t hold evenly the first time. I
+        walk through each in{' '}
         <PostLink slug="powder-brows-healing">
           powder brows healing, week by week
         </PostLink>{' '}
@@ -200,7 +200,7 @@ export default function MicrobladingVsPowderBrowsPage() {
 
       <h2 id="cost">How much do they cost?</h2>
       <ul>
-        <li>Microblading: $275, plus a $100 touch-up within 2 months</li>
+        <li>Microblading: $275, plus a $100 touch-up at 6 to 8 weeks</li>
         <li>Powder brows: $300, plus a $125 touch-up</li>
       </ul>
       <p>

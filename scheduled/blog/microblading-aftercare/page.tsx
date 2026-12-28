@@ -20,12 +20,12 @@ export default function MicrobladingAftercarePage() {
       postMeta={postMeta}
       tldr={{
         summary:
-          'Keep new microbladed brows clean and dry for 7 days, use only the aftercare product you’re given, and keep makeup off them for 2 weeks. Skip swimming, saunas, heavy sweating and direct sun while they heal, don’t pick the flakes, and book your touch-up within 2 months.',
+          'Keep new microbladed brows clean and dry for 7 days, use only the aftercare product you’re given, and keep makeup off them for 2 weeks. Skip swimming, saunas, heavy sweating and direct sun while they heal, don’t pick the flakes, and book your touch-up for 6 to 8 weeks after your appointment.',
         points: [
           'Days 1 to 7: clean, dry, aftercare product only',
           'No brow makeup for 2 weeks',
           'No swimming, saunas or direct sun while healing',
-          'Touch-up within 2 months',
+          'Touch-up at 6 to 8 weeks',
         ],
       }}
       relatedPosts={[
@@ -81,7 +81,7 @@ export default function MicrobladingAftercarePage() {
             body: 'Strokes often look lighter once the flakes are gone, and some may look faint or missing. This is absolutely normal.',
           },
           {
-            when: 'Within 2 months',
+            when: 'Weeks 6 to 8',
             title: 'Your touch-up',
             body: 'We fill in any strokes that didn’t hold and refine the shape. It’s a planned part of microblading, so book it in. The touch-up is $100.',
           },

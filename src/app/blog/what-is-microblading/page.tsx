@@ -21,7 +21,7 @@ export default function WhatIsMicrobladingPage() {
       postMeta={postMeta}
       tldr={{
         summary:
-          'Microblading is a semi-permanent tattoo technique that draws fine, hair-like strokes into your eyebrows with a hand tool. It suits sparse, uneven or over-tweezed brows, typically lasts 1 to 2 years, and needs a touch-up within 2 months. In my studio it costs $275, plus $100 for the touch-up.',
+          'Microblading is a semi-permanent tattoo technique that draws fine, hair-like strokes into your eyebrows with a hand tool. It suits sparse, uneven or over-tweezed brows, typically lasts 1 to 2 years, and needs a touch-up at 6 to 8 weeks. In my studio it costs $275, plus $100 for the touch-up.',
         points: [
           'Hair-like strokes, made with a fine hand tool',
           'You approve the shape before any pigment goes in',
@@ -146,7 +146,7 @@ export default function WhatIsMicrobladingPage() {
       <h2 id="how-long-it-lasts">How long does microblading last?</h2>
       <p>
         Typically 1 to 2 years, depending on your skin and your aftercare. Your
-        touch-up, within 2 months of the first appointment, fills in any strokes
+        touch-up, 6 to 8 weeks after the first appointment, fills in any strokes
         that didn’t hold. After that, a colour refresh brings your brows back
         when they start to look soft. For what speeds up fading, read{' '}
         <PostLink slug="how-long-does-microblading-last">
