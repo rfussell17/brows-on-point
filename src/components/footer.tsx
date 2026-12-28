@@ -1,5 +1,6 @@
 import { Container } from '@/components/container'
 import { Link } from '@/components/link'
+import { BUSINESS } from '@/lib/business'
 import { serviceLinks } from '@/lib/service-links'
 import { ACUITY_URL } from '@/lib/site'
 import Image from 'next/image'
@@ -74,6 +75,36 @@ function SocialIconFacebook(props: React.ComponentPropsWithoutRef<'svg'>) {
   )
 }
 
+function SocialIconInstagram(props: React.ComponentPropsWithoutRef<'svg'>) {
+  return (
+    <svg
+      viewBox="0 0 16 16"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={1.5}
+      {...props}
+    >
+      <rect x="0.75" y="0.75" width="14.5" height="14.5" rx="4" />
+      <circle cx="8" cy="8" r="3.25" />
+      <circle cx="12" cy="4" r="0.9" fill="currentColor" stroke="none" />
+    </svg>
+  )
+}
+
+function SocialIconGoogle(props: React.ComponentPropsWithoutRef<'svg'>) {
+  return (
+    <svg
+      viewBox="0 0 16 16"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={2.2}
+      {...props}
+    >
+      <path d="M12.9 3.6A6.6 6.6 0 1 0 14.6 8H8.2" />
+    </svg>
+  )
+}
+
 export function Footer() {
   return (
     <footer className="bg-primary">
@@ -94,12 +125,28 @@ export function Footer() {
                 </Link>
                 <div className="mt-6 flex gap-5">
                   <Link
-                    href="https://www.facebook.com/Browsonpointkelowna"
+                    href={BUSINESS.profiles.facebook}
                     target="_blank"
                     aria-label="Visit my Facebook"
                     className="text-light/70 transition-colors hover:text-secondary-300"
                   >
                     <SocialIconFacebook className="size-5" />
+                  </Link>
+                  <Link
+                    href={BUSINESS.profiles.instagram}
+                    target="_blank"
+                    aria-label="Visit my Instagram"
+                    className="text-light/70 transition-colors hover:text-secondary-300"
+                  >
+                    <SocialIconInstagram className="size-5" />
+                  </Link>
+                  <Link
+                    href={BUSINESS.profiles.google}
+                    target="_blank"
+                    aria-label="Find me on Google"
+                    className="text-light/70 transition-colors hover:text-secondary-300"
+                  >
+                    <SocialIconGoogle className="size-5" />
                   </Link>
                 </div>
               </div>

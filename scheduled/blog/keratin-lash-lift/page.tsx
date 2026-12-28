@@ -20,9 +20,9 @@ export default function KeratinLashLiftPage() {
       postMeta={postMeta}
       tldr={{
         summary:
-          'All three lash lifts curl and tint your natural lashes. The Keratin lift gives a natural curl and lasts up to 12 weeks. The BOMB lift adds a biotin-infused formula for extra hold and a more dramatic curl. The Korean lift gives a softer, more relaxed curl. The right one depends on your lashes and the look you want.',
+          'All three lash lifts curl and tint your natural lashes and typically last 6 to 12 weeks. The Keratin lift gives a natural curl. The BOMB lift adds a biotin-infused formula for extra hold and a more dramatic curl. The Korean lift gives a softer, more relaxed curl. Choose by the look you want.',
         points: [
-          'Keratin: natural curl, up to 12 weeks, $80',
+          'Keratin: natural curl, $80',
           'BOMB: extra hold, more dramatic curl, $75',
           'Korean: softer, relaxed curl, $85',
           'Tint is included with every option',
@@ -41,11 +41,9 @@ export default function KeratinLashLiftPage() {
       ]}
     >
       <p>
-        “Lash lift” actually covers a few different techniques, and I offer
-        three in my studio: Keratin, BOMB and Korean. They all curl and tint
-        your natural lashes, but each one gives a different finish. I created
-        this guide because “which one should I get?” comes up at almost every
-        lash appointment. Here’s how to pick.
+        Lash lifts are my specialty, and I offer three: Keratin, BOMB and
+        Korean. They all curl and tint your natural lashes, but each one gives a
+        different finish. If you’re not sure which to book, here’s how to pick.
       </p>
 
       <h2 id="compare">How do Keratin, BOMB and Korean lifts compare?</h2>
@@ -61,16 +59,16 @@ export default function KeratinLashLiftPage() {
             'Korean technique and specialized product',
           ],
           [
-            'Best for',
-            'Most people, and first-timers',
-            'Straight or downward-pointing lashes',
-            'An open-eye look that still reads soft',
+            'Choose it for',
+            'A natural, polished look',
+            'The most lift and drama',
+            'A soft, open-eye look',
           ],
           [
-            'How long',
-            'Results lasting up to 12 weeks',
-            '6 to 12 weeks, typical',
-            '6 to 12 weeks, typical',
+            'Typically lasts',
+            '6 to 12 weeks',
+            '6 to 12 weeks',
+            '6 to 12 weeks',
           ],
           ['Tint included', 'Yes', 'Yes', 'Yes'],
           ['Price', '$80', '$75', '$85'],
@@ -89,9 +87,8 @@ export default function KeratinLashLiftPage() {
       <h2 id="keratin">What is a keratin lash lift?</h2>
       <p>
         The <strong>Keratin Lash Lift and Tint</strong> is infused with keratin
-        protein. It gives a natural curl and a beautiful, polished result, with
-        results lasting up to 12 weeks. It suits most people, and it’s a great
-        first lift if you’re not sure what you want yet.
+        protein. It gives a natural curl and a polished result. If you want
+        people to notice your eyes and not your lash lift, start here.
       </p>
 
       <Photo
@@ -104,9 +101,8 @@ export default function KeratinLashLiftPage() {
       <p>
         The <strong>BOMB Lash Lift and Tint</strong> is my signature treatment.
         I add a biotin-infused formula to the lift for extra hold and a more
-        dramatic curl than the Keratin option. If your lashes grow straight or
-        point down, or you just want maximum lift, this is the one that will
-        make those eyes pop!
+        dramatic curl than the Keratin option. If you want maximum lift, this is
+        the one to make those eyes pop!
       </p>
 
       <Photo
@@ -120,32 +116,15 @@ export default function KeratinLashLiftPage() {
         The <strong>Korean Lash Lift and Tint</strong> uses a Korean lash lift
         technique and specialized product for a gentler, more relaxed curl than
         the BOMB lift. It suits you if you want an “open eye” look that still
-        reads as soft and natural. Korean lifts generally use gentler, premium
-        formulas and a more detailed technique, which is why the price sits a
-        little above the BOMB.
+        reads as soft and natural.
       </p>
 
-      <h3>My quick pick guide</h3>
-      <ul>
-        <li>
-          <strong>First lift, not sure?</strong> Keratin
-        </li>
-        <li>
-          <strong>Straight or downward lashes?</strong> BOMB
-        </li>
-        <li>
-          <strong>Want soft and natural?</strong> Korean
-        </li>
-        <li>
-          <strong>Want the longest stretch between visits?</strong> Keratin
-        </li>
-      </ul>
-
-      <h2 id="how-long">How long does each lift last?</h2>
+      <h2 id="how-long">Does one lift last longer than the others?</h2>
       <p>
-        Whichever you choose, how long it lasts also depends on your natural
-        lash cycle. Eyelashes cycle over roughly 5 to 11 months, so lifted
-        lashes are replaced gradually (
+        Not by enough to choose on that alone. All three typically last 6 to 12
+        weeks, and your own lash cycle has a big say in where you land.
+        Eyelashes cycle over roughly 5 to 11 months, so lifted lashes are
+        replaced gradually (
         <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3036812" {...ext}>
           Jones, 2010
         </a>
@@ -156,11 +135,12 @@ export default function KeratinLashLiftPage() {
         .
       </p>
 
-      <h2 id="safety">Is a lash lift safe for sensitive eyes?</h2>
+      <h2 id="safety">What if I have sensitive eyes?</h2>
       <p>
-        Cleveland Clinic lists allergic reactions and overprocessing from
-        frequent treatments as the main lash lift risks, and recommends a
-        trained professional rather than a home kit (
+        Tell me before you book, and we’ll talk about whether a lift is right
+        for you. Cleveland Clinic lists allergic reactions and overprocessing
+        from frequent treatments among the lash lift risks, and notes that a
+        patch test can help predict a reaction but doesn’t guarantee one (
         <a
           href="https://health.clevelandclinic.org/are-lash-lifts-safe"
           {...ext}
@@ -183,12 +163,9 @@ export default function KeratinLashLiftPage() {
       <p>
         Just ask when you come in. Every appointment starts with a quick
         consultation where we choose your lift and confirm the result you want.
-        My studio is in West Kelowna, and I see clients from Kelowna, Peachland
-        and Lake Country too. See{' '}
-        <Link href="/lash-lift-and-tint">
-          lash lift and tint in West Kelowna
-        </Link>
-        .
+        My studio is in West Kelowna, just across the bridge from Kelowna, and I
+        see clients from Peachland and Lake Country too. See{' '}
+        <Link href="/lash-lift-and-tint">lash lift and tint in Kelowna</Link>.
       </p>
     </BlogPostLayout>
   )

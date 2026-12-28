@@ -23,8 +23,8 @@ const TestimonialGroup: React.FC<TestimonialGroupProps> = ({
           <div className="mx-auto max-w-xl text-center">
             <h2 className="text-heading text-light">Testimonials</h2>
             <p className="mt-6 text-lead text-gray-100">
-              I&apos;ve had the privilege of taking care of hundreds of clients
-              in the Okanagan since 2016.
+              I&apos;ve had the privilege of taking care of clients in the
+              Okanagan since 2016.
             </p>
           </div>
         )}

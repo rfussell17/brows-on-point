@@ -13,10 +13,11 @@ import type { BlogPostMeta } from './blog-types'
  */
 export const blogPosts: Record<string, BlogPostMeta> = {
   'lash-lift-aftercare-tips': {
-    title: 'How to Make Your Lash Lift and Tint Last Longer',
+    title: 'Lash Lift Aftercare: How to Make Yours Last Longer',
     description:
-      'The first 48 hours after a lash lift and tint matter most. Here are the aftercare habits that help your lift and tint last the full 6-12 weeks.',
+      'Lash lift aftercare from hour one: what to avoid for 48 hours, when you can wash and wear mascara, and the daily habits that help a lift and tint last.',
     date: '2026-09-05',
+    updated: '2026-12-27',
     category: 'Lashes',
     ogImage:
       '/og/make-your-lash-lift-and-tint-last-longer-og_brows-on-point.jpg',
@@ -29,8 +30,9 @@ export const blogPosts: Record<string, BlogPostMeta> = {
   'what-is-microblading': {
     title: 'What Is Microblading? A Complete Guide',
     description:
-      'What microblading is, how an appointment works, what healing looks like, how long it lasts and what it costs. A clear guide from Brows on Point in Kelowna.',
+      'What microblading is, how an appointment works, what healing looks like, how long it lasts and what it costs. A plain-English guide before you book.',
     date: '2026-10-03',
+    updated: '2026-12-27',
     category: 'Permanent Makeup',
     ogImage: '/og/what-is-microblading-og_brows-on-point.jpg',
     keywords: [
@@ -46,6 +48,7 @@ export const blogPosts: Record<string, BlogPostMeta> = {
     description:
       'A lash lift lasts about 6 to 12 weeks. Here is why it grows out, what shortens or stretches that window, and how often you can safely book another lift.',
     date: '2026-12-19',
+    updated: '2026-12-27',
     category: 'Lashes',
     ogImage: '/og/lash-lift-and-tint-og_brows-on-point.jpg',
     keywords: [
@@ -59,8 +62,22 @@ export const blogPosts: Record<string, BlogPostMeta> = {
     description:
       'Microblading draws hair-like strokes; powder brows build soft shading. Compare the look, skin types, healing, how long each lasts and what each one costs.',
     date: '2026-12-23',
+    updated: '2026-12-27',
     category: 'Permanent Makeup',
     ogImage: '/og/powder-brows-og_brows-on-point.jpg',
     keywords: ['microblading vs powder brows', 'powder brows', 'microblading'],
+  },
+  'what-is-permanent-eyeliner': {
+    title: 'Permanent Eyeliner: What to Know Before You Book',
+    description:
+      'What permanent eyeliner is, how the appointment works, how long it lasts, healing, touch-ups and who should wait. A plain guide before you book.',
+    date: '2026-12-27',
+    category: 'Permanent Makeup',
+    ogImage: '/og/permanent-eyeliner-og_brows-on-point.jpg',
+    keywords: [
+      'permanent eyeliner',
+      'lash line enhancement',
+      'eyeliner tattoo',
+    ],
   },
 }

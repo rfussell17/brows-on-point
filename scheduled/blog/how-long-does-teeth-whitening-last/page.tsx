@@ -34,15 +34,14 @@ export default function HowLongDoesTeethWhiteningLastPage() {
       ]}
     >
       <p>
-        Professional whitening can make a visible difference in a single
-        appointment, and that “wow” moment at the final shade check never gets
-        old for me. The question I hear next is always: how long will it last?
-        Here’s the honest answer: results aren’t permanent, but they can last{' '}
+        You can see the difference after a single appointment, so the next
+        question is a fair one: how long will it last? Here’s the honest answer:
+        results aren’t permanent, but they can last{' '}
         <strong>up to about 6 months</strong>. How long yours last depends on
         your teeth and your habits.
       </p>
 
-      <h2 id="how-long">How long does teeth whitening last?</h2>
+      <h2 id="how-long">How often will I need to whiten my teeth?</h2>
       <p>
         Health Canada notes that whitening results may last up to six months (
         <a
@@ -59,7 +58,7 @@ export default function HowLongDoesTeethWhiteningLastPage() {
         >
           Canadian Dental Association
         </a>
-        ). In my studio, in-studio whitening lists results of up to 6 months.
+        ). I give the same number for my own whitening: up to 6 months.
       </p>
 
       <PhotoPair
@@ -101,10 +100,10 @@ export default function HowLongDoesTeethWhiteningLastPage() {
           [
             '24K Gold',
             <>
-              A gentler, gold-infused option.{' '}
+              Gold-infused, and made without hydrogen or carbamide peroxide.{' '}
               <Link href="/sensitive-teeth-whitening">See the details</Link>
             </>,
-            'Ask me',
+            '$99',
           ],
         ]}
       />
@@ -180,9 +179,10 @@ export default function HowLongDoesTeethWhiteningLastPage() {
 
       <h2 id="book">Ready for a brighter smile?</h2>
       <p>
-        I offer cosmetic teeth whitening in my West Kelowna studio, for clients
-        across Kelowna, Peachland and Lake Country. For options and pricing, see{' '}
-        <Link href="/teeth-whitening">teeth whitening in West Kelowna</Link>.
+        My studio is in West Kelowna, just across the bridge from Kelowna, and I
+        see clients from Peachland and Lake Country too. To book or compare
+        options, see{' '}
+        <Link href="/teeth-whitening">teeth whitening in Kelowna</Link>.
       </p>
     </BlogPostLayout>
   )

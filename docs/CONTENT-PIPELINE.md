@@ -14,21 +14,21 @@ Posts publish only after `seo` is merged to `main`, which needs Robin's confirma
 
 ## Monthly (1st of the month)
 
-Refresh the Audit tab, AI prompt log (Ahrefs Brand Radar report `01a2914a-c07e-7436-b677-d1a9a4a200aa`), rankings, and the listing-consistency check, then send Robin the monthly report. In January, bump the year in year-titled posts.
+Compare `facts/facts.json` with the Facts Master and fix any difference. Refresh the Audit tab, AI prompt log (Ahrefs Brand Radar report `01a2914a-c07e-7436-b677-d1a9a4a200aa`), rankings, and the listing-consistency check, then send Robin the monthly report. In January, bump the year in year-titled posts.
 
 ## Post standard
 
 - Voice and format: follow `docs/BLOG-VOICE.md`. Posts are first person as Jamie, text first, as long as the topic needs, with one or two visuals (photos, plus a table or timeline only where it really helps).
-- `meta.json`: `title`, `description` (150 to 158 characters), `date` (the publish date, YYYY-MM-DD), `category`, `keywords`, `ogImage`.
+- `meta.json`: `title`, `description` (140 to 158 characters), `date` (the publish date, YYYY-MM-DD), `category`, `keywords`, `ogImage`.
 - Open with a 40 to 60 word direct answer (the `tldr.summary` prop).
 - H2s phrased as the questions people search.
 - Cite at least 2 reputable sources (Health Canada, peer-reviewed or professional bodies), linked inline.
 - The author box and visible dates come from `BlogPostLayout`.
-- One CTA, to the owner service page, using the exact-match anchor (for example "microblading in West Kelowna" pointing to `/microblading`).
+- One CTA, to the owner service page, using the exact-match anchor (for example "microblading in Kelowna" pointing to `/microblading`).
 - No FAQ by default. Add one (`faqs` prop) only when there are real client questions the post doesn't already answer. Never restate an H2, the TL;DR, a table or a list. If only one question is left over, answer it in the body instead. FAQ schema is emitted only when a FAQ is visible on the page.
 - Say each thing once in the body. The TL;DR is the only part that repeats the post.
 - No `Kelowna` or `near me` in titles or H1s. One local sentence plus the CTA only, so posts don't compete with service pages.
-- Facts only from the Facts Master. Anything unverified gets an `{/* VERIFY: ... */}` comment and an Open Questions row, and stays out of the copy.
+- Facts only from the Facts Master, following `facts/README.md`. Run `npm run check:claims` before opening the PR; a post that fails is held back by the daily job. Anything unverified gets an `{/* VERIFY: ... */}` comment and an Open Questions row, and stays out of the copy.
 - No promised outcomes, no client stories without consent, no therapeutic claims for whitening, and no medical eligibility statements beyond Jamie's questionnaire answers.
 
 ## Retiring a page

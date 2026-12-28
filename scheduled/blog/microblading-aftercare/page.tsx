@@ -41,11 +41,10 @@ export default function MicrobladingAftercarePage() {
       ]}
     >
       <p>
-        I’ll be honest: what you do in the first couple of weeks matters almost
-        as much as what I do in the chair. How you look after new brows has a
-        big effect on how the strokes heal and how long they last. Here’s my
+        I’ll be honest: what you do in the first couple of weeks matters a lot.
+        It affects how the strokes heal and how long they last. Here’s my
         simple, day-by-day guide. You’ll also leave your appointment with
-        written instructions, so always follow those first.
+        aftercare instructions, so always follow those first.
       </p>
 
       <h2 id="timeline">
@@ -59,7 +58,7 @@ export default function MicrobladingAftercarePage() {
             body: 'Your brows will look darker and crisper than the final result, and the skin may be a little red or tender. Apply the aftercare product as directed and keep your hands off.',
           },
           {
-            when: 'Days 1–7',
+            when: 'Days 1 to 7',
             title: 'Clean and dry',
             body: (
               <ul>
@@ -72,19 +71,19 @@ export default function MicrobladingAftercarePage() {
             ),
           },
           {
-            when: 'Days 3–14',
+            when: 'Days 3 to 14',
             title: 'Peeling and itching',
             body: 'The brows may look patchy and feel itchy. Don’t pick, scratch or rub, because flakes that come away too early can take pigment with them.',
           },
           {
-            when: 'Weeks 2–6',
+            when: 'Weeks 2 to 6',
             title: 'Lighter, then settling',
             body: 'Strokes often look lighter once the flakes are gone, and some may look faint or missing. This is absolutely normal.',
           },
           {
             when: 'Within 2 months',
             title: 'Your touch-up',
-            body: 'We fill in any strokes that didn’t hold and refine the shape. It’s a planned part of microblading, so book it in.',
+            body: 'We fill in any strokes that didn’t hold and refine the shape. It’s a planned part of microblading, so book it in. The touch-up is $100.',
           },
         ]}
       />
@@ -92,7 +91,7 @@ export default function MicrobladingAftercarePage() {
       <PhotoPair
         photos={[
           {
-            src: '/services/permanent-makeup/permanent-makeup-microblading-closeup-01.jpg',
+            src: '/blog/jamie/microblading-brows-fresh-01.jpg',
             caption: 'Fresh microblading: darker and crisper at first.',
           },
           {
@@ -156,10 +155,9 @@ export default function MicrobladingAftercarePage() {
 
       <h2 id="book">Planning new brows?</h2>
       <p>
-        My brow and permanent makeup studio is in West Kelowna, and I see
-        clients from Kelowna, Peachland and Lake Country too. For pricing and
-        the touch-up, see{' '}
-        <Link href="/microblading">microblading in West Kelowna</Link>.
+        My studio is in West Kelowna, just across the bridge from Kelowna, and I
+        see clients from Peachland and Lake Country too. For pricing and the
+        touch-up, see <Link href="/microblading">microblading in Kelowna</Link>.
       </p>
     </BlogPostLayout>
   )

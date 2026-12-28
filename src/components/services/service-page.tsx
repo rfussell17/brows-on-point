@@ -1,6 +1,6 @@
 import { Container } from '@/components/container'
 import { Link } from '@/components/link'
-import { blogPosts } from '@/lib/blog-posts'
+import { guidesFor } from '@/lib/service-guides'
 import {
   ACUITY_URL,
   BOOKING_CTA,
@@ -32,10 +32,9 @@ const ServicePage: React.FC<ServicePageProps> = ({ data }) => {
   let lastVariant = getServiceDetailBgVariant(data)
   const testimonialBgVariant = opposite(lastVariant)
   if (data.testimonialName) lastVariant = testimonialBgVariant
-  // The "Learn more" link only appears once its blog post is published.
-  const hasPost = Boolean(data.blogSlug && blogPosts[data.blogSlug])
-  const learnMoreBgVariant = opposite(lastVariant)
-  if (hasPost) lastVariant = learnMoreBgVariant
+  const guides = guidesFor(data.slug)
+  const guidesBgVariant = opposite(lastVariant)
+  if (guides.length > 0) lastVariant = guidesBgVariant
   const reviewsBgVariant = opposite(lastVariant)
 
   return (
@@ -71,20 +70,26 @@ const ServicePage: React.FC<ServicePageProps> = ({ data }) => {
         />
       )}
 
-      {hasPost && (
+      {guides.length > 0 && (
         <div
-          className={`${learnMoreBgVariant === 'primary-950' ? 'bg-primary-950 ring-1 ring-inset ring-secondary-700' : 'bg-primary'} py-20 sm:py-24`}
+          className={`${guidesBgVariant === 'primary-950' ? 'bg-primary-950 ring-1 ring-inset ring-secondary-700' : 'bg-primary'} py-20 sm:py-24`}
         >
           <Container>
-            <div className="flex justify-center">
-              <Link
-                href={`/blog/${data.blogSlug}`}
-                className="inline-flex rounded-md bg-light px-5 py-3 text-body font-semibold text-primary shadow-sm hover:bg-primary-50"
-              >
-                Learn more about {data.title}{' '}
-                <span aria-hidden="true">&nbsp;→</span>
-              </Link>
-            </div>
+            <h2 className="text-lead text-light">
+              Good to Know Before You Book
+            </h2>
+            <ul className="mt-6 grid gap-x-12 gap-y-4 sm:grid-cols-2">
+              {guides.map((guide) => (
+                <li key={guide.slug}>
+                  <Link
+                    href={`/blog/${guide.slug}`}
+                    className="text-body font-semibold text-light underline decoration-secondary-500 underline-offset-4 hover:decoration-light"
+                  >
+                    {guide.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </Container>
         </div>
       )}

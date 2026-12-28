@@ -4,6 +4,7 @@ export function BlogPostingJsonLd({
   title,
   description,
   date,
+  updated,
   slug,
   ogImage,
   category,
@@ -11,6 +12,7 @@ export function BlogPostingJsonLd({
   title: string
   description: string
   date: string
+  updated?: string
   slug: string
   ogImage?: string
   category?: string
@@ -24,7 +26,7 @@ export function BlogPostingJsonLd({
     headline: title,
     description,
     datePublished: date,
-    dateModified: date,
+    dateModified: updated ?? date,
     mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
     url: pageUrl,
     image: [image],

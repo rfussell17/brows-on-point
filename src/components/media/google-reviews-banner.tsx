@@ -98,7 +98,7 @@ const GoogleReviewsBanner: React.FC<GoogleReviewsBannerProps> = ({
               rel="noopener noreferrer"
               className="mt-6 inline-flex rounded-md bg-light px-3.5 py-2.5 text-body font-semibold text-primary shadow-sm hover:bg-primary-50"
             >
-              Read Our Google Reviews
+              Read My Google Reviews
             </Link>
           </div>
 

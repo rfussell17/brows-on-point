@@ -22,6 +22,7 @@ jobs:
         with:
           node-version: 20
           cache: npm
+      - run: npm ci
       - name: Publish due posts
         id: publish
         run: |
@@ -30,7 +31,6 @@ jobs:
       - name: Check the site still builds
         if: steps.publish.outputs.changed == 'true'
         run: |
-          npm ci
           npx prettier --write src/lib/blog-posts.ts
           npm run build
       - name: Commit and push
@@ -41,3 +41,11 @@ jobs:
           git add -A src scheduled
           git commit -m "Publish scheduled blog posts"
           git push origin HEAD:main
+      # Good posts still go out. This fails the run so GitHub sends an email.
+      - name: Report posts held back by the claims check
+        if: steps.publish.outputs.blocked != ''
+        env:
+          BLOCKED: ${{ steps.publish.outputs.blocked }}
+        run: |
+          echo "::error::Held back by the claims check: $BLOCKED"
+          exit 1
