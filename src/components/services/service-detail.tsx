@@ -1,4 +1,9 @@
 import {
+  FIRST_TOUCH_UP_NOTE,
+  TOUCH_UPS_PATH,
+  touchUpsFor,
+} from '@/lib/touch-ups'
+import {
   ArrowPathIcon,
   CheckBadgeIcon,
   ClipboardDocumentCheckIcon,
@@ -8,7 +13,9 @@ import {
 } from '@heroicons/react/24/outline'
 import { type ComponentType, type FC, type ReactNode } from 'react'
 import { Container } from '../container'
+import { Link } from '../link'
 import type { ServiceData } from './service-data'
+import { TouchUpList } from './touch-up-list'
 
 interface ServiceDetailProps {
   data: ServiceData
@@ -20,7 +27,7 @@ const opposite = (variant: BgVariant): BgVariant =>
   variant === 'primary' ? 'primary-950' : 'primary'
 
 /**
- * Walks every full-bleed section ServiceDetail can render — serviceOptions, then the main prep/process/aftercare block — each
+ * Walks every full-bleed section ServiceDetail can render — serviceOptions, touch-up prices, then the main prep/process/aftercare block — each
  * taking the opposite tone of whatever precedes it, starting from the
  * (always bg-primary) header. This is what keeps two identically-coloured
  * sections from ever landing back to back, even on pages that render more
@@ -36,8 +43,15 @@ const getSectionVariants = (data: ServiceData) => {
     last = serviceOptionsVariant
   }
 
+  let touchUpsVariant: BgVariant | undefined
+  if (data.touchUpsSeparate) {
+    touchUpsVariant = opposite(last)
+    last = touchUpsVariant
+  }
+
   return {
     serviceOptionsVariant,
+    touchUpsVariant,
     detailVariant: opposite(last),
   }
 }
@@ -46,13 +60,18 @@ export const getServiceDetailBgVariant = (data: ServiceData): BgVariant =>
   getSectionVariants(data).detailVariant
 
 const ServiceDetail: FC<ServiceDetailProps> = ({ data, className = '' }) => {
-  const { serviceOptionsVariant, detailVariant } = getSectionVariants(data)
+  const { serviceOptionsVariant, touchUpsVariant, detailVariant } =
+    getSectionVariants(data)
   const detailBgClass =
     detailVariant === 'primary-950'
       ? 'bg-primary-950 ring-1 ring-inset ring-secondary-700'
       : 'bg-primary'
   const serviceOptionsBgClass =
     serviceOptionsVariant === 'primary-950'
+      ? 'bg-primary-950 ring-1 ring-inset ring-secondary-700'
+      : 'bg-primary'
+  const touchUpsBgClass =
+    touchUpsVariant === 'primary-950'
       ? 'bg-primary-950 ring-1 ring-inset ring-secondary-700'
       : 'bg-primary'
   const renderSection = (
@@ -114,6 +133,26 @@ const ServiceDetail: FC<ServiceDetailProps> = ({ data, className = '' }) => {
                   </div>
                 </div>
               ))}
+            </div>
+          </Container>
+        </div>
+      )}
+
+      {data.touchUpsSeparate && (
+        <div className={`${touchUpsBgClass} py-20 sm:py-24`}>
+          <Container>
+            <div className="max-w-2xl">
+              <h2 className="text-lead text-light">Touch-Up Prices</h2>
+              <p className="mt-4 text-body text-gray-100">
+                {FIRST_TOUCH_UP_NOTE}
+              </p>
+              <TouchUpList items={touchUpsFor(data.slug)} />
+              <Link
+                href={TOUCH_UPS_PATH}
+                className="mt-6 inline-block text-body font-semibold text-light"
+              >
+                All touch-up prices <span aria-hidden="true">→</span>
+              </Link>
             </div>
           </Container>
         </div>

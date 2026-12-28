@@ -1,5 +1,6 @@
 import { altFor } from '@/lib/image-alt'
 import { ACUITY_URL, CONTACT_FORM_URL } from '@/lib/site'
+import { TOUCH_UP_NOTE, TOUCH_UPS_PATH } from '@/lib/touch-ups'
 import {
   ClockIcon,
   CurrencyDollarIcon,
@@ -17,6 +18,7 @@ interface ServiceHomeProps {
   duration?: string
   results?: string | ReactNode
   price?: string | ReactNode
+  touchUpsSeparate?: boolean
   /** The one photo shown beside the intro; without one the header is text only. */
   image?: string
   testimonial?: {
@@ -42,6 +44,7 @@ export default function ServiceHome({
   duration,
   results,
   price,
+  touchUpsSeparate,
   image,
   testimonial,
   bookingUrl = ACUITY_URL,
@@ -88,6 +91,18 @@ export default function ServiceHome({
                     </div>
                   ))}
                 </dl>
+              )}
+
+              {touchUpsSeparate && (
+                <p className="mt-4 text-body text-gray-100">
+                  {TOUCH_UP_NOTE}{' '}
+                  <Link
+                    href={TOUCH_UPS_PATH}
+                    className="font-semibold text-light underline decoration-secondary-500 underline-offset-4"
+                  >
+                    How touch-ups work
+                  </Link>
+                </p>
               )}
 
               <div className="mt-8 flex flex-wrap items-center gap-x-3.5 gap-y-3">

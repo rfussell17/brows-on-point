@@ -5,6 +5,13 @@ import {
 import { getPosts } from '@/lib/blog'
 import { BUSINESS } from '@/lib/business'
 import { ACUITY_URL, SITE_URL } from '@/lib/site'
+import {
+  COLOUR_BOOST_NOTES,
+  FIRST_TOUCH_UP_NOTE,
+  TOUCH_UP_NOTE,
+  TOUCH_UPS_PATH,
+  touchUpGroups,
+} from '@/lib/touch-ups'
 
 /** Only plain-string values go into llms.txt; JSX fields are page-only. */
 const text = (v: unknown) => (typeof v === 'string' ? v : undefined)
@@ -15,6 +22,25 @@ function serviceLine(s: ServiceData) {
     .map((o) => `${o.name} ${o.price}`)
   const price = options.length > 1 ? options.join(', ') : text(s.price)
   return `- [${s.title}](${SITE_URL}/${s.slug}): ${s.description}${price ? ` Price: ${price}.` : ''}`
+}
+
+function touchUps() {
+  return [
+    '## Permanent makeup touch-ups',
+    '',
+    `${TOUCH_UP_NOTE} Full list: ${SITE_URL}${TOUCH_UPS_PATH}`,
+    '',
+    FIRST_TOUCH_UP_NOTE,
+    '',
+    ...COLOUR_BOOST_NOTES,
+    '',
+    ...touchUpGroups.flatMap((g) =>
+      g.items.map(
+        (i) => `- ${i.name}${i.detail ? ` (${i.detail})` : ''}: ${i.price}`,
+      ),
+    ),
+    '',
+  ]
 }
 
 function header() {
@@ -47,6 +73,7 @@ export function llmsTxt() {
     '',
     ...ALL_SERVICES.map(serviceLine),
     '',
+    ...touchUps(),
     '## Guides',
     '',
     ...posts.map(
@@ -86,5 +113,5 @@ export function llmsFullTxt() {
     lines.push('')
     return lines.join('\n')
   })
-  return [...header(), ...blocks].join('\n')
+  return [...header(), ...blocks, ...touchUps()].join('\n')
 }

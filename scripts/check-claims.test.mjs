@@ -38,7 +38,7 @@ for (const [text, id] of blocked)
 
 const allowed = [
   'Powder brows typically last 2 to 3 years.',
-  'Microblading: $275, plus a $100 touch-up within 2 months',
+  'Microblading: $275, plus a $100 touch-up at 6 to 8 weeks',
   'Upper $199, lower $120, both $320',
   'Keratin $80, BOMB $75, Korean $85',
   'Are Tooth Gems Safe for Your Enamel?',

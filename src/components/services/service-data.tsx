@@ -10,6 +10,8 @@ export interface ServiceData {
   duration?: string
   results?: string | ReactNode
   price?: string | ReactNode
+  /** Shows the "touch-ups are priced separately" note and this service's touch-up prices. */
+  touchUpsSeparate?: boolean
   about: string | ReactNode
   /** Header booking button text; defaults to "Book your Appointment". */
   bookingLabel?: string
@@ -434,6 +436,7 @@ export const microbladingServiceData: ServiceData = {
   duration: '2-2.5 hours',
   results: '1-2 years',
   price: '$275',
+  touchUpsSeparate: true,
   thumbnail:
     '/services/permanent-makeup/permanent-makeup-microblading-closeup-01.jpg',
   about: (
@@ -488,7 +491,7 @@ export const microbladingServiceData: ServiceData = {
         <li>Avoid makeup on the brow area for 2 weeks</li>
         <li>No swimming, saunas, or excessive sweating during healing</li>
         <li>Avoid direct sunlight on the area while it heals</li>
-        <li>Attend your touch-up appointment within 2 months</li>
+        <li>Book your touch-up for 6 to 8 weeks after your first session</li>
       </ul>
     </div>
   ),
@@ -590,6 +593,7 @@ export const powderBrowsServiceData: ServiceData = {
   duration: '2-2.5 hours',
   results: '2-3 years',
   price: '$300',
+  touchUpsSeparate: true,
   thumbnail:
     '/services/permanent-makeup/permanent-makeup-powder-brows-before-after-01.jpg',
   about: (
@@ -651,7 +655,7 @@ export const powderBrowsServiceData: ServiceData = {
         <li>Apply the provided aftercare product as directed</li>
         <li>Avoid makeup on the brow area for 2 weeks</li>
         <li>No swimming, saunas, or excessive sweating during healing</li>
-        <li>Attend your touch-up appointment within 2 months</li>
+        <li>Book your touch-up for 6 to 8 weeks after your first session</li>
       </ul>
     </div>
   ),
@@ -799,6 +803,7 @@ export const permanentEyelinerServiceData: ServiceData = {
     'Subtle eyeliner tattooed along your lash line. Make those eyes pop!',
   testimonialName: 'Jenny K',
   slug: 'permanent-eyeliner',
+  touchUpsSeparate: true,
   avoidHeading: 'Who Should Avoid Permanent Eyeliner',
   avoidService: 'permanent eyeliner',
   shortDescription:
@@ -868,7 +873,7 @@ export const permanentEyelinerServiceData: ServiceData = {
         <li>Keep the area clean and dry for 7 days</li>
         <li>Avoid eye makeup for 2 weeks</li>
         <li>No swimming or saunas during healing</li>
-        <li>Attend your touch-up appointment within 2 months</li>
+        <li>Book your touch-up for 6 to 8 weeks after your first session</li>
       </ul>
     </div>
   ),

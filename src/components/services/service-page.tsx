@@ -53,6 +53,7 @@ const ServicePage: React.FC<ServicePageProps> = ({ data }) => {
         duration={data.hideStats ? undefined : data.duration}
         results={data.hideStats ? undefined : data.results}
         price={data.hideStats ? undefined : data.price}
+        touchUpsSeparate={data.touchUpsSeparate}
         image={data.thumbnail ?? data.galleryImages?.[0]}
         bookingUrl={ACUITY_URL}
         learnMoreUrl="/services"

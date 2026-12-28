@@ -20,7 +20,7 @@ export default function WhatIsPermanentEyelinerPage() {
       postMeta={postMeta}
       tldr={{
         summary:
-          'Permanent eyeliner is a cosmetic tattoo placed along the lash line, so you get a soft line that stays put through swimming, workouts and long days. It typically lasts 2 to 3 years, takes about 1.5 to 2 hours, and needs a touch-up within about 2 months.',
+          'Permanent eyeliner is a cosmetic tattoo placed along the lash line, so you get a soft line that stays put through swimming, workouts and long days. It typically lasts 2 to 3 years, takes about 1.5 to 2 hours, and needs a touch-up at 6 to 8 weeks.',
         points: [
           'A thin line tattooed where your lashes grow',
           'Lasts about 2 to 3 years',
@@ -99,7 +99,8 @@ export default function WhatIsPermanentEyelinerPage() {
         </li>
         <li>
           <strong>Step 4: Aftercare.</strong> You leave with your aftercare
-          instructions, and we book your touch-up for within 2 months.
+          instructions. Your touch-up is 6 to 8 weeks later, and it’s up to you
+          to book it.
         </li>
       </ul>
 
@@ -122,7 +123,7 @@ export default function WhatIsPermanentEyelinerPage() {
         <li>Keep the area clean and dry for 7 days</li>
         <li>Avoid eye makeup for 2 weeks</li>
         <li>Skip swimming and saunas while it heals</li>
-        <li>Come back for your touch-up within 2 months</li>
+        <li>Come back for your touch-up at 6 to 8 weeks</li>
       </ul>
       <p>
         The touch-up fills any spots where pigment didn’t hold evenly, which is
