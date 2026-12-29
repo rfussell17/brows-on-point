@@ -111,8 +111,11 @@ export default function SalineVsLaserTattooRemovalPage() {
       <h2 id="emergency">What if my permanent makeup is brand new?</h2>
       <p>
         If you’ve just had permanent makeup done and you’re unhappy with it,
-        don’t wait for it to heal. I offer emergency removal for fresh permanent
-        makeup, and timing matters, so contact me the same day if you can.
+        don’t wait for it to heal. I offer emergency removal for permanent
+        makeup done less than 48 hours ago. It’s a separate service at $200, by
+        request. It’s most effective within the first 24 hours and less
+        effective between 24 and 48 hours, so contact me the same day if you
+        can.
       </p>
 
       <h2 id="sessions">How many sessions does each take?</h2>
