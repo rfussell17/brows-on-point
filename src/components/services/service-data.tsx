@@ -666,7 +666,7 @@ export const powderBrowsServiceData: ServiceData = {
 export const salineRemovalServiceData: ServiceData = {
   category: 'Permanent Makeup',
   cardDescription:
-    'A laser-free, saline-based option for older PMU, $150 per session.\n\nEmergency PMU Removal is a separate service, for permanent makeup done less than 48 hours ago. It’s $200, by request.',
+    'A laser-free, saline-based option for older PMU, $150 per session.\n\nEmergency PMU Removal is a separate service, for permanent makeup done less than 48 hours ago. It’s most effective within the first 24 hours. $200, by request.',
   testimonialName: 'Nicola G',
   cardTitle: 'Saline Tattoo & PMU Removal',
   slug: 'saline-tattoo-removal',
@@ -705,7 +705,8 @@ export const salineRemovalServiceData: ServiceData = {
         <>
           For permanent makeup done less than 48 hours ago. I offer it outside
           my regular hours, by request, so contact me instead of booking online.
-          The sooner you come in, the better.
+          It&apos;s most effective within the first 24 hours, and less effective
+          between 24 and 48 hours.
         </>
       ),
     },
