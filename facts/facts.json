@@ -1,7 +1,7 @@
 {
   "_readme": "Machine copy of the Facts Master (Google Sheet). The sheet is the master: change a fact there first, then here. scripts/check-claims.mjs fails the build when site copy disagrees with this file. See facts/README.md.",
   "source": "https://docs.google.com/spreadsheets/d/1pcJwrOjzUuEEjF0Db5oKnm7X9Z1wOdO-s6B9HcU3_Vs/edit",
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "identity": {
     "name": "Brows on Point",
     "owner": "Jamie Dulyk",
@@ -127,10 +127,16 @@
       "lasts": [],
       "prices": [
         {
-          "label": "Saline removal, including emergency removal",
+          "label": "Saline removal, per session",
           "match": "saline( tattoo)?( removal)?",
           "amounts": [150],
           "fact": "F027"
+        },
+        {
+          "label": "Emergency removal, within 48 hours",
+          "match": "emergency( pmu)?( removal)?",
+          "amounts": [200],
+          "fact": "F065"
         }
       ]
     },
