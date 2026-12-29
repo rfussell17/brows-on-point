@@ -160,7 +160,7 @@ export default function WhatIsMicrobladingPage() {
         In my studio, microblading is $275, which includes your brow mapping.
         The touch-up is booked separately and costs $100, so plan on $375 in
         total. A $50 booking fee secures your appointment. You can move it to a
-        new date once with 24 hours’ notice, but it’s lost if you don’t show up.
+        new date once with 48 hours’ notice, but it’s lost if you don’t show up.
       </p>
 
       <h2 id="vs-other-options">

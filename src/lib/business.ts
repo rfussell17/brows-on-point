@@ -41,12 +41,12 @@ export const BUSINESS = {
   paymentAccepted: ['Cash', 'Debit Card', 'Credit Card', 'E-transfer'], // F018
   rating: { value: GOOGLE_RATING, count: GOOGLE_REVIEW_COUNT }, // F010
   /**
-   * Jamie's hours change from day to day (Jamie 2026-12-19, Robin 2026-12-27),
-   * and the Google profile is set to "Open with no main hours" (F008). Say so
-   * everywhere; never publish fixed opening times.
+   * Jamie's usual hours (Jamie 2026-12-28, F008). They change from week to
+   * week, so always say "usually" and point to the booking page. They stay out
+   * of schema while the Google profile is set to "Open with no main hours".
    */
   hours:
-    'By appointment. Hours vary from day to day, and the booking page shows the times that are open.',
+    'By appointment, usually Tuesday to Saturday, 9 am to 1 pm and 5 pm to 9 pm. Hours vary from week to week, and the booking page shows the times that are open.',
   /** Public profiles, checked 2026-12-27. Instagram is the one the Facebook page links to. */
   profiles: {
     facebook: 'https://www.facebook.com/Browsonpointkelowna',
