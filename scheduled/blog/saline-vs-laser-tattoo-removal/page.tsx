@@ -90,7 +90,6 @@ export default function SalineVsLaserTattooRemovalPage() {
             'Brow PMU, microblading, small tattoos',
             'Larger body tattoos',
           ],
-          ['Near the eyes', 'No laser involved', 'Uses light energy'],
           [
             'Sessions',
             'Often more than one',
@@ -103,9 +102,9 @@ export default function SalineVsLaserTattooRemovalPage() {
       <h2 id="brows">Which is better for eyebrow permanent makeup?</h2>
       <p>
         Saline is often chosen for brow permanent makeup, microblading and small
-        tattoos, partly because it involves no laser near the eyes. Laser can be
-        a better fit for large tattoos elsewhere on the body. A consultation is
-        the best way to find out which suits your situation.
+        tattoos. Laser can be a better fit for large tattoos elsewhere on the
+        body. A consultation is the best way to find out which suits your
+        situation.
       </p>
 
       <h2 id="emergency">What if my permanent makeup is brand new?</h2>

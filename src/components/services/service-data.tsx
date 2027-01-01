@@ -118,8 +118,9 @@ export const pmuBookingFeeNotice = (
     <li>A $50 booking fee secures your appointment</li>
     <li>Transferable to a new date, with 48 hours&apos; notice, once only</li>
     <li>No-shows forfeit the $50</li>
+    {/* No cut-off in minutes until Jamie confirms 10 or 15 (F017, C016) */}
     <li>
-      More than 15 minutes late (without prior notice) and the appointment is
+      If you arrive late without letting me know, your appointment may be
       cancelled
     </li>
   </ul>
@@ -501,9 +502,10 @@ export const microbladingServiceData: ServiceData = {
       <li>A $50 booking fee secures your appointment</li>
       <li>Transferable to a new date, with 48 hours&apos; notice, once only</li>
       <li>No-shows forfeit the $50</li>
+      {/* No cut-off in minutes until Jamie confirms 10 or 15 (F017, C016) */}
       <li>
-        More than 15 minutes late, without prior approval (as my appointments
-        are typically back to back) and the appointment is cancelled
+        My appointments are typically back to back, so if you arrive late
+        without letting me know, your appointment may be cancelled
       </li>
     </ul>
   ),
@@ -1219,15 +1221,16 @@ export const rfSkinTighteningData: ServiceData = {
   title: 'Skin Tightening Treatment',
   h1: 'RF Skin Tightening in Kelowna & West Kelowna',
   description:
-    'RF skin tightening uses radiofrequency energy to gently heat the deeper layers of skin, so skin looks and feels firmer over a course of treatments. At Brows on Point in West Kelowna, treatment is done with a 40k ultrasonic RF machine that combines skin tightening with ultrasonic exfoliation in one session.',
+    'RF skin tightening uses radiofrequency energy to gently heat the skin, so it looks and feels firmer over a course of treatments. At Brows on Point in West Kelowna, treatment is done with a 40k ultrasonic RF machine that combines skin tightening with ultrasonic exfoliation in one session.',
   galleryImages: [
     '/services/skin-tightening/skin-tightening-treatment-closeup-01.jpg',
   ],
   thumbnail:
     '/services/skin-tightening/skin-tightening-treatment-closeup-01.jpg',
   duration: '45 minutes',
-  results: '4-6 weeks, cumulative with a course of treatments',
-  price: '$75',
+  // F031. No week range until Jamie confirms one (not in the facts sheet).
+  results: 'Build over a course of treatments',
+  price: '$75, or 3 sessions for $190',
   about: (
     <>
       Radio frequency skin tightening, also called an RF facial, is a
@@ -1240,8 +1243,7 @@ export const rfSkinTighteningData: ServiceData = {
     <div className="mx-auto max-w-2xl px-6">
       <ul className="list-disc space-y-2 pl-6">
         <li>Visibly firmer-looking skin over a course of treatments</li>
-        <li>Deep ultrasonic exfoliation and cleansing in the same session</li>
-        <li>Improves overall skin tone and texture</li>
+        <li>Ultrasonic exfoliation and cleansing in the same session</li>
         <li>Non-invasive, little to no downtime</li>
       </ul>
     </div>
